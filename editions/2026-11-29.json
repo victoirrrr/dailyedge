@@ -1,0 +1,691 @@
+{
+ "v": 4,
+ "date": "2026-11-29",
+ "label": "Sunday, 29 November 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "United Fidelity is the biggest US bank failure in over two years",
+     "visual": {
+      "type": "bars",
+      "title": "United Fidelity Bank at 30 September, $ billion (FDIC)",
+      "items": [
+       {
+        "label": "Total assets",
+        "value": 5.9,
+        "display": "5.9"
+       },
+       {
+        "label": "Total deposits",
+        "value": 5.4,
+        "display": "5.4"
+       },
+       {
+        "label": "Cost to FDIC fund",
+        "value": 1.83,
+        "display": "1.83",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Regulators shut Indiana's United Fidelity Bank on Friday, calling it unsafe or unsound. First Citizens takes most of its deposits and assets.",
+     "why": "Depositors are covered, but the FDIC fund takes a $1.83 billion hit and regional lenders face fresh scrutiny.",
+     "say": "Which banks hold our cash and payroll, and how much sits above the insured limit at each one?",
+     "deeper": [
+      "The Office of the Comptroller of the Currency closed the bank and named the FDIC receiver. Its 22 branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands reopen as First Citizens branches. Reuters says it is the largest failure since Republic Bank closed in April 2024 with $6 billion in assets.",
+      "First Citizens says it won a competitive auction, bidding an asset discount of about $2.6 billion and no deposit premium. Certain brokered deposits were left out. Caveat: the reasons for the failure are not yet public. Watch for the OCC's findings and any stress at similar regional lenders."
+     ],
+     "sources": [
+      {
+       "title": "FDIC: First-Citizens Bank & Trust assumes substantially all deposits of United Fidelity Bank, fsb",
+       "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+      },
+      {
+       "title": "Reuters via Yahoo Finance: Feds shut down United Fidelity Bank in $6B failure, largest in 2 years",
+       "url": "https://finance.yahoo.com/economy/policy/articles/feds-shut-down-united-fidelity-115157249.html"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "Hackers breach the US Air Force's main cloud platform, sources say",
+     "visual": {
+      "type": "stat",
+      "value": "4",
+      "label": "Cloud providers combined in Cloud One: Microsoft, Amazon, Oracle and Alphabet"
+     },
+     "what": "Reuters says intruders got into Cloud One, which runs Air Force pay, logistics and munitions tracking. It was found during an upgrade.",
+     "why": "One shared platform means one breach can reach many systems. Updates were frozen just as new serious flaws emerged.",
+     "say": "If our main cloud tenant were breached, which apps would we freeze, and who decides?",
+     "deeper": [
+      "Three people told Reuters about the intrusion, found within the past month or so. One said hackers used a software flaw to reach the control plane, the layer that manages the whole platform. Migrations to Cloud One were paused and some users lost administrator rights. Cyber Command was called in.",
+      "The Air Force said it does not comment on specific systems. Caveat: Reuters could not establish who the hackers are or whether data was taken. The government is dealing with at least six other recent cyber incidents, including two at the FBI."
+     ],
+     "sources": [
+      {
+       "title": "Reuters via US News: Hackers breach US Air Force flagship Cloud One computing platform",
+       "url": "https://www.usnews.com/news/top-news/articles/2026-11-27/exclusive-hackers-breach-us-air-force-flagship-cloud-one-computing-platform"
+      }
+     ]
+    },
+    {
+     "tag": "Geopolitics",
+     "title": "Taiwan's ruling DPP gains in local polls; the KMT keeps Taipei",
+     "visual": {
+      "type": "bars",
+      "title": "City and county leader seats won, 2026 vs 2022 (CNA)",
+      "items": [
+       {
+        "label": "DPP 2022",
+        "value": 5,
+        "display": "5"
+       },
+       {
+        "label": "DPP 2026",
+        "value": 10,
+        "display": "10",
+        "hot": true
+       },
+       {
+        "label": "KMT 2022",
+        "value": 14,
+        "display": "14"
+       },
+       {
+        "label": "KMT 2026",
+        "value": 11,
+        "display": "11"
+       }
+      ]
+     },
+     "what": "The DPP flipped six seats, including Taichung, and won 10 of 22. The opposition KMT won 11 and held Taipei.",
+     "why": "Local results test Taiwan's mood on China policy before national elections. A referendum backing nuclear power also passed.",
+     "say": "With chip supply so tied to Taiwan, which political signals do we track, and who reads them?",
+     "deeper": [
+      "KMT mayor Chiang Wan-an won a second term in Taipei, and his party held New Taipei and Taoyuan. The DPP kept Tainan and Kaohsiung. KMT chair Cheng Li-wun called it a setback from 2022, when her party won 14 seats. A political scientist told CNA her pro-China stance made it hard to win centrist voters.",
+      "Caveat: races in Yunlin and Hualien were very close and may face recounts. The referendum backs bringing nuclear power back to Taiwan's energy mix. Watch whether energy policy changes, since chip plants need reliable power."
+     ],
+     "sources": [
+      {
+       "title": "Focus Taiwan (CNA): DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+       "url": "https://focustaiwan.tw/politics/202611290003"
+      },
+      {
+       "title": "Al Jazeera: Taiwan opposition party wins re-election in Taipei mayoral race",
+       "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "AI risk",
+     "title": "Bank of England: AI financing is now complex, circular and opaque",
+     "visual": {
+      "type": "stat",
+      "value": "$305B",
+      "label": "Debt hyperscalers are on course to issue this year, per the Bank of England"
+     },
+     "what": "The Bank's stability report says AI borrowing exceeds most governments' annual borrowing, and valuations still look stretched.",
+     "why": "Your AI suppliers are funded by this debt. If credit tightens, their prices, capacity and survival can change fast.",
+     "say": "Which of our AI suppliers depend on fresh borrowing, and what happens to our contracts if they cannot get it?",
+     "deeper": [
+      "The report, published on Thursday, says stress in one part of AI financing is increasingly likely to spread to another. Deputy Governor Katharine Braddick said keeping UK finance resilient if sentiment on AI sours is a top priority. The Bank also flagged frontier AI models and future quantum computers that could break today's encryption.",
+      "It added that recent Microsoft and Google cloud outages show firms should avoid relying on a single provider of critical software. Caveat: this is a risk warning, not a forecast of a crash. Watch credit spreads on hyperscaler bonds."
+     ],
+     "sources": [
+      {
+       "title": "Reuters via Yahoo Finance: Bank of England sees growing financial risks as AI borrowing surges",
+       "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Tesla files to buy assets of EMAG, a German gear-machine maker",
+     "visual": {
+      "type": "stat",
+      "value": "120",
+      "label": "Drives in a humanoid robot, each with its own gearbox, per EMAG"
+     },
+     "what": "Tesla notified Germany's cartel office of a plan to buy EMAG assets. EMAG builds machines that cut and grind precision gears.",
+     "why": "Gears are a bottleneck for Tesla's Optimus robot. Buying the machine maker secures scarce know-how no supplier yet offers at scale.",
+     "say": "Which scarce part limits our growth, and should we own the know-how rather than rent it?",
+     "deeper": [
+      "The filing was made on 23 November; terms are not public. EMAG had revenue of €496 million in 2024 and a net loss of €42 million, and announced 455 job cuts in Germany in 2025 as car orders weakened. About 220 staff may move to Tesla, a local paper reported.",
+      "Tesla has done this before, buying Grohmann Engineering in 2016 and ATW Automation in 2020. Caveat: neither firm has commented, and Musk's target of 20,000 robots a week by end-2027 is unproven. A first-phase decision is due around 23 December."
+     ],
+     "sources": [
+      {
+       "title": "Reuters: Tesla plans to acquire German manufacturing systems group EMAG",
+       "url": "https://www.reuters.com/world/tesla-plans-acquire-german-manufacturing-systems-group-emag-2026-11-27/"
+      },
+      {
+       "title": "EV: Tesla seeks to buy assets of German robot-parts machine maker EMAG",
+       "url": "https://eletric-vehicles.com/tesla/tesla-seeks-to-buy-assets-of-german-robot-parts-machine-maker-emag/"
+      },
+      {
+       "title": "Stock Analysis: Tesla files plans to buy German machine maker EMAG",
+       "url": "https://stockanalysis.com/news/tesla-plans-to-buy-german-machine-maker-emag/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Regulation",
+     "title": "VW tells a Mumbai court rivals import parts the same way",
+     "visual": {
+      "type": "bars",
+      "title": "Duty rate at the heart of the case, % (Reuters)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Parts, as VW paid",
+        "value": 10,
+        "display": "10%"
+       },
+       {
+        "label": "Car kits, as India says",
+        "value": 30,
+        "display": "30%",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Volkswagen is fighting a record $1.2 billion tax demand. It says BMW, Mercedes and Kia also import parts at the 10% rate.",
+     "why": "Long tariff fights are a sore point for foreign investors in India. A loss for VW could widen scrutiny to rivals.",
+     "say": "How do we classify our imports into India, and could a 12-year look-back find a gap?",
+     "deeper": [
+      "India says VW shipped nearly complete Audi, Skoda and VW cars as separate parts to avoid the higher kit rate, and called it fraud and subterfuge. VW denies this. Its filing says BMW had 390,360 major component shipments in 2024 and Mercedes 80,972, all at the lower rate.",
+      "The court rules on Monday, likely only on whether officials could look back 12 years. Caveat: VW must show rivals used those parts to assemble whole cars. VW has called the case a matter of life and death for its India business."
+     ],
+     "sources": [
+      {
+       "title": "Reuters: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
+       "url": "https://www.reuters.com/world/india/volkswagen-drags-rivals-mercedes-bmw-into-12-billion-india-tax-fight-2026-11-27/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Friday, 27 November",
+    "why": "AI stocks rebounded and Beijing pledged market support. India fell on IT selling and a weaker rupee.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "25,607.20",
+      "change": -1.07
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "83,339.26",
+      "change": -1.17
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "58,711.11",
+      "change": 2.11
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,694.77",
+      "change": 2.11
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,606.49",
+      "change": 3.73
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,698.81",
+      "change": 0.84
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,441.24",
+      "change": 0.9
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,297.49",
+      "change": 1.6
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,129.50",
+      "change": 2.31
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "50,774.94",
+      "change": 1.18
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,639.61",
+      "change": 2.1,
+      "note": "Late spot"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$95.44",
+      "change": -1.2,
+      "note": "Settlement"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.98",
+      "change": 0.65,
+      "note": "Provisional close"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP: How major US stock indexes fared Friday 11/27/2026",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+     },
+     {
+      "title": "The Hindu BusinessLine: Stock market highlights, 27 November 2026",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-27-november-2026/article71746210.ece"
+     },
+     {
+      "title": "Armenpress: Asian Stocks, 27-11-26",
+      "url": "https://armenpress.am/en/article/1266844"
+     },
+     {
+      "title": "Morningstar: FTSE 100 Index ends the week 3.41% higher at 10698.81",
+      "url": "https://www.morningstar.com/news/dow-jones/202611274181/ftse-100-index-ends-the-week-341-higher-at-1069881-data-talk"
+     },
+     {
+      "title": "Reuters: Gold pares gains as Fed hike risks linger",
+      "url": "https://www.reuters.com/world/india/gold-rebounds-one-year-low-ai-jitters-ease-2026-11-27/"
+     },
+     {
+      "title": "Reuters: Oil notches first weekly gain in November on supply fears",
+      "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Moral hazard",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Economics",
+     "title": "Moral hazard: protection from losses invites more risk",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Risk is covered",
+        "note": "Someone else will absorb part of the loss."
+       },
+       {
+        "label": "Care drops",
+        "note": "The protected side takes bigger or riskier bets.",
+        "hot": true
+       },
+       {
+        "label": "Losses rise",
+        "note": "The insurer or public pays the bill."
+       },
+       {
+        "label": "Price the risk",
+        "note": "Charge, cap or monitor to restore care."
+       }
+      ]
+     },
+     "what": "When someone else bears part of your losses, you tend to take more risk. Insurance, bailouts and guarantees all create it.",
+     "why": "Use it on guarantees, vendor contracts, bonuses and bailouts: anywhere one side keeps gains while another carries losses.",
+     "say": "In this deal, who carries the loss if it goes wrong, and does that change how carefully they act?",
+     "deeper": [
+      "The phrase began in the insurance trade. Kenneth Arrow brought it into economics in his 1963 paper on the welfare economics of medical care, where insurance raises the demand for care. Mark Pauly's 1968 work and Bengt Holmstrom's 1979 paper made it central to contract theory.",
+      "Link to today: deposit insurance protects United Fidelity's depositors, so they had little reason to watch the bank's risks. Caveat: the cure is not to remove protection but to price it, cap it and supervise."
+     ],
+     "sources": [
+      {
+       "title": "Oeconomia: history of moral hazard in health economics",
+       "url": "https://journals.openedition.org/oeconomia/3470"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Worked example",
+     "title": "Flat-price deposit insurance helped fuel the 1980s US S&L crisis",
+     "visual": {
+      "type": "bars",
+      "title": "US deposit insurance limit per account, $ (Econlib)",
+      "items": [
+       {
+        "label": "Before 1980",
+        "value": 40000,
+        "display": "$40K"
+       },
+       {
+        "label": "From 1980",
+        "value": 100000,
+        "display": "$100K",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Savings banks paid the same insurance premium however risky they were. After deregulation, many made risky bets with insured money.",
+     "why": "If protection is free or flat-priced, the riskiest players gain most. Price guarantees by risk, or someone else pays.",
+     "say": "Are we giving any unit or supplier a guarantee it does not pay for? Then expect more risk.",
+     "deeper": [
+      "Economist Bert Ely writes that federal deposit insurance was the root cause of the savings and loan crisis, because premiums ignored risk. Raising the limit from $40,000 to $100,000 in 1980 made it easier to pour money into insolvent thrifts. By end-2004 the direct cost to taxpayers was $124 billion, per FDIC statements.",
+      "Caveat: high interest rates, fraud and weak supervision also played big parts, so moral hazard was one cause among several."
+     ],
+     "sources": [
+      {
+       "title": "Econlib: Savings and Loan Crisis, by Bert Ely",
+       "url": "https://www.econlib.org/library/Enc/SavingsandLoanCrisis.html"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "Nvidia supply chain: step 3 of 5",
+   "minutes": 2,
+   "track": {
+    "topic": "Nvidia and the chip supply chain",
+    "step": 3,
+    "total": 5,
+    "plan": [
+     "Who makes what, design to server",
+     "TSMC and advanced packaging",
+     "Memory and substrates",
+     "Export controls and geopolitics",
+     "Concentration risk and what to ask"
+    ],
+    "next": "How large language models work"
+   },
+   "cards": [
+    {
+     "tag": "Step 3 of 5",
+     "title": "Three firms make nearly all AI memory, and it is sold out",
+     "visual": {
+      "type": "bars",
+      "title": "HBM revenue share, Q2 2026, % (Counterpoint via Seoul Economic Daily)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "SK hynix",
+        "value": 50,
+        "display": "50%",
+        "hot": true
+       },
+       {
+        "label": "Samsung",
+        "value": 33,
+        "display": "33%"
+       },
+       {
+        "label": "Micron",
+        "value": 18,
+        "display": "18%"
+       }
+      ]
+     },
+     "what": "High-bandwidth memory stacks DRAM chips beside the GPU. The package sits on a substrate built with insulating film, mostly from Japan's Ajinomoto.",
+     "why": "TrendForce sees HBM prices up 121% next year. Memory, not just GPUs, now sets AI server costs and delivery dates.",
+     "say": "Ask your AI hardware supplier how much of its price rise next year comes from memory.",
+     "deeper": [
+      "HBM uses more wafer area than normal DRAM, so supply grows slowly. A Samsung executive said HBM's share of DRAM wafers will rise from about 20% to close to 30% next year. Micron says most of its 2027 HBM output is already contracted at higher prices.",
+      "Beneath the chip, packaging substrates use Ajinomoto build-up film, and Korea's Edaily calls Ajinomoto's position a near monopoly. Caveat: share figures vary by research firm and quarter. Next step: export controls and geopolitics."
+     ],
+     "sources": [
+      {
+       "title": "Seoul Economic Daily: HBM prices to more than double next year as shortage persists",
+       "url": "https://en.sedaily.com/business/2026/10/01/hbm-prices-to-more-than-double-next-year-as-shortage"
+      },
+      {
+       "title": "Edaily: Insulating film emerges as a new bottleneck for AI chips",
+       "url": "https://en.edaily.co.kr/news/eda202608265585/"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "First Citizens, 2023: bought failed SVB at a discount",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "First Citizens bought failed SVB and booked a $9.8 billion gain",
+     "visual": {
+      "type": "bars",
+      "title": "First Citizens' SVB deal, $ billion (FDIC, First Citizens)",
+      "items": [
+       {
+        "label": "Assets bought",
+        "value": 72,
+        "display": "72"
+       },
+       {
+        "label": "Discount",
+        "value": 16.45,
+        "display": "16.45",
+        "hot": true
+       },
+       {
+        "label": "Gain after tax",
+        "value": 9.82,
+        "display": "9.82"
+       }
+      ]
+     },
+     "what": "In March 2023 First Citizens bought about $72 billion of Silicon Valley Bank's assets at a $16.45 billion discount, with FDIC loss-sharing.",
+     "why": "Its first-quarter profit hit $9.52 billion, mostly a bargain gain. Total assets reached $214.7 billion by 31 March.",
+     "say": "Keep capital ready when rivals fail. A crisis is when assets are cheapest and sellers most eager.",
+     "deeper": [
+      "SVB collapsed after a deposit run in March 2023. The FDIC kept about $90 billion of securities in receivership and estimated the failure cost its fund about $20 billion. It also received rights to First Citizens shares worth up to $500 million.",
+      "Caveat: the gain was preliminary and an accounting figure, and integrating a tech-focused bank brought its own risks. Link to today: First Citizens has now bought United Fidelity too, again at a discount through an FDIC auction."
+     ],
+     "sources": [
+      {
+       "title": "First Citizens BancShares: First quarter 2023 earnings",
+       "url": "https://newsroom.firstcitizens.com/2023-05-10-First-Citizens-BancShares-Reports-First-Quarter-2023-Earnings"
+      },
+      {
+       "title": "CNBC: Here's why the US had to sweeten terms to get the SVB sale done",
+       "url": "https://www.cnbc.com/2023/03/27/heres-why-the-us-had-to-sweeten-terms-to-get-the-svb-sale-done.html"
+      },
+      {
+       "title": "TechCrunch: First Citizens to acquire Silicon Valley Bank",
+       "url": "https://techcrunch.com/2023/03/26/first-citizens-to-acquire-silicon-valley-bank"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Thompson, 1984: Reflections on Trusting Trust",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Lecture, 1984",
+     "title": "Thompson, 1984: Reflections on Trusting Trust",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Clean source code"
+       },
+       {
+        "label": "Bugged compiler",
+        "hot": true
+       },
+       {
+        "label": "Hidden backdoor"
+       },
+       {
+        "label": "No trace"
+       }
+      ]
+     },
+     "what": "Ken Thompson showed a compiler could plant a hidden backdoor in programs, leaving no trace in any source code anyone reviews.",
+     "why": "It is the classic case for supply-chain security: checking your own code is not enough if your tools are compromised.",
+     "say": "We cannot fully trust what we did not build, so we must verify the tools and platforms we depend on.",
+     "deeper": [
+      "Thompson gave the talk on accepting the Turing Award, shared with Dennis Ritchie for creating Unix. It was printed in Communications of the ACM in August 1984. His demonstration targeted the Unix login command.",
+      "Link to today: the Air Force breach reportedly reached Cloud One's control plane, the trusted layer beneath many apps. Caveat: total self-reliance is impossible, so firms manage the risk with audits, monitoring and diverse suppliers."
+     ],
+     "sources": [
+      {
+       "title": "ACM Classic: Reflections on Trusting Trust",
+       "url": "https://crysp.uwaterloo.ca/courses/cs458/F08-lectures/local/www.acm.org/classics/sep95/"
+      },
+      {
+       "title": "University of Cambridge: Reflections on Trusting Trust (PDF)",
+       "url": "https://www.cl.cam.ac.uk/teaching/2223/R209/Reflections-Trusting-Trust.pdf"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Control plane",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Control plane",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Control plane",
+        "hot": true
+       },
+       {
+        "label": "Sets rules"
+       },
+       {
+        "label": "Data plane"
+       },
+       {
+        "label": "Does work"
+       }
+      ]
+     },
+     "what": "The management layer of a system that creates, changes and deletes resources. The data plane is the part that does the actual work.",
+     "why": "Reuters says the Air Force hackers reached Cloud One's control plane, which one source likened to a universal remote.",
+     "say": "Who in our company holds control plane access to our cloud, and how fast could we revoke it?",
+     "deeper": [
+      "AWS says the terms come from router networking. It notes that control planes have more moving parts, so they fail more often, and advises relying on the data plane during recovery.",
+      "Caveat: attackers prize the control plane because one foothold there can change many systems at once, which is why access to it should be tightly limited and logged."
+     ],
+     "sources": [
+      {
+       "title": "AWS: Control planes and data planes, AWS Fault Isolation Boundaries",
+       "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/control-planes-and-data-planes.html"
+      },
+      {
+       "title": "Reuters via US News: Hackers breach US Air Force flagship Cloud One computing platform",
+       "url": "https://www.usnews.com/news/top-news/articles/2026-11-27/exclusive-hackers-breach-us-air-force-flagship-cloud-one-computing-platform"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "If our main bank were closed on a Friday night, could we still pay staff and suppliers on Monday?",
+    "context": "United Fidelity was shut on a Friday with no warning, as is normal. Insured deposits moved smoothly, but firms with large uninsured balances or one bank can face delays."
+   }
+  }
+ ]
+}
