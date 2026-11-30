@@ -1,0 +1,695 @@
+{
+ "v": 4,
+ "date": "2026-11-30",
+ "label": "Monday, 30 November 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "SpaceX and Tesla near an all-stock merger, the biggest ever",
+     "visual": {
+      "type": "bars",
+      "title": "Market value, $ trillion (WSJ via Fortune and BGNES)",
+      "items": [
+       {
+        "label": "SpaceX",
+        "value": 1.8,
+        "display": "1.8"
+       },
+       {
+        "label": "Tesla",
+        "value": 1.6,
+        "display": "1.6"
+       },
+       {
+        "label": "Combined",
+        "value": 3.4,
+        "display": "3.4",
+        "hot": true
+       }
+      ]
+     },
+     "what": "The Wall Street Journal says the two Musk firms are closing in on a share-swap deal. Banks and law firms are working on terms.",
+     "why": "It would put rockets, satellites, xAI and cars in one firm. Shareholders must judge whether the benefits justify it.",
+     "say": "If two of our key tech vendors merged, which contracts, prices and data terms would we renegotiate?",
+     "deeper": [
+      "Special committees of independent directors run the talks, two from SpaceX and three from Tesla, and Musk is kept out because of his conflict of interest. Evercore advises Tesla; Goldman Sachs and Morgan Stanley advise SpaceX. A deal could come before year-end or soon after.",
+      "Caveat: people close to the talks say they could still take longer, and no terms are public. Closer work on chips and AI could draw scrutiny in the EU, China and Texas. Watch the exchange ratio, which sets how much each group of shareholders will own."
+     ],
+     "sources": [
+      {
+       "title": "Fortune: Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal",
+       "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/"
+      },
+      {
+       "title": "BGNES: SpaceX and Tesla discuss merger in potential biggest corporate deal in history",
+       "url": "https://www.bgnes.com/economy/spacex-and-tesla-discuss-merger-in-potential-biggest-corporate-deal-in-history"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "White House vows tighter chip rules if Nvidia chips reached China",
+     "visual": {
+      "type": "stat",
+      "value": "18",
+      "label": "Months a bill in Congress would bar Blackwell chip sales to China"
+     },
+     "what": "Adviser Kevin Hassett told CNN controls will tighten if top chips are confirmed in China. Jensen Huang faces Congress this week.",
+     "why": "Rules could reach overseas data centres and remote access, changing where firms can rent advanced AI computing.",
+     "say": "Where do our AI workloads physically run, and would tighter chip rules touch any of those places?",
+     "deeper": [
+      "Bloomberg reported that two Chinese firms installed Nvidia Blackwell chips in a Shanghai data centre linked to Alice Huang, with whom Huang had a relationship. Huang meets three House panels behind closed doors on 1 December and faces a public Senate Banking hearing on 3 December.",
+      "Bills in final talks for a defence package would ban Blackwell sales to China for 18 months and require tracking of exported chips. Caveat: Hassett did not confirm the chips reached China, and said any that did will soon be outdated."
+     ],
+     "sources": [
+      {
+       "title": "Bloomberg via Yahoo Finance: US to tighten controls if chips reached China, Hassett says",
+       "url": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
+      },
+      {
+       "title": "The Hill: Hassett says US can still 'win the race' despite chips getting into 'bad hands'",
+       "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
+      }
+     ]
+    },
+    {
+     "tag": "Policy",
+     "title": "Spain's right wins power as Sánchez concedes after eight years",
+     "visual": {
+      "type": "bars",
+      "title": "Seats won in Spain's election; 176 needed to govern (AP)",
+      "items": [
+       {
+        "label": "PP",
+        "value": 132,
+        "display": "132"
+       },
+       {
+        "label": "Socialists",
+        "value": 116,
+        "display": "116"
+       },
+       {
+        "label": "Vox",
+        "value": 52,
+        "display": "52"
+       },
+       {
+        "label": "PP plus Vox",
+        "value": 184,
+        "display": "184",
+        "hot": true
+       }
+      ]
+     },
+     "what": "The conservative PP won 132 seats and far-right Vox 52, well past the 176 needed. PP leader Feijóo is set to become prime minister.",
+     "why": "Vox would be the first far-right party in a Spanish government since Franco. Policy may shift on migration, Israel and the US.",
+     "say": "Does Spain's turn to the right change how we plan for EU rules on migration, labour or green energy?",
+     "deeper": [
+      "Turnout was 79.52%, close to the 1982 record. Vox rose from 33 seats in 2023 to 52. Sánchez called the early vote in October, hoping anger over housing costs would help him; it did not. He stays as interim leader until parliament votes in a new government next month.",
+      "Caveat: the PP and Vox must still agree a coalition, though this is widely expected. Feijóo is likely to bring Spain closer to the US and Israel. Watch 2027 elections in France, Italy, Greece and Poland for the same trend."
+     ],
+     "sources": [
+      {
+       "title": "AP: Conservative and far-right parties win Spain's national election, defeating Sánchez",
+       "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "AI governance",
+     "title": "Banks now make customers pay when their AI agents go wrong",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Grant access"
+       },
+       {
+        "label": "Agent acts"
+       },
+       {
+        "label": "Error or hack"
+       },
+       {
+        "label": "Customer pays",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Citi and PNC changed their terms in November, and Citizens warned customers: actions by outside AI agents count as the customer's own.",
+     "why": "Agent liability is being settled by contract before the law catches up. Whoever lets the agent in carries the risk.",
+     "say": "When our AI agents act inside partners' systems, whose terms decide who pays for a mistake?",
+     "deeper": [
+      "TechCrunch reports Citi's terms also cover cases where an agent leaks a customer's login details or is hacked. Agents Citi provides itself are excluded. JPMorgan and Bank of America announced similar policies in October. Citi says it wants customers to understand the risks of sharing banking credentials.",
+      "Caveat: US federal rules known as Regulation E still limit consumer losses on unauthorised transfers, and how they apply to an agent the customer chose is unclear. For firms the lesson holds: map every agent's access and the contract terms behind it."
+     ],
+     "sources": [
+      {
+       "title": "TechCrunch: More banks say customers using AI agents are on their own, even if they get hacked",
+       "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/"
+      },
+      {
+       "title": "Citi: Citi Online User Agreement",
+       "url": "https://www.citi.com/tandc/view-printable-version"
+      },
+      {
+       "title": "Fox News: Banks warn AI agents could leave you paying for mistakes",
+       "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Daiichi Life makes a third, higher bid to control Challenger",
+     "visual": {
+      "type": "bars",
+      "title": "Offer per Challenger share, A$ (Investing.com, Reuters)",
+      "items": [
+       {
+        "label": "October",
+        "value": 11.8,
+        "display": "11.80"
+       },
+       {
+        "label": "November",
+        "value": 12.2,
+        "display": "12.20"
+       },
+       {
+        "label": "Latest",
+        "value": 12.4,
+        "display": "12.40",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Japan's Daiichi Life owns about 20.5% of Australian retirement income firm Challenger. It now offers A$12.40 a share for the rest.",
+     "why": "A 20% stake gives influence but not control. Daiichi is paying up for the right to run the business.",
+     "say": "Where do we hold a minority stake, and what would full control be worth to us?",
+     "deeper": [
+      "The bid values Challenger at about A$8.31 billion, or $5.52 billion, a 6% premium to its last close. Challenger rejected A$11.80 in October and A$12.20 in November, saying the latter did not fairly value a deal that hands over control. Its board has now granted 30 business days of exclusive due diligence, to about mid-January 2027.",
+      "Caveat: the offer is non-binding and conditional. Shares rose nearly 2% to A$11.925, still below the offer, a sign some investors doubt it will close."
+     ],
+     "sources": [
+      {
+       "title": "Investing.com: Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
+       "url": "https://www.investing.com/news/stock-market-news/challenger-gets-sweetened-552-billion-bid-from-daiichi-grants-exclusive-access-5054768"
+      },
+      {
+       "title": "Reuters: Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit, shares rise",
+       "url": "https://www.reuters.com/legal/transactional/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-2026-11-29/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Macro",
+     "title": "India's July to September GDP lands today; Ind-Ra expects 7.6%",
+     "visual": {
+      "type": "bars",
+      "title": "Real GDP growth, % (Ind-Ra via Deccan Herald)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Apr to Jun, actual",
+        "value": 7.8,
+        "display": "7.8%"
+       },
+       {
+        "label": "Jul to Sep, forecast",
+        "value": 7.6,
+        "display": "7.6%",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Official growth data for the second quarter of FY27 is due today. India Ratings expects 7.6%, after 7.8% in April to June.",
+     "why": "Investment is carrying growth. A slowdown later this year would shape RBI rate hikes and hiring plans for 2027.",
+     "say": "If growth slips below 7% next half, which of our India investment or hiring plans would we pace?",
+     "deeper": [
+      "India Ratings chief economist Devendra Kumar Pant expects fixed investment to grow 10.5% and private consumption to slow to 6.8% from 7.1%. Capital goods output grew 14.9% and capital goods imports 30.2%.",
+      "He expects growth to slow in the second half as the GST boost fades, interest rates rise and El Nino hurts farming. Caveat: this is a forecast; some economists expect nearer 8%, and the Indian Express warns a strong headline can hide weaker parts of the economy."
+     ],
+     "sources": [
+      {
+       "title": "Deccan Herald: India's GDP growth seen at 7.6% in July-September quarter: Economist",
+       "url": "https://www.deccanherald.com/business/economy/indias-gdp-growth-seen-at-76-in-july-september-quarter-economist-4232797"
+      },
+      {
+       "title": "Indian Express: Why an 8% headline growth number doesn't tell the full story of India's economy",
+       "url": "https://indianexpress.com/article/explained/explained-economics/what-to-monitor-in-july-september-gdp-data-10983521/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Friday, 27 November",
+    "why": "AI stocks rebounded and Beijing pledged market support. India fell on IT selling and a weaker rupee.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "25,607.20",
+      "change": -1.07
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "83,339.26",
+      "change": -1.17
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "58,711.11",
+      "change": 2.11
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,694.77",
+      "change": 2.11
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,606.49",
+      "change": 3.73
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,698.81",
+      "change": 0.84
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,441.24",
+      "change": 0.9
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,297.49",
+      "change": 1.6
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,129.50",
+      "change": 2.31
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "50,774.94",
+      "change": 1.18
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,639.61",
+      "change": 2.1,
+      "note": "Late spot"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$95.44",
+      "change": -1.2,
+      "note": "Settlement"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.98",
+      "change": 0.65,
+      "note": "Provisional close"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP: How major US stock indexes fared Friday 11/27/2026",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+     },
+     {
+      "title": "The Hindu BusinessLine: Stock market highlights, 27 November 2026",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-27-november-2026/article71746210.ece"
+     },
+     {
+      "title": "Armenpress: Asian Stocks, 27-11-26",
+      "url": "https://armenpress.am/en/article/1266844"
+     },
+     {
+      "title": "Morningstar: FTSE 100 Index ends the week 3.41% higher at 10698.81",
+      "url": "https://www.morningstar.com/news/dow-jones/202611274181/ftse-100-index-ends-the-week-341-higher-at-1069881-data-talk"
+     },
+     {
+      "title": "Reuters: Gold pares gains as Fed hike risks linger",
+      "url": "https://www.reuters.com/world/india/gold-rebounds-one-year-low-ai-jitters-ease-2026-11-27/"
+     },
+     {
+      "title": "Reuters: Oil notches first weekly gain in November on supply fears",
+      "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Conglomerate discount",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Strategy",
+     "title": "Conglomerate discount: a mix of businesses can be worth less",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Value each part",
+        "note": "Price each business like its listed peers."
+       },
+       {
+        "label": "Add them up",
+        "note": "The total is the stand-alone value."
+       },
+       {
+        "label": "Compare to market",
+        "note": "Market value below that total is the discount.",
+        "hot": true
+       },
+       {
+        "label": "Fix or explain",
+        "note": "Prove the synergies, or split the group."
+       }
+      ]
+     },
+     "what": "Markets often value a group of unrelated businesses below the sum of its parts valued separately. The gap is the conglomerate discount.",
+     "why": "Use it when a merger joins different businesses, or when a group weighs a spin-off or break-up.",
+     "say": "Run a sum-of-the-parts check: is each business worth more inside our group or on its own?",
+     "deeper": [
+      "Larry Lang and René Stulz in 1994, and Philip Berger and Eli Ofek in 1995, documented the discount in US company data. Common explanations are overinvestment in weak units, cross-subsidies between units, and investors finding mixed groups harder to value.",
+      "Link to today: a SpaceX and Tesla merger would put rockets, satellites, AI and cars in one company. Caveat: some groups earn a premium when a strong owner shares capital, brands or technology across units, so the discount is an average, not a rule."
+     ],
+     "sources": [
+      {
+       "title": "Journal of Financial Economics: Diversification's effect on firm value (Berger and Ofek)",
+       "url": "https://www.sciencedirect.com/science/article/pii/0304405X94007986"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Evidence",
+     "title": "US diversified firms traded 13% to 15% below their parts",
+     "visual": {
+      "type": "stat",
+      "value": "13-15%",
+      "label": "Average value loss from diversification, US firms, 1986 to 1991 (Berger and Ofek)"
+     },
+     "what": "Berger and Ofek valued each business segment using single-business peers, then compared the total with each firm's actual market value.",
+     "why": "Overinvestment and cross-subsidies in weak units explained much of the gap. Mixing businesses needs a clear reason.",
+     "say": "What can these businesses do together that investors could not get by owning them separately?",
+     "deeper": [
+      "The study, published in the Journal of Financial Economics, imputed a stand-alone value for each segment from the multiples of focused peers. The average loss was 13% to 15% over 1986 to 1991, and it was smaller when segments were in related industries.",
+      "Caveat: later research found that many firms already traded at a discount before they diversified, so part of the gap may not be caused by diversifying itself. Use it as a challenge to prove synergies, not as proof that every group destroys value."
+     ],
+     "sources": [
+      {
+       "title": "Journal of Financial Economics: Diversification's effect on firm value (Berger and Ofek)",
+       "url": "https://www.sciencedirect.com/science/article/pii/0304405X94007986"
+      },
+      {
+       "title": "Semantic Scholar: Diversification's effect on firm value",
+       "url": "https://www.semanticscholar.org/paper/Diversification%27s-effect-on-firm-value-Berger-Ofek/7167c44ca6849a06b7e19b17c7b845e7da4593eb"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "Nvidia supply chain: step 4 of 5",
+   "minutes": 2,
+   "track": {
+    "topic": "Nvidia and the chip supply chain",
+    "step": 4,
+    "total": 5,
+    "plan": [
+     "Who makes what, design to server",
+     "TSMC and advanced packaging",
+     "Memory and substrates",
+     "Export controls and geopolitics",
+     "Concentration risk and what to ask"
+    ],
+    "next": "How large language models work"
+   },
+   "cards": [
+    {
+     "tag": "Step 4 of 5",
+     "title": "Export controls decide who can buy, or rent, top AI chips",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "US sets rules",
+        "note": "Commerce lists chips that need a licence."
+       },
+       {
+        "label": "China licence",
+        "note": "Shipping top AI chips to China needs permission."
+       },
+       {
+        "label": "Transit hubs",
+        "note": "Brazil and four South East Asian hubs now need licences.",
+        "hot": true
+       },
+       {
+        "label": "Remote access",
+        "note": "Renting chips abroad is the gap rules now chase."
+       }
+      ]
+     },
+     "what": "The US Commerce Department requires licences to ship advanced AI chips to China. On 16 November it added Brazil, Indonesia, Malaysia, Singapore and Thailand.",
+     "why": "Chips leak through third countries and rented cloud capacity. Rules now chase where chips sit, not just who buys.",
+     "say": "Ask your cloud provider which country your AI capacity sits in and which export rules cover it.",
+     "deeper": [
+      "Bloomberg says three bills are in final talks for a defence package that usually passes in December. One would bar Blackwell sales to China for 18 months. The Chip Security Act would require location tracking of exported chips. The Match Act would press allies to limit chipmaking tools for China, affecting ASML and Tokyo Electron.",
+      "Caveat: tighter controls can also push China to build its own chips faster. Next step: concentration risk and what to ask."
+     ],
+     "sources": [
+      {
+       "title": "Bloomberg via Yahoo Finance: US to tighten controls if chips reached China, Hassett says",
+       "url": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "Tesla, 2016: bought Musk-linked SolarCity",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Tesla paid $2.6 billion in stock for Musk-linked SolarCity",
+     "visual": {
+      "type": "stat",
+      "value": "85%",
+      "label": "Share of votes cast by Tesla holders that approved the SolarCity deal"
+     },
+     "what": "SolarCity, founded by Musk's cousins, faced a cash squeeze. Musk chaired both firms and owned about 22% of each. Tesla bought it in 2016.",
+     "why": "Shareholders sued, but Delaware courts found the process flawed and the price fair. The Supreme Court affirmed in June 2023.",
+     "say": "When a leader sits on both sides of a deal, bring in independent negotiators early, or expect years in court.",
+     "deeper": [
+      "Tesla swapped 0.110 of its shares for each SolarCity share, about $25.37 a share or $2.6 billion in total. About 85% of votes cast approved it, and it closed in November 2016. The Court of Chancery ruled for Musk in April 2022.",
+      "Caveat: the courts judged fairness, not whether the deal was a good strategic bet. Link to today: in the SpaceX and Tesla talks, Musk is kept out and special committees negotiate, after his role in the SolarCity process drew years of legal challenge."
+     ],
+     "sources": [
+      {
+       "title": "Delaware Supreme Court: In re Tesla Motors, Inc. Stockholder Litigation (June 2023)",
+       "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=348500"
+      },
+      {
+       "title": "Delaware Court of Chancery: In re Tesla Motors, Inc. Stockholder Litigation, post-trial opinion",
+       "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=332290"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Miller, 2022: Chip War",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Book, 2022",
+     "title": "Miller, 2022: Chip War",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Design"
+       },
+       {
+        "label": "Manufacture"
+       },
+       {
+        "label": "Chokepoints",
+        "hot": true
+       },
+       {
+        "label": "State leverage"
+       }
+      ]
+     },
+     "what": "Chris Miller traces how chips became a strategic asset, built on long supply chains that depend on a handful of firms.",
+     "why": "It explains export controls, Taiwan risk and why governments now fund chip plants. It won the FT Business Book of the Year.",
+     "say": "Whoever controls the narrowest step in the chip chain holds the real leverage.",
+     "deeper": [
+      "Miller is an economic historian at Tufts University's Fletcher School. The book won the 2022 Financial Times Business Book of the Year award. It recounts how the US came to lead chip design and how faster chips helped make Soviet precision weapons obsolete.",
+      "Link to today: the White House talks of tighter controls on Nvidia chips. Caveat: it was written in 2022, before the AI chip boom, so its market figures are dated."
+     ],
+     "sources": [
+      {
+       "title": "Financial Times: Winner announced for the FT Business Book of the Year Award 2022",
+       "url": "https://aboutus.ft.com/press_release/ft-business-book-of-the-year-2022"
+      },
+      {
+       "title": "Simon & Schuster: Chip War by Chris Miller",
+       "url": "https://www.simonandschuster.com/books/Chip-War/Chris-Miller/9781982172008"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Special committee",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Special committee",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Conflict spotted"
+       },
+       {
+        "label": "Independents named"
+       },
+       {
+        "label": "Own advisers"
+       },
+       {
+        "label": "Negotiate terms",
+        "hot": true
+       }
+      ]
+     },
+     "what": "A small group of independent directors set up to negotiate a deal when the company's leader or big owner sits on both sides.",
+     "why": "SpaceX and Tesla set up committees of two and three directors because Musk is conflicted on both sides of the merger.",
+     "say": "Before we sign a deal with a related party, should a special committee with its own advisers negotiate it?",
+     "deeper": [
+      "Delaware courts give more deference to a conflicted deal approved by a truly independent, well-advised special committee, especially when a majority of minority shareholders also votes for it. This approach follows the 2014 MFW case.",
+      "Caveat: a committee only helps if its members are independent in fact and free to say no; courts have rejected committees seen as beholden to the controller."
+     ],
+     "sources": [
+      {
+       "title": "BGNES: SpaceX and Tesla discuss merger in potential biggest corporate deal in history",
+       "url": "https://www.bgnes.com/economy/spacex-and-tesla-discuss-merger-in-potential-biggest-corporate-deal-in-history"
+      },
+      {
+       "title": "Faegre Drinker: Delaware Court of Chancery applies MFW analysis to a nonmerger transaction",
+       "url": "https://www.faegredrinker.com/en/insights/publications/2022/9/delaware-court-of-chancery-applies-mfw-analysis-to-a-nonmerger-transaction-and-dismisses-stockholder"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "If US chip rules tightened next month, which of our AI projects rely on computing capacity in affected countries?",
+    "context": "The White House says controls will tighten if Nvidia chips reached China, and a 16 November rule already covers five hub countries. Rented capacity abroad may be next."
+   }
+  }
+ ]
+}

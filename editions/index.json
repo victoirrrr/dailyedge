@@ -1,6 +1,7 @@
 {
-  "latest": "2026-11-29",
+  "latest": "2026-11-30",
   "editions": [
+    {"date": "2026-11-30", "label": "Monday, 30 November 2026", "lead": "SpaceX and Tesla near an all-stock merger, the biggest ever"},
     {"date": "2026-11-29", "label": "Sunday, 29 November 2026", "lead": "United Fidelity is the biggest US bank failure in over two years"},
     {"date": "2026-11-28", "label": "Saturday, 28 November 2026", "lead": "AI kit imports push the US goods trade gap to $149.5 billion"},
     {"date": "2026-11-27", "label": "Friday, 27 November 2026", "lead": "Altria weighs a cash bid for Imperial Brands; Japan Tobacco may join"},
