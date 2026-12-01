@@ -1,0 +1,697 @@
+{
+ "v": 4,
+ "date": "2026-12-01",
+ "label": "Tuesday, 1 December 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "Oil ends November down nearly 19%, its first monthly loss since June",
+     "visual": {
+      "type": "stat",
+      "value": "-19%",
+      "label": "Brent crude's fall in November, after topping $110 in October (Reuters)"
+     },
+     "what": "Brent fell just under 19% in November as Gulf producers kept exporting despite tanker attacks. It had topped $110 in October.",
+     "why": "Cheaper oil eases India's import bill, the rupee and inflation, just as the RBI prepares Friday's rate decision.",
+     "say": "If Brent stays near $90, which of our cost forecasts and price plans should we revisit first?",
+     "deeper": [
+      "Reuters reports the expiring January Brent contract settled at $95.66 on Monday, while the more active February contract settled at $90.44. US crude settled at $82.40, down almost 21% for the month. OPEC+ failed to agree on key issues after Iraq held up a review of members' production capacity, leaving its 2027 output policy unclear.",
+      "Caveat: the war with Iran still threatens supply. Aegis Hedging warns of risks to Saudi Arabia's East-West pipeline, its main route around Hormuz. PVM expects Brent to stay between $87 and $97."
+     ],
+     "sources": [
+      {
+       "title": "Reuters via Yahoo Finance: Oil falls and marks first monthly loss since June on Middle East exports",
+       "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+      },
+      {
+       "title": "CNBC: U.S. crude oil posts biggest monthly loss since March 2020",
+       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "Anthropic delays a model and asks for power to pause AI",
+     "visual": {
+      "type": "stat",
+      "value": "4",
+      "label": "Papers Anthropic published on attacking lattice encryption, found by unreleased models"
+     },
+     "what": "CEO Dario Amodei said Anthropic has held back a new model. He wants the US government able to halt advanced AI development temporarily.",
+     "why": "The same day, Anthropic said unreleased models found a theoretical way to attack maths behind modern encryption.",
+     "say": "Which of our AI suppliers could pause a model release, and what would that do to our roadmap?",
+     "deeper": [
+      "Bloomberg reports that OpenAI's leaders also revived calls to rein in advanced AI. Anthropic's four papers cover lattice cryptography, the maths behind the newest standards meant to resist quantum computers. It said the results have no practical consequences for today's security systems. A group of cryptographers from MIT, Stanford and other institutions reviewed the work.",
+      "Caveat: Anthropic has not said which model is delayed or for how long, and a pause power would need new law. Watch whether rivals follow, and whether regulators press firms to speed up encryption upgrades."
+     ],
+     "sources": [
+      {
+       "title": "Bloomberg: Anthropic, OpenAI CEOs call for reining in advanced AI systems",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+      },
+      {
+       "title": "CBS News: Anthropic says unreleased Claude models found theoretical way to crack internet encryption",
+       "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
+      }
+     ]
+    },
+    {
+     "tag": "Policy",
+     "title": "India tables bills to grow the Lok Sabha to about 850 seats",
+     "visual": {
+      "type": "bars",
+      "title": "Lok Sabha seats (Al Jazeera)",
+      "items": [
+       {
+        "label": "Seats now",
+        "value": 543,
+        "display": "543"
+       },
+       {
+        "label": "Current cap",
+        "value": 550,
+        "display": "550"
+       },
+       {
+        "label": "Proposed cap",
+        "value": 850,
+        "display": "850",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Bills tabled on Monday would lift the seat cap 50%, freeze it until 2051, and redraw constituencies using 2011 Census data.",
+     "why": "A third of seats would go to women. Southern states and the opposition fear power shifting north and partisan boundaries.",
+     "say": "If more seats go to populous northern states, how could central policy priorities for our India operations shift?",
+     "deeper": [
+      "Constitutional changes need a two-thirds majority in Parliament, which a related bill failed to win in April. A Delimitation Commission headed by Chief Election Commissioner Gyanesh Kumar would redraw seats; the opposition questions his neutrality. Women now hold 14% of Lok Sabha seats.",
+      "Caveat: passage is not certain, and critics say the new census due early next year should be used instead. Tamil Nadu's DMK has softened its opposition. Watch the votes during this four-day special session."
+     ],
+     "sources": [
+      {
+       "title": "Al Jazeera: India to increase Lok Sabha seats by 50%: What will be its implications?",
+       "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications"
+      },
+      {
+       "title": "Lokshahi: Delimitation Bill presented in the special session of Parliament",
+       "url": "https://english.lokshahi.com/politics/delimitation-bill-2026-introduced-in-lok-sabha-indian-politics-news-12854188"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "AI economics",
+     "title": "Amazon will sell Trainium AI systems outside its cloud from late 2027",
+     "visual": {
+      "type": "stat",
+      "value": "$225B",
+      "label": "Trainium revenue commitments Amazon reported in April 2026"
+     },
+     "what": "Bloomberg reports Amazon will sell ready-to-use Trainium systems to outside data centres. First shipments are expected in late 2027.",
+     "why": "A second merchant supplier could cut Nvidia's pricing power and give firms more choice in where AI runs.",
+     "say": "Ask our cloud team: what share of our AI spend is locked to one chip family?",
+     "deeper": [
+      "Andy Jassy said in April that Amazon had over $225 billion in revenue commitments for Trainium; those are signed future spending, not booked revenue. Jeff Bezos has called the chips business Amazon's likely next pillar. Peter DeSantis, who runs its custom chips, says the scale of outside sales depends on how much capacity Amazon gets from TSMC.",
+      "Caveat: no outside customers or prices are public. AWS re:Invent runs to 4 December; watch for named buyers. One source here, 24/7 Wall St., is an investor site."
+     ],
+     "sources": [
+      {
+       "title": "24/7 Wall St. via Yahoo Finance: Bezos reportedly sees Amazon's AI chips becoming its fourth pillar",
+       "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-reportedly-sees-amazon-151043123.html"
+      },
+      {
+       "title": "Dataconomy: Amazon plans to sell Trainium AI chips externally by late 2027",
+       "url": "https://dataconomy.com/2026/11/30/amazon-plans-to-sell-trainium-ai-chips-externally-by-late/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Clariant buys Ashland for $4.7 billion and sells a unit to pay",
+     "visual": {
+      "type": "bars",
+      "title": "Deal values, $ billion (Clariant)",
+      "items": [
+       {
+        "label": "Ashland bought",
+        "value": 4.7,
+        "display": "4.7",
+        "hot": true
+       },
+       {
+        "label": "Adsorbents sold",
+        "value": 0.957,
+        "display": "0.96"
+       }
+      ]
+     },
+     "what": "Swiss chemicals maker Clariant pays $74 a share in cash for US-based Ashland and sells its Adsorbents unit to Minerals Technologies.",
+     "why": "Leadership is reshaping the portfolio toward higher-margin ingredients for pharma, cosmetics and personal care, about 55% of sales after the deal.",
+     "say": "Which business would we sell to fund the one we most want to own?",
+     "deeper": [
+      "Clariant values Ashland at 12.1 times its trailing EBITDA, or 8.4 times after about $170 million of yearly synergies. Private equity firm CD&R will invest about CHF 1.4 to 1.5 billion in new Clariant shares for a pro forma stake of 30%; with new debt and the Adsorbents sale, that funds the deal.",
+      "Caveat: closing is expected only toward the end of 2027, and leverage starts near 3.2 times EBITDA. Clariant shareholders vote on the CD&R investment in January 2027."
+     ],
+     "sources": [
+      {
+       "title": "Clariant via GlobeNewswire: Clariant to become a global Consumer Solutions leader through the acquisition of Ashland",
+       "url": "https://www.globenewswire.com/news-release/2026/11/30/3411636/0/en/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-divestment-of-adsorbents.html"
+      },
+      {
+       "title": "MarketScreener: Clariant buys Ashland for $4.7bn and brings CD&R into its shareholder base",
+       "url": "https://www.marketscreener.com/quote/stock/CLARIANT-AG-9364981/news/Clariant-buys-Ashland-for-4-7bn-and-brings-CD-R-into-its-shareholder-base-54843919/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Macro",
+     "title": "India's GDP grew 7.9% in July to September, beating forecasts",
+     "visual": {
+      "type": "bars",
+      "title": "Real GDP growth, % (MoSPI; forecast from Ind-Ra)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Apr to Jun",
+        "value": 7.8,
+        "display": "7.8%"
+       },
+       {
+        "label": "Ind-Ra forecast",
+        "value": 7.6,
+        "display": "7.6%"
+       },
+       {
+        "label": "Jul to Sep",
+        "value": 7.9,
+        "display": "7.9%",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Official data show growth rose from 7.8% the quarter before. Manufacturing grew 9.3%, construction 9.8% and fixed investment 10.4%.",
+     "why": "Investment, not consumption, is leading. Strong growth also leaves the RBI freer to fight inflation at Friday's policy meeting.",
+     "say": "With investment leading growth, which of our India plans rely on consumer demand that is growing more slowly?",
+     "deeper": [
+      "MoSPI says nominal GDP grew 12.5% to Rs 89.84 lakh crore, and real growth for April to September was 7.9%, against 7.5% a year earlier. Private consumption grew 7.1%. Farm output grew only 2.1% as poor weather hurt food grain production.",
+      "Caveat: growth is below the 8.1% of the same quarter last year, and the wide gap between nominal and real growth reflects rising prices. Watch the RBI decision on 4 December."
+     ],
+     "sources": [
+      {
+       "title": "MoSPI: Press note on GDP estimates for Q2 2026-27",
+       "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+      },
+      {
+       "title": "Scroll: India's GDP grew at 7.9% in July-September quarter, says Centre",
+       "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Monday, 30 November",
+    "why": "Tech and chip stocks rebounded and Asia rallied. India jumped on foreign buying as oil ended November down almost 19%.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "26,150.55",
+      "change": 2.12
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "85,021.02",
+      "change": 2.02
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "60,070.75",
+      "change": 2.32
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,902.43",
+      "change": 0.92
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,674.49",
+      "change": 1.89
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,695.16",
+      "change": -0.03
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,373.68",
+      "change": -0.27
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,344.73",
+      "change": 0.65
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,479.21",
+      "change": 1.45
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "50,823.73",
+      "change": 0.1
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,661.86",
+      "change": 0.2,
+      "note": "Midday spot"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$95.66",
+      "change": 0.23,
+      "note": "Expiring January contract"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.35",
+      "change": -0.7,
+      "note": "Provisional close"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP via WUSA9: How major US stock indexes fared Monday 11/30/2026",
+      "url": "https://www.wusa9.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-monday-11302026/616-4ad75689-a56e-4af0-8c5e-9af2de8f3b14"
+     },
+     {
+      "title": "PTI via Deccan Herald: Rupee rebounds 65 paise to close at 92.35 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-4236402"
+     },
+     {
+      "title": "Armenpress: Asian Stocks up, 30-11-26",
+      "url": "https://armenpress.am/en/article/1266995"
+     },
+     {
+      "title": "The Edge: Europe Market Wrap 30 November",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-30-november-2026/"
+     },
+     {
+      "title": "Reuters via Kitco: Gold gains ground but interest rate bets set it up for third monthly decline",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-gains-ground-interest-rate-bets-set-it-third-monthly-decline"
+     },
+     {
+      "title": "Reuters via Yahoo Finance: Oil falls and marks first monthly loss since June",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Experience curve",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Strategy",
+     "title": "Experience curve: costs fall by a set share as volume doubles",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Count volume",
+        "note": "Track total units made since the start."
+       },
+       {
+        "label": "Measure cost",
+        "note": "Record unit cost at each doubling."
+       },
+       {
+        "label": "Find the rate",
+        "note": "A 20% fall per doubling is an 80% curve.",
+        "hot": true
+       },
+       {
+        "label": "Price ahead",
+        "note": "Price for tomorrow's cost to win volume."
+       }
+      ]
+     },
+     "what": "Each time total output doubles, unit cost tends to fall by a steady percentage, through learning, better tools and standard methods.",
+     "why": "Use it when deciding whether to chase volume, build in-house, or forecast a supplier's future costs.",
+     "say": "Plot our unit cost against total volume made. How much cheaper should the next doubling make us?",
+     "deeper": [
+      "T.P. Wright described the effect in aircraft building in 1936. Bruce Henderson, founder of the Boston Consulting Group, coined the term experience curve in the 1960s, and from 1968 BCG used it to argue that market share drives cost advantage.",
+      "Link to today: selling Trainium outside AWS would add volume, which is how experience curves cut cost. Caveat: the effect is hard to separate from economies of scale, and it does not run forever."
+     ],
+     "sources": [
+      {
+       "title": "Wikipedia: Experience curve effect",
+       "url": "https://en.wikipedia.org/wiki/Experience_curve_effect"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Evidence",
+     "title": "Wright found aircraft labour time fell 20% per doubling",
+     "visual": {
+      "type": "bars",
+      "title": "Cost fall per doubling of output, % (Wikipedia summary of studies)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Aircraft labour",
+        "value": 20,
+        "display": "20%",
+        "hot": true
+       },
+       {
+        "label": "Solar modules",
+        "value": 20,
+        "display": "20%"
+       },
+       {
+        "label": "Chip prices",
+        "value": 25,
+        "display": "25%"
+       }
+      ]
+     },
+     "what": "In 1936 Wright showed each doubling of aircraft built cut the labour per plane by about 20%. Solar module prices later followed a similar path.",
+     "why": "Cost advantage goes to whoever accumulates volume fastest, so early share can be worth more than early profit.",
+     "say": "Are we pricing for today's cost, or for where the curve will take our cost next year?",
+     "deeper": [
+      "BCG studies in the 1960s and 1970s found experience effects of 10% to 25% per doubling, and semiconductor prices fell about 25% per doubling in constant dollars. NASA lists typical rates: repetitive electronics work improves 5% to 10% per doubling, shipbuilding 15% to 20%.",
+      "Caveat: critics warn that expanding early to ride the curve can backfire when technology or demand shifts, and some apparent learning is really economies of scale."
+     ],
+     "sources": [
+      {
+       "title": "Wikipedia: Experience curve effect",
+       "url": "https://en.wikipedia.org/wiki/Experience_curve_effect"
+      },
+      {
+       "title": "Wikipedia: Learning curve",
+       "url": "https://en.wikipedia.org/wiki/Learning_curve"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "Nvidia supply chain: step 5 of 5",
+   "minutes": 2,
+   "track": {
+    "topic": "Nvidia and the chip supply chain",
+    "step": 5,
+    "total": 5,
+    "plan": [
+     "Who makes what, design to server",
+     "TSMC and advanced packaging",
+     "Memory and substrates",
+     "Export controls and geopolitics",
+     "Concentration risk and what to ask"
+    ],
+    "next": "How large language models work"
+   },
+   "cards": [
+    {
+     "tag": "Step 5 of 5",
+     "title": "Most top AI chips queue for one firm's packaging lines",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Map the chain",
+        "note": "List chip, memory, packaging and cloud suppliers."
+       },
+       {
+        "label": "Find chokepoints",
+        "note": "Nvidia holds about 60% of TSMC packaging capacity.",
+        "hot": true
+       },
+       {
+        "label": "Ask allocation",
+        "note": "Who gets chips first when supply is short?"
+       },
+       {
+        "label": "Plan alternates",
+        "note": "Second chip family, second cloud, second region."
+       }
+      ]
+     },
+     "what": "Advanced AI chips are joined to memory by TSMC's CoWoS packaging. Morgan Stanley estimated Nvidia holds about 60% of that 2026 capacity.",
+     "why": "When one supplier and one buyer dominate a step, everyone else waits in line. Packaging is now the main supply limit.",
+     "say": "Ask each AI vendor which chips and factories sit behind their service, and their backup if supply tightens.",
+     "deeper": [
+      "Morgan Stanley put Broadcom, which makes Google's custom chips, at about 15% of TSMC's 2026 packaging capacity and AMD at about 11%. TSMC is expanding fast, but analysts say access to packaging now carries more value than cash for chipmakers. Amazon says how many Trainium systems it can sell outside depends on its TSMC allocation.",
+      "That completes this track. Next: how large language models work, in five steps."
+     ],
+     "sources": [
+      {
+       "title": "TipRanks: TSMC ramps up AI chip packaging while Nvidia controls most 2026 capacity",
+       "url": "https://www.tipranks.com/news/tsmc-expands-ai-chip-packaging-as-supply-limits-shift"
+      },
+      {
+       "title": "Dataconomy: Amazon plans to sell Trainium AI chips externally by late 2027",
+       "url": "https://dataconomy.com/2026/11/30/amazon-plans-to-sell-trainium-ai-chips-externally-by-late/"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "OpenAI, 2019: released GPT-2 in stages",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Launch decision",
+     "title": "OpenAI held back GPT-2 in 2019 and released it over nine months",
+     "visual": {
+      "type": "bars",
+      "title": "Reader credibility score out of 10 (OpenAI, Cornell survey)",
+      "items": [
+       {
+        "label": "355M model",
+        "value": 6.07,
+        "display": "6.07"
+       },
+       {
+        "label": "774M model",
+        "value": 6.72,
+        "display": "6.72"
+       },
+       {
+        "label": "1.5B model",
+        "value": 6.91,
+        "display": "6.91",
+        "hot": true
+       }
+      ]
+     },
+     "what": "In February 2019 OpenAI withheld its full GPT-2 text model over misuse fears, releasing smaller versions first and the 1.5 billion version in November.",
+     "why": "OpenAI reported no evidence of misuse in that time. Its detector caught about 95% of text from the largest model.",
+     "say": "Stage risky launches: release small, watch real use, publish what you learn, then scale.",
+     "deeper": [
+      "Readers in a Cornell survey rated text from the 1.5 billion parameter model 6.91 out of 10 for credibility, against 6.07 for the 355 million version. Researchers at the Middlebury Institute showed the model could be tuned to write extremist propaganda.",
+      "Caveat: OpenAI admitted that motivated groups could build similar models without its release, and larger models had appeared since August. Link to today: Anthropic's delayed model revives the same choice between speed and caution."
+     ],
+     "sources": [
+      {
+       "title": "OpenAI: GPT-2: 1.5B release",
+       "url": "https://openai.com/index/gpt-2-1-5b-release/"
+      },
+      {
+       "title": "arXiv: Release Strategies and the Social Impacts of Language Models",
+       "url": "https://arxiv.org/abs/1908.09203"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Diffie and Hellman, 1976: New Directions in Cryptography",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Paper, 1976",
+     "title": "Diffie and Hellman, 1976: New Directions in Cryptography",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Public key"
+       },
+       {
+        "label": "Private key"
+       },
+       {
+        "label": "Shared secret",
+        "hot": true
+       },
+       {
+        "label": "Digital signatures"
+       }
+      ]
+     },
+     "what": "Two strangers can agree a secret key over an open channel, using a public key anyone can see and a private key only one holds.",
+     "why": "It founded public-key cryptography, which secures most internet traffic. Diffie and Hellman won the 2015 Turing Award for it.",
+     "say": "Trust online rests on maths problems being hard; if that changes, every lock needs changing.",
+     "deeper": [
+      "Published in IEEE Transactions on Information Theory, the paper also proposed digital signatures. ACM says these ideas underpin most security protocols used on the internet today. Link to today: Anthropic's research targets lattice methods, the maths chosen for the new standards replacing older public-key schemes. Caveat: future quantum computers could break the 1976 key-exchange method, which is why those new standards exist."
+     ],
+     "sources": [
+      {
+       "title": "ACM: Cryptography pioneers receive ACM A.M. Turing Award",
+       "url": "https://www.acm.org/media-center/2016/march/turing-award-2015"
+      },
+      {
+       "title": "History of Information: Diffie and Hellman, New Directions in Cryptography",
+       "url": "https://historyofinformation.com/detail.php?id=1807"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Post-quantum cryptography",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Post-quantum cryptography",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Inventory encryption",
+        "hot": true
+       },
+       {
+        "label": "Pick standards"
+       },
+       {
+        "label": "Test vendors"
+       },
+       {
+        "label": "Migrate systems"
+       }
+      ]
+     },
+     "what": "Encryption designed to stay secure even against future quantum computers. NIST published the first three standards in August 2024.",
+     "why": "Anthropic's research on attacking lattice maths, the basis of two NIST standards, puts the strength of these new methods in the spotlight.",
+     "say": "Before we sign long data contracts, let's ask vendors when they will support post-quantum cryptography.",
+     "deeper": [
+      "FIPS 203 covers general encryption using ML-KEM, and FIPS 204 covers digital signatures using ML-DSA; both rely on lattice problems. FIPS 205 offers a hash-based signature method as an alternative. NIST urged administrators to start moving right away because full migration takes time. Caveat: Anthropic says its results have no practical effect on today's systems."
+     ],
+     "sources": [
+      {
+       "title": "NIST: NIST releases first 3 finalized post-quantum encryption standards",
+       "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+      },
+      {
+       "title": "CBS News: Anthropic says unreleased Claude models found theoretical way to crack internet encryption",
+       "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "Do we know which of our systems use public-key encryption, and who owns the plan to replace it?",
+    "context": "Anthropic says unreleased AI models found a theoretical attack on lattice encryption. It is not practical yet, but migrations take years and start with an inventory."
+   }
+  }
+ ]
+}
