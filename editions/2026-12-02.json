@@ -1,0 +1,672 @@
+{
+ "v": 4,
+ "date": "2026-12-02",
+ "label": "Wednesday, 2 December 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "Warren Buffett dies at 96, six decades after taking over Berkshire",
+     "visual": {
+      "type": "stat",
+      "value": "$371B",
+      "label": "Berkshire's 2025 revenue; it employs 387,000 people (Business Wire)"
+     },
+     "what": "Berkshire said its chairman emeritus died peacefully on Tuesday. He took control of a struggling textile mill in 1965 and built a conglomerate.",
+     "why": "Greg Abel, CEO since January, now allocates Berkshire's capital without Buffett in the background. Investors will watch his first big moves.",
+     "say": "Buffett's edge was patience and plain letters to owners. What would our investors learn from reading ours?",
+     "deeper": [
+      "Berkshire gave no cause of death. Buffett retired as chairman in September 2026; his son Howard now chairs the board. Abel's tribute says Buffett entrusted his Berkshire holdings to his children Susie, Howard and Peter. In November he converted 6,150 Class A shares into Class B shares for four family foundations.",
+      "Caveat: Berkshire shares slipped only about 1% after hours, according to market reports. The company will honour him at its next annual meeting. Watch whether Abel changes how Berkshire deploys cash."
+     ],
+     "sources": [
+      {
+       "title": "Business Wire: Berkshire Hathaway announces the passing of Warren E. Buffett, its Chairman Emeritus",
+       "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+      },
+      {
+       "title": "CNBC: Warren Buffett, the billionaire sage of investing, dies at age 96",
+       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "White House says a US stake in Nvidia should be taken seriously",
+     "visual": {
+      "type": "stat",
+      "value": "9.9%",
+      "label": "Stake the US government took in Intel in August 2025, for $8.9 billion"
+     },
+     "what": "Semafor reports Trump is serious about a government stake in Nvidia. No approach has been made, and no size, price or timing is known.",
+     "why": "Unlike Intel, Nvidia needs no state money. A stake would deepen government sway over the main supplier of AI chips.",
+     "say": "If governments take stakes in our key suppliers, how should our contracts and risk reviews change?",
+     "deeper": [
+      "Jensen Huang, reinstated as CEO last week after Trump intervened, gave closed-door testimony to two House committees on Tuesday. He said he did not believe Alice Huang, a former Megaspeed executive with whom he had a relationship, was a spy, and that Nvidia complies with export controls. A public Senate Banking hearing follows on Thursday.",
+      "Caveat: the Intel stake largely converted CHIPS Act grants, so it is unclear what Nvidia would get in return. Nvidia is creating a chief compliance officer role and adding chip location checks for overseas clouds."
+     ],
+     "sources": [
+      {
+       "title": "Stocktwits via Yahoo Finance: Trump reportedly serious about US stake in Nvidia ahead of Jensen Huang's Capitol Hill appearance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-serious-us-stake-114117385.html"
+      },
+      {
+       "title": "AP via PBS News: Nvidia's Jensen Huang appears for questioning on Capitol Hill",
+       "url": "https://www.pbs.org/newshour/amp/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill"
+      }
+     ]
+    },
+    {
+     "tag": "Geopolitics",
+     "title": "Iran says three tankers hit mines leaving Hormuz; oil jumps nearly 5%",
+     "visual": {
+      "type": "stat",
+      "value": "+4.8%",
+      "label": "Brent crude's rise on Tuesday, settling at $94.79 a barrel"
+     },
+     "what": "Iran's Revolutionary Guards said three tankers using an unauthorised route struck mines and caught fire near Oman's Musandam peninsula.",
+     "why": "Iran's parliament speaker threatened to stop all Gulf oil exports if Iran cannot export its own under the US naval blockade.",
+     "say": "Which of our shipments, fuel contracts or Gulf clients depend on Hormuz staying open this quarter?",
+     "deeper": [
+      "The claims could not be independently verified; the Guards did not name the vessels or report casualties. US crude rose about 4.9% to $86.41. MUFG analysts noted Houthi attacks on Saudi energy sites but said Middle East supply is still reaching world markets.",
+      "Caveat: the jump only partly reverses Brent's fall of nearly 19% in November. Iran has offered to reopen the strait if the US lifts its blockade, but indirect talks have stalled."
+     ],
+     "sources": [
+      {
+       "title": "The National: Oil up nearly 5% on supply concerns amid rising regional tension",
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+      },
+      {
+       "title": "The Circuitry: Brent settles at $94.79 and WTI at $86.41 as oil jumps nearly 5%",
+       "url": "https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Operating model",
+     "title": "Most firms use AI for personal tasks; few run agents across functions",
+     "visual": {
+      "type": "bars",
+      "title": "Share of CIOs, % (Accenture CIO Pulse, 300 leaders)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Personal productivity",
+        "value": 70,
+        "display": "70%"
+       },
+       {
+        "label": "Cross-function agents",
+        "value": 37,
+        "display": "37%",
+        "hot": true
+       },
+       {
+        "label": "Agentic architecture planned",
+        "value": 27,
+        "display": "27%"
+       }
+      ]
+     },
+     "what": "Accenture surveyed 300 tech leaders: 70% use AI mainly for individual productivity; only 37% run agent workflows that span functions.",
+     "why": "Value sits in redesigned end-to-end processes, not copilots. Yet 49% still route agent actions through manual approvals.",
+     "say": "Name one cross-functional process we could redesign around agents, with clear owners and escalation rules.",
+     "deeper": [
+      "Governance is the main brake: 54% name governance and responsible-AI concerns as their top barrier to scaling, and only 32% rate their AI governance as advanced or leading. CIOs expect innovation and AI to rise from 28% to 39% of IT budgets within two years, and 97% saw token use rise in the past year.",
+      "Caveat: Accenture sells AI consulting, so this is a vendor survey, fielded in August and September 2026. Watch whether budgets really shift away from core operations."
+     ],
+     "sources": [
+      {
+       "title": "Accenture: CIO Pulse Survey, enterprise AI readiness insights",
+       "url": "https://www.accenture.com/en/insights/ai-data/cio-pulse-survey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Targa pays $13.3 billion for Kinetik to widen its Permian gas network",
+     "visual": {
+      "type": "bars",
+      "title": "Permian gas processing, billion cubic feet a day (Targa)",
+      "items": [
+       {
+        "label": "Kinetik adds",
+        "value": 2.8,
+        "display": "2.8"
+       },
+       {
+        "label": "Targa after deal",
+        "value": 14,
+        "display": "14",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Kinetik holders get $26.25 cash plus 0.1042 Targa shares, worth $56 at signing. The price includes about $4.1 billion of debt.",
+     "why": "Leadership is buying volume to feed its wellhead-to-export system, adding fee-based cash flow that holds up when gas prices swing.",
+     "say": "Where would buying a neighbour's network fill our capacity faster than building our own?",
+     "deeper": [
+      "Targa says the deal lifts its Permian processing footprint about 25% to roughly 14 billion cubic feet a day, adding about 4,000 miles of gathering pipeline and stakes in the Permian Highway gas and Shin Oak NGL pipelines. It expects mid-single-digit accretion to adjusted cash flow per share.",
+      "Caveat: leverage rises to about 4.0 times at closing, the top of Targa's target range, and it will issue about 17.3 million shares. Closing is expected in the first quarter of 2027, pending antitrust clearance."
+     ],
+     "sources": [
+      {
+       "title": "Targa via Business Wire: Targa Resources Corp. to acquire Kinetik Holdings Inc. in an immediately accretive transaction",
+       "url": "https://www.businesswire.com/news/home/20261130895671/en/Targa-Resources-Corp.-to-Acquire-Kinetik-Holdings-Inc.-in-an-Immediately-Accretive-Transaction"
+      },
+      {
+       "title": "OilPrice.com: Targa to buy Kinetik for $13.3 billion in Permian gas megadeal",
+       "url": "https://oilprice.com/Company-News/Targa-to-Buy-Kinetik-for-133-Billion-in-Permian-Gas-Megadeal.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Macro",
+     "title": "India's factory output jumps 13.2% in October, helped by a weak base",
+     "visual": {
+      "type": "bars",
+      "title": "Growth in October, % (MoSPI via The Policy Edge)",
+      "unit": "%",
+      "items": [
+       {
+        "label": "All industry",
+        "value": 13.2,
+        "display": "13.2%",
+        "hot": true
+       },
+       {
+        "label": "Manufacturing",
+        "value": 14.3,
+        "display": "14.3%"
+       },
+       {
+        "label": "Capital goods",
+        "value": 22.5,
+        "display": "22.5%"
+       }
+      ]
+     },
+     "what": "Manufacturing grew 14.3%, capital goods 22.5% and electricity and gas 21%. All 23 manufacturing groups grew; mining fell 0.6%.",
+     "why": "Strong output adds to the case for an RBI rate rise. The central bank announces its decision on Friday.",
+     "say": "Are we reading this as a boom, or as recovery from last October's slump?",
+     "deeper": [
+      "Output had shrunk 0.9% in October 2025, so the comparison base is low. September growth was revised to about 6.3%. Growth for April to October was 7.6%, against 3.7% a year earlier. The data follow 7.9% GDP growth in July to September.",
+      "Caveat: these are quick estimates and are often revised. A Mirae Asset Sharekhan analyst told PTI that strong data raise the odds of an RBI hike. Foreign investors bought a net Rs 604 crore of shares on Tuesday."
+     ],
+     "sources": [
+      {
+       "title": "The Policy Edge: India's industrial output grows 13.2% in October 2026 as all manufacturing groups expand",
+       "url": "https://www.policyedge.in/p/indias-industrial-output-grows-132-in-october-2026-as-all-manufacturing-groups-expand"
+      },
+      {
+       "title": "PTI via ThePrint: Rupee slips 2 paise against US dollar",
+       "url": "https://theprint.in/economy/rupee-slips-2-paise-against-us-dollar-3/3114658/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Tuesday, 1 December",
+    "why": "Chip stocks lifted Wall Street and Europe gained as inflation eased, but Indian shares fell as oil jumped nearly 5%.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "25,893.25",
+      "change": -0.98
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "84,483.08",
+      "change": -0.63
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "60,355.85",
+      "change": 0.47
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,800.89",
+      "change": -0.44
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,653.22",
+      "change": -0.58
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,785.39",
+      "change": 0.84
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,558",
+      "change": 0.73
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,404.20",
+      "change": 0.81
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,800.05",
+      "change": 1.31
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "50,935.33",
+      "change": 0.22
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,601.26",
+      "change": -0.81,
+      "note": "Late London spot"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$94.79",
+      "change": 4.81,
+      "note": "February contract"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.42",
+      "change": 0.02,
+      "note": "PTI close"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP via Greenwich Time: How major US stock indexes fared Tuesday 12/1/2026",
+      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php"
+     },
+     {
+      "title": "PTI via ThePrint: Rupee slips 2 paise against US dollar",
+      "url": "https://theprint.in/economy/rupee-slips-2-paise-against-us-dollar-3/3114658/"
+     },
+     {
+      "title": "Armenpress: Asian Stocks down, 01-12-26",
+      "url": "https://armenpress.am/en/article/1267107"
+     },
+     {
+      "title": "London South East: FTSE 100 ends higher as US rally gathers strength",
+      "url": "https://www.lse.co.uk/news/london-market-close-ftse-100-ends-higher-as-us-rally-gathers-strength-soxsbrc9web1jlf.html"
+     },
+     {
+      "title": "Longbridge: European stocks close 0.75% higher; oil, gas and mining shares rally",
+      "url": "https://longbridge.com/en/news/307389223"
+     },
+     {
+      "title": "The Circuitry: Brent settles at $94.79 and WTI at $86.41 as oil jumps nearly 5%",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Margin of safety",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Finance",
+     "title": "Margin of safety: pay far less than your estimate of value",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Estimate value",
+        "note": "Make a rough, honest estimate of what it is worth."
+       },
+       {
+        "label": "Demand a gap",
+        "note": "Pay far below the estimate, not slightly below.",
+        "hot": true
+       },
+       {
+        "label": "Expect to wait",
+        "note": "Prices can fall further before value shows."
+       },
+       {
+        "label": "Apply widely",
+        "note": "Use it for deals, capacity, budgets and deadlines."
+       }
+      ]
+     },
+     "what": "The gap between what something is worth and what you pay. A wide gap protects you when your estimate or your luck is wrong.",
+     "why": "Use it for acquisitions, capital projects, hiring plans and deadlines: anywhere your forecast could be badly off.",
+     "say": "For our next big commitment, what buffer do we have if our base case is 30% too optimistic?",
+     "deeper": [
+      "Benjamin Graham and David Dodd coined the term in their 1934 book Security Analysis, and Graham developed it in The Intelligent Investor. Graham stressed that the margin always depends on the price paid. Buffett compared it to building a bridge for 30,000 pound loads but driving only 10,000 pound trucks across it.",
+      "Link to today: Buffett, who died on Tuesday, made the idea famous. Caveat: intrinsic value is only an estimate, and a low price can signal real decline rather than a bargain."
+     ],
+     "sources": [
+      {
+       "title": "Wikipedia: Margin of safety (financial)",
+       "url": "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Evidence",
+     "title": "Buffett bought Washington Post shares at a quarter of their value",
+     "visual": {
+      "type": "bars",
+      "title": "Berkshire's Washington Post stake, $ million (1985 letter)",
+      "items": [
+       {
+        "label": "Cost, 1973",
+        "value": 10.6,
+        "display": "10.6"
+       },
+       {
+        "label": "Value, 1974",
+        "value": 8,
+        "display": "8"
+       },
+       {
+        "label": "Value, 1985",
+        "value": 221,
+        "display": "221",
+        "hot": true
+       }
+      ]
+     },
+     "what": "In mid-1973 Berkshire paid $10.6 million for Washington Post shares, at no more than a quarter of the business's value.",
+     "why": "A year later it was worth $8 million. The margin let Buffett hold on; by 1985 it was worth $221 million.",
+     "say": "Cheap is not enough. Are we paying far below our value estimate, or just below the last price?",
+     "deeper": [
+      "Buffett wrote in his 1985 letter that after his purchase the market marked the stock down to well below 20 cents per dollar of intrinsic value. The 1985 figure combines the year-end value of the holding with proceeds from shares the company bought back.",
+      "The lesson: a margin of safety does not prevent paper losses; it makes them survivable. Caveat: it worked because the business itself kept growing, which no margin can guarantee."
+     ],
+     "sources": [
+      {
+       "title": "Berkshire Hathaway: Chairman's letter, 1985",
+       "url": "https://www.berkshirehathaway.com/letters/1985.html"
+      },
+      {
+       "title": "Wikipedia: Margin of safety (financial)",
+       "url": "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "How LLMs work: step 1 of 5",
+   "minutes": 2,
+   "track": {
+    "topic": "How large language models work",
+    "step": 1,
+    "total": 5,
+    "plan": [
+     "Tokens and next-word prediction",
+     "Training on huge text sets",
+     "Transformers and attention",
+     "Fine-tuning and alignment",
+     "Limits, cost and what to ask"
+    ],
+    "next": "Retrieval (RAG) and vector databases"
+   },
+   "cards": [
+    {
+     "tag": "Step 1 of 5",
+     "title": "Language models read and write in tokens, one at a time",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Split text",
+        "note": "Text is cut into tokens, often pieces of words."
+       },
+       {
+        "label": "Predict next",
+        "note": "The model scores which token should come next.",
+        "hot": true
+       },
+       {
+        "label": "Pick one",
+        "note": "It chooses a token and adds it."
+       },
+       {
+        "label": "Repeat",
+        "note": "The loop runs until the answer is done."
+       }
+      ]
+     },
+     "what": "Models break text into tokens, roughly four characters each, then predict the next token again and again to build an answer.",
+     "why": "Tokens are the unit of cost and memory. You pay per token, and the context window caps tokens per request.",
+     "say": "Paste a page of your own writing into a tokenizer tool and see how many tokens it uses.",
+     "deeper": [
+      "OpenAI's rule of thumb for English: one token is about four characters, or three quarters of a word, so 100 tokens is about 75 words. Input, cached input and output tokens can be priced differently, and exact counts vary by model. Accenture found 97% of firms saw token use rise in the past year.",
+      "Next: how models learn from huge sets of text. Caveat: OpenAI is a vendor, and other providers split text into tokens differently."
+     ],
+     "sources": [
+      {
+       "title": "OpenAI Help Center: Understanding and counting tokens",
+       "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "Berkshire, 1985: closed its founding textile mills",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Exit decision",
+     "title": "Buffett shut Berkshire's loss-making textile mills in 1985",
+     "visual": {
+      "type": "stat",
+      "value": "$26",
+      "label": "Scrap price per loom in 1985; Berkshire paid $5,000 each in 1981"
+     },
+     "what": "Buffett kept the struggling mills running for years to protect jobs. In July 1985 he decided to close them.",
+     "why": "Equipment that cost about $13 million fetched $163,122. Nine years of sales totalling $530 million had produced a $10 million loss.",
+     "say": "Set exit tests before you need them; loyalty to a business should not outlast its economics.",
+     "deeper": [
+      "In his 1985 letter Buffett said he stayed because the mills were important local employers, managers were candid, workers cooperated and modest cash returns seemed likely. By mid-1985 he concluded the cash drain would continue. Modern looms bought for $5,000 in 1981 found no takers at $50.",
+      "Caveat: the choice reflected values as well as numbers, and Buffett admitted he had believed what he preferred to believe. Link to today: the mill he took over in 1965 became the conglomerate he leaves behind."
+     ],
+     "sources": [
+      {
+       "title": "Berkshire Hathaway: Chairman's letter, 1985",
+       "url": "https://www.berkshirehathaway.com/letters/1985.html"
+      },
+      {
+       "title": "Business Wire: Berkshire Hathaway announces the passing of Warren E. Buffett, its Chairman Emeritus",
+       "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Mazzucato, 2013: The Entrepreneurial State",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Book, 2013",
+     "title": "Mazzucato, 2013: The Entrepreneurial State",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Public research"
+       },
+       {
+        "label": "State takes risk",
+        "hot": true
+       },
+       {
+        "label": "Firms scale up"
+       },
+       {
+        "label": "Who gets returns?"
+       }
+      ]
+     },
+     "what": "Mazzucato argues the state often makes the earliest, riskiest bets that markets later build on, from the internet to GPS.",
+     "why": "It frames debates on industrial policy and whether taxpayers should share the upside, as with government equity stakes.",
+     "say": "When public money takes the early risk, the public can fairly ask for a share of the reward.",
+     "deeper": [
+      "Mazzucato says the iPhone's internet, GPS, touch-screen display and Siri all grew from government funding, and that the state has shaped and created markets, not only fixed their failures. Link to today: the White House is weighing a stake in Nvidia after taking 9.9% of Intel. Caveat: critics such as Nesta's Stian Westlake argue that firms take more risk than she allows, and that her clawback ideas do not stack up."
+     ],
+     "sources": [
+      {
+       "title": "Mariana Mazzucato: The Entrepreneurial State",
+       "url": "https://marianamazzucato.com/books/the-entrepreneurial-state/"
+      },
+      {
+       "title": "Nesta: Some thoughts on The Entrepreneurial State",
+       "url": "https://www.nesta.org.uk/blog/some-thoughts-on-the-entrepreneurial-state/"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Golden share",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Golden share",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "State sells"
+       },
+       {
+        "label": "Keeps one share"
+       },
+       {
+        "label": "Vetoes key moves",
+        "hot": true
+       },
+       {
+        "label": "Courts test it"
+       }
+      ]
+     },
+     "what": "A special share that lets its holder, usually a government, approve or block key decisions while owning almost nothing.",
+     "why": "Washington holds one in U.S. Steel and now weighs a stake in Nvidia, reviving debate on state control of strategic firms.",
+     "say": "Before selling a strategic unit, ask whether a golden share or similar state veto will be the price of approval.",
+     "deeper": [
+      "The term arose in the 1980s when Britain kept golden shares in companies it privatised. European courts later struck several down, including Britain's in airports operator BAA in 2003. Under the 2025 Nippon Steel purchase of U.S. Steel, the US golden share lets the president veto moves such as changing the headquarters or shifting jobs abroad, and appoint one independent director. Caveat: a plain equity stake, like Intel's, is not a golden share."
+     ],
+     "sources": [
+      {
+       "title": "Wikipedia: Golden share",
+       "url": "https://en.wikipedia.org/wiki/Golden_share"
+      },
+      {
+       "title": "Holland & Knight: Nippon Steel and U. S. Steel announce finalized merger agreement",
+       "url": "https://www.hklaw.com/en/insights/publications/2025/06/nippon-steel-and-us-steel-announce-finalized-merger-agreement"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "If Washington took a stake in Nvidia, should we treat our AI chip supply as a political risk?",
+    "context": "The White House calls a US stake in Nvidia a serious idea. State owners can shape exports, pricing and allocation, so supplier reviews may need a policy lens."
+   }
+  }
+ ]
+}
