@@ -1,0 +1,631 @@
+{
+ "v": 4,
+ "date": "2026-12-03",
+ "label": "Thursday, 3 December 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "AI borrowing tops $500 billion this year, and data-centre bonds lag",
+     "visual": {
+      "type": "stat",
+      "value": "$500B",
+      "label": "AI-related debt issued so far in 2026, per LSEG data cited by Reuters"
+     },
+     "what": "Firms have borrowed over $500 billion for AI this year. Hyperscalers raised $279 billion, more than 2.5 times their 2025 total.",
+     "why": "Data-centre project bonds are being sold harder than big-cloud bonds, so weaker borrowers pay more to fund AI.",
+     "say": "Which of our AI bets rely on borrowed money, and what if funding gets costlier?",
+     "deeper": [
+      "A Reuters analysis of 110 LSEG-covered bonds found spreads on data-centre project bonds widened by a median 118 basis points over three months. Big cloud firms saw 18 basis points and chipmakers 30.",
+      "Funding has also moved beyond hyperscaler bonds into private credit and securities backed by data-centre leases. Watch whether the split between strong and weak borrowers keeps growing."
+     ],
+     "sources": [
+      {
+       "title": "Reuters via Investing.com: AI debt selloff exposes growing divide in financing its growth",
+       "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+      },
+      {
+       "title": "Reuters via The Star: AI debt selloff exposes growing divide",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "Lawmakers say Huang admitted some Nvidia chips were diverted to China",
+     "visual": {
+      "type": "stat",
+      "value": "11 hrs",
+      "label": "Length of Huang's closed-door questioning by two House committees"
+     },
+     "what": "House committees questioned Huang for over 11 hours. Rep. Meeks says he admitted some chips reached China. Nvidia says it complied.",
+     "why": "Export-control scrutiny can reshape chip supply and customer rules, and Nvidia is the AI supply chain's key supplier.",
+     "say": "Do any of our AI plans depend on chips whose export status could change?",
+     "deeper": [
+      "The account of Huang's admission comes from lawmakers, and he denied knowingly breaking export rules. Reports say he also denied giving sensitive information to a Megaspeed executive that lawmakers suspected of being a Chinese intelligence asset. Neither Nvidia nor Huang has been charged.",
+      "Huang is due to testify in public before the Senate Banking Committee on Thursday. Watch for new export rules and for how cloud buyers rewrite their chip supply terms."
+     ],
+     "sources": [
+      {
+       "title": "CNBC: Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+      },
+      {
+       "title": "OPB: Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+       "url": "https://www.opb.org/article/2026/12/02/nvidia-ceo-tells-congress-he-didn-t-compromise-national-security/"
+      }
+     ]
+    },
+    {
+     "tag": "Policy",
+     "title": "Trump to sign law fast-tracking power plants and data centres",
+     "visual": {
+      "type": "stat",
+      "value": "249-176",
+      "label": "House vote passing the permitting bill, after a 62-33 Senate vote"
+     },
+     "what": "The Bipartisan American Affordability and Jobs Act speeds federal reviews of power plants, grid lines and data centres. Signing is Thursday.",
+     "why": "Power is a bottleneck for AI. One report says data centres of 20 megawatts or more must fund the extra supply.",
+     "say": "Where will our data-centre power come from, and who pays if the rules change?",
+     "deeper": [
+      "The law changes how Washington reviews large projects, including transmission lines, gas pipelines, data centres, nuclear plants, mines, and wind and solar farms. One summary says FERC must issue a policy within 90 days on how transmission costs are shared with data centres.",
+      "A White House energy official says it will unlock over $1.5 trillion of investment. That is an administration claim, not independently checked. Democratic leaders opposed it, citing weaker environmental review."
+     ],
+     "sources": [
+      {
+       "title": "EnergyNow: Trump to sign energy permitting bill on Thursday, White House official says",
+       "url": "https://energynow.com/2026/12/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says/"
+      },
+      {
+       "title": "Startup Fortune: Congress sends Trump the BAAJA permitting bill",
+       "url": "https://startupfortune.com/congress-sends-trump-the-baaja-permitting-bill-to-speed-data-centers-and-power-plants/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "AI economics",
+     "title": "Salesforce beats on sales but guides low; investors want proof AI pays",
+     "visual": {
+      "type": "bars",
+      "title": "Salesforce Q4 revenue, $B: LSEG consensus vs company guide midpoint",
+      "unit": "$B",
+      "items": [
+       {
+        "label": "Analyst view",
+        "value": 12.34,
+        "display": "$12.34B"
+       },
+       {
+        "label": "Guide midpoint",
+        "value": 12.22,
+        "display": "$12.22B",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Revenue rose 13% to $11.63 billion, a record. Q4 guidance came in below estimates, and shares fell about 10% after hours.",
+     "why": "No Agentforce revenue figure was given, only 7.2 billion agentic work units. Investors want AI tied to money.",
+     "say": "What usage metric proves our AI spend turns into revenue or savings?",
+     "deeper": [
+      "Salesforce guided Q4 revenue to $12.14 billion to $12.29 billion against a consensus near $12.34 billion. It raised its full-year revenue midpoint by $75 million. The midpoint shown in the chart is our own average of the range.",
+      "Salesforce is a vendor and reports its own metrics, and usage units are not revenue. Watch whether it starts to publish an Agentforce revenue number, and whether buyers move to outcome-based pricing."
+     ],
+     "sources": [
+      {
+       "title": "Investing.com: Salesforce beats Q3 2026 estimates, shares tumble after hours",
+       "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889"
+      },
+      {
+       "title": "MLQ: Salesforce falls 10% after hours as Q4 forecast trails estimates",
+       "url": "https://mlq.ai/news/salesforce-falls-10-after-hours-as-q4-forecast-trails-estimates/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Restructuring",
+     "title": "Ford ends Cologne car production in 2028, hitting 2,300 jobs",
+     "visual": {
+      "type": "stat",
+      "value": "2,300",
+      "label": "Positions affected at Ford's Cologne Niehl plant"
+     },
+     "what": "Ford will stop building vehicles at Cologne Niehl in June 2028. Parts manufacturing continues. Ford says the plant cannot be made profitable.",
+     "why": "Leadership chose a full exit over more patching after more than a decade of European passenger-car losses.",
+     "say": "Which of our units survive only because leaving feels too costly?",
+     "deeper": [
+      "Ford cites high labour, energy and material costs, and cheaper Chinese rivals. It will focus Europe on commercial vehicles and five new passenger models by 2029, with Renault and a Geely venture in Valencia sharing costs. It will spend $45 million on its Merkenich campus and form a task force on the Niehl site.",
+      "Yahoo Finance reports the exit could cost up to $2.2 billion, about $600 million non-cash. That is a secondary report, not in Ford's release."
+     ],
+     "sources": [
+      {
+       "title": "Ford: Ford to End Vehicle Production at Cologne Niehl in June 2028",
+       "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement"
+      },
+      {
+       "title": "Yahoo Finance: Ford's exit from German car making will cost up to $2.2 billion",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/ford-exit-german-car-making-212215976.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Macro watch",
+     "title": "Rupee falls past 93 after RBI eases oil firms' dollar curbs",
+     "visual": {
+      "type": "stat",
+      "value": "92.98",
+      "label": "Rupees per US dollar at Wednesday's close, down about 55 paise"
+     },
+     "what": "The rupee closed near 92.98 per dollar, a near two-week low. RBI let state refiners buy half their dollars on the open market.",
+     "why": "Imported-cost pressure rises ahead of the RBI's decision on Friday; economists mostly expect a 25 basis point hike.",
+     "say": "How much of our cost base is dollar-linked, and are we hedged?",
+     "deeper": [
+      "The rupee touched 91.56 on Tuesday, its strongest in over eight months, then reversed. Traders cited portfolio outflows and dollar demand from a state refiner. The dollar index hit a near 21-month high.",
+      "The rate view comes from a November Reuters poll reported second-hand: 56 of 61 economists expected 25 basis points, taking the repo rate to 5.75%. Treat it as dated. The RBI decision is due on Friday 4 December."
+     ],
+     "sources": [
+      {
+       "title": "TradingView: Rupee falls past 93 as RBI eases oil firms' dollar buying curbs",
+       "url": "https://www.tradingview.com/news/moodys:797f8ab9c4c83:0-rupee-falls-past-93-as-rbi-eases-oil-firms-dollar-buying-curbs/"
+      },
+      {
+       "title": "Startup Fortune: Rupee slides to 93 per dollar after RBI rolls back FX support",
+       "url": "https://startupfortune.com/rupee-slides-to-93-per-dollar-after-rbi-rolls-back-fx-support-for-oil-refiners/"
+      },
+      {
+       "title": "SME Futures: RBI MPC December 2026, 25 bps repo rate hike expected",
+       "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Wednesday, 2 December",
+    "why": "Oil rose on Hormuz tanker reports and Europe gained, but a Nvidia slide kept the Nasdaq lower and Indian IT stocks fell.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "25,670.00",
+      "change": -0.86
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "83,630.69",
+      "change": -1.01
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "60,632.73",
+      "change": 0.46
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,663.35",
+      "change": -0.6
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,667.76",
+      "change": 0.4
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,924.10",
+      "change": 1.29
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,815.47",
+      "change": 1.0
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,401.26",
+      "change": -0.04
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,689.01",
+      "change": -0.45
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "51,257.32",
+      "change": 0.63
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,651.90",
+      "change": 1.43,
+      "note": "Comex settle"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$95.33",
+      "change": 0.57,
+      "note": "Futures settle"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.98",
+      "change": 0.61,
+      "note": "Close"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP via Seattle Times: How major US stock indexes fared Wednesday 12/2/2026",
+      "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-2-2026/"
+     },
+     {
+      "title": "Armenpress: Asian Stocks - 02-12-26",
+      "url": "https://armenpress.am/en/article/1267205"
+     },
+     {
+      "title": "MLQ (CNBC data): European stocks close 1.2% higher as argenx soars 17%",
+      "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/"
+     },
+     {
+      "title": "Business Standard: Stock Market Close, Sensex slumps 852 pts, Nifty at 25,670",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+     },
+     {
+      "title": "Goldseek: Comex Gold Settles 1.43% Higher at $3651.90",
+      "url": "https://goldseek.com/article/comex-gold-settles-143-higher-365190"
+     },
+     {
+      "title": "The Private Banker: Oil extends rally as Iran reports tanker mine strikes in Hormuz",
+      "url": "https://leprivatebanker.com/2026/12/02/oil-extends-rally-as-iran-reports-tanker-mine-strikes-in-hormuz-with-brent-at-95-33-after-a-4-jump/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Exit barriers",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Concept",
+     "title": "Exit barriers keep firms trapped in businesses that lose money",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Specialised assets",
+        "note": "Plants and kit are hard to sell."
+       },
+       {
+        "label": "Jobs and promises",
+        "note": "Severance, unions and contracts raise leaving costs."
+       },
+       {
+        "label": "Pride and ties",
+        "note": "Managers resist admitting a bet failed."
+       },
+       {
+        "label": "Staying too long",
+        "note": "Losses run on and capacity stays.",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Exit barriers are costs and ties that keep a firm in a business that earns low or negative returns.",
+     "why": "Use it when a unit loses money for years and leaders say closing or selling it costs too much.",
+     "say": "List one unit we keep alive. Which barrier holds it, and can we lower it?",
+     "deeper": [
+      "Michael Porter set out exit barriers in a 1976 California Management Review article, \"Please Note Location of Nearest Exit\". He argued that barriers work against divestment, so firms hang on to unprofitable businesses.",
+      "Common barriers are specialised assets, fixed costs of leaving such as severance, and managers' emotional ties. Ford's Cologne plant fits the pattern. The skill is to lower a barrier, for example by swapping assets for equity, before losses compound."
+     ],
+     "sources": [
+      {
+       "title": "California Management Review: Please Note Location of Nearest Exit",
+       "url": "https://cmr-mig.berkeley.edu/1976/02/19-2-please-note-location-of-nearest-exit"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Worked example",
+     "title": "Boeing swapped three units for Archer equity to ease its exit",
+     "visual": {
+      "type": "stat",
+      "value": "19.75%",
+      "label": "Archer Class A stake Boeing received for Wisk, Insitu and SkyGrid"
+     },
+     "what": "Boeing left eVTOL by trading Wisk, Insitu and SkyGrid to Archer for equity, not cash. It kept access to Wisk's technology.",
+     "why": "Equity and a tech-sharing deal cut Boeing's cost of leaving. Ford, by contrast, faces severance and 2,300 affected jobs.",
+     "say": "Can we exit by swapping for equity or a partnership, not a clean sale?",
+     "deeper": [
+      "The deal closed on 1 December. Archer issued Boeing 155,306,835 Class A shares and two warrants of 32,266,391 shares each, at $13.00 and $17.88. Boeing becomes Archer's largest holder and cannot sell the shares for 12 months. Archer's stock rose 18% when the deal was announced in August.",
+      "Caveat: the deal has no single cash price. Its value moves with Archer's share price, and Boeing has not yet disclosed the gain or loss. One Boeing unit awaits UAE regulators."
+     ],
+     "sources": [
+      {
+       "title": "The Next Web: Boeing is getting out of eVTOL, sold Wisk, Insitu and SkyGrid to Archer",
+       "url": "https://thenextweb.com/news/boeing-sells-wisk-insitu-skygrid-archer-evtol-stake"
+      },
+      {
+       "title": "MLQ: Archer closes Boeing's Wisk, Insitu and SkyGrid deal, making Boeing its top holder",
+       "url": "https://mlq.ai/news/archer-closes-boeings-wisk-insitu-and-skygrid-deal-making-boeing-its-top-holder/"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "How LLMs work: step 2 of 5",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Step 2 of 5",
+     "title": "Models learn by guessing the next token billions of times",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Gather text",
+        "note": "Books, web pages and code are collected."
+       },
+       {
+        "label": "Hide next token",
+        "note": "The model sees text with the next token hidden."
+       },
+       {
+        "label": "Guess and score",
+        "note": "It guesses, then is scored on the miss.",
+        "hot": true
+       },
+       {
+        "label": "Adjust weights",
+        "note": "Tiny changes to its numbers cut future misses."
+       }
+      ]
+     },
+     "what": "Pretraining shows the model huge amounts of text and asks for the next token. Each miss nudges its internal numbers.",
+     "why": "Training is the large one-off cost. Everything the model knows comes from the text it saw.",
+     "say": "Ask a chatbot about a very recent event and see whether it admits a gap.",
+     "deeper": [
+      "OpenAI's 2020 GPT-3 paper describes a model with 175 billion parameters, the adjustable numbers set during training. The authors called it 10 times larger than any earlier non-sparse language model. They also warned that training on large web text can contaminate test results.",
+      "Next: transformers and attention. Caveat: OpenAI is a vendor, and newer models are larger and less documented."
+     ],
+     "sources": [
+      {
+       "title": "arXiv: Language Models are Few-Shot Learners (Brown et al., 2020)",
+       "url": "https://arxiv.org/pdf/2005.14165"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ],
+   "track": {
+    "topic": "How large language models work",
+    "step": 2,
+    "total": 5,
+    "plan": [
+     "Tokens and next-word prediction",
+     "Training on huge text sets",
+     "Transformers and attention",
+     "Fine-tuning and alignment",
+     "Limits, cost and what to ask"
+    ],
+    "next": "Retrieval (RAG) and vector databases"
+   }
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "Lucent, 2001: lent to customers, then wrote off $2.2B",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Case",
+     "title": "Lucent lent to its own customers, then wrote off billions",
+     "visual": {
+      "type": "bars",
+      "title": "Lucent provisions for uncollectibles and customer financings, $M (Lucent filing)",
+      "unit": "$M",
+      "items": [
+       {
+        "label": "FY1999",
+        "value": 66,
+        "display": "$66M"
+       },
+       {
+        "label": "FY2000",
+        "value": 505,
+        "display": "$505M"
+       },
+       {
+        "label": "FY2001",
+        "value": 2249,
+        "display": "$2,249M",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Lucent lent money so telecom start-ups could buy its gear. In 2001, customers such as Winstar failed and the loans soured.",
+     "why": "Provisions rose from $66 million in fiscal 1999 to $2.2 billion in 2001. About $1.3 billion tied to three customers.",
+     "say": "Sales funded by your own loans can hide demand that is not real.",
+     "deeper": [
+      "Winstar filed for Chapter 11 on 18 April 2001, and One.Tel went into administration in late May. Lucent's own filing says three customer financings made up about 60% of the fiscal 2001 expense.",
+      "Caveat: the analogy to today's AI vendor financing is a prompt for questions, not proof of a bubble, and the fiscal 2001 total also covers other customers. Fiscal years end 30 September."
+     ],
+     "sources": [
+      {
+       "title": "Lucent Technologies: MD&A exhibit 99.1, fiscal 2001 (SEC filing)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1006240/000095011701501731/ex99-1.txt"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Perez, 2002: Technological Revolutions and Financial Capital",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Book, 2002",
+     "title": "Perez: tech booms bring a frenzy, a crash, then a golden age",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Installation"
+       },
+       {
+        "label": "Bubble"
+       },
+       {
+        "label": "Turning point",
+        "hot": true
+       },
+       {
+        "label": "Deployment"
+       }
+      ]
+     },
+     "what": "Perez says each tech revolution has an installation phase of speculative money, a crash, then growth from productive investment.",
+     "why": "It frames today's AI borrowing as a pattern to test, not a verdict. Leaders ask where the cycle stands.",
+     "say": "Are we still in the frenzy, or already building lasting capacity?",
+     "deeper": [
+      "Carlota Perez's Technological Revolutions and Financial Capital (Edward Elgar, 2002) appeared after the dot-com bust. Summaries say installation runs about two to three decades, and the turning point varies in length.",
+      "Commentators disagree on where information technology sits in the cycle. It is a framework, not a forecast."
+     ],
+     "sources": [
+      {
+       "title": "strategy+business: Are We on the Verge of a New Golden Age?",
+       "url": "https://www.strategy-business.com/article/Are-We-on-the-Verge-of-a-New-Golden-Age"
+      },
+      {
+       "title": "Stratechery: The Death and Birth of Technological Revolutions",
+       "url": "https://stratechery.com/2021/the-death-and-birth-of-technological-revolutions/"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Credit spread",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Credit spread",
+     "visual": {
+      "type": "stat",
+      "value": "118bp",
+      "label": "Median widening on data-centre project bonds in three months, per Reuters"
+     },
+     "what": "The extra yield a risky bond pays over a safe benchmark of similar maturity, quoted in basis points. 100 basis points is 1%.",
+     "why": "Reuters found data-centre project bond spreads widened 118 basis points in three months, against 18 for big cloud firms.",
+     "say": "Spreads on AI data-centre debt are widening faster than on the cloud giants.",
+     "deeper": [
+      "A wider spread means investors want more yield for the same bond, which usually signals more worry about the issuer's ability to repay. Bond prices fall as yields rise, so existing holders lose.",
+      "The Reuters analysis covers 110 LSEG-covered bonds measured against safe-haven benchmarks. It is a snapshot of three months, not a forecast."
+     ],
+     "sources": [
+      {
+       "title": "FINRA: Spread the Word, what you need to know about bond spreads",
+       "url": "https://www.finra.org/investors/insights/spread-word-what-you-need-know-about-bond-spreads"
+      },
+      {
+       "title": "Reuters via Investing.com: AI debt selloff exposes growing divide",
+       "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "If funding for AI data centres gets costlier, which of our AI projects still pay back, and which would we pause?",
+    "context": "Reuters finds AI debt above $500 billion and data-centre bond spreads widening. A higher cost of capital can change which AI investments clear the bar."
+   }
+  }
+ ]
+}
