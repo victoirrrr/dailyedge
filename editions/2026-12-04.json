@@ -1,0 +1,668 @@
+{
+ "v": 4,
+ "date": "2026-12-04",
+ "label": "Friday, 4 December 2026",
+ "blocks": [
+  {
+   "id": "top3",
+   "group": "News scan",
+   "title": "Top 3 that matter",
+   "sub": "Business, technology, policy",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Business",
+     "title": "Apollo and CPP Investments buy Capital Power for C$14 billion",
+     "visual": {
+      "type": "stat",
+      "value": "C$14B",
+      "label": "Equity value of the all-cash takeover; about C$21 billion with debt"
+     },
+     "what": "Apollo and CPP Investments will take Capital Power private at C$85 a share, to build gas-fired power for data centres.",
+     "why": "Investors are paying up for reliable power. Data centres need it, and private capital can fund the build faster.",
+     "say": "Is our data-centre plan tied to a power supplier with enough funding?",
+     "deeper": [
+      "CPP Investments will hold about 35% and put in about C$5 billion. Apollo invests alongside OMERS and Temasek through a special-purpose vehicle. Capital Power shares jumped 19.7% on the news, per Investing.com.",
+      "The chief executive told Reuters private capital lets the firm chase data-centre deals more aggressively. Watch the approval timeline, and whether other power producers draw similar bids from large funds."
+     ],
+     "sources": [
+      {
+       "title": "Reuters: Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal",
+       "url": "https://www.reuters.com/business/energy/apollo-funds-cpp-investments-buy-capital-power-98-billion-deal-2026-12-03/"
+      },
+      {
+       "title": "Investing.com: Why is Capital Power stock surging today?",
+       "url": "https://www.investing.com/news/stock-market-news/why-is-capital-power-stock-surging-today-93CH-5065333"
+      }
+     ]
+    },
+    {
+     "tag": "Technology",
+     "title": "NSA tells agencies to speed up quantum-safe encryption; cyber stocks jump",
+     "visual": {
+      "type": "stat",
+      "value": "6-10%",
+      "label": "Premarket gain in several cyber and quantum stocks after the NSA advisory, per Quartz"
+     },
+     "what": "The NSA told national security system owners to speed up quantum-safe encryption. Eight tech firms backed it, and cyber stocks rose.",
+     "why": "Encryption that protects data today may need replacing sooner than planned, making migration a budget and vendor question.",
+     "say": "Which of our systems rely on encryption we could not swap out quickly?",
+     "deeper": [
+      "The NSA said leading AI companies had disclosed recent discoveries affecting some cryptography in use, but did not say which standards are at risk. A joint statement from the NSA, the White House cyber office and CISA said recent AI advances do not yet pose an immediate, widespread threat.",
+      "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the push in a joint statement. Watch for federal deadlines and vendor roadmaps. The stock moves are premarket figures."
+     ],
+     "sources": [
+      {
+       "title": "Quartz: Post-quantum cryptography after the NSA warning, 10 things to know",
+       "url": "https://qz.com/post-quantum-cryptography-after-the-nsa-warning-10-things-to-know"
+      },
+      {
+       "title": "CNBC: AI, quantum and encryption security",
+       "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+      }
+     ]
+    },
+    {
+     "tag": "Policy",
+     "title": "Huang faces senators on chip smuggling as more hearings are set",
+     "visual": {
+      "type": "stat",
+      "value": "Dec 17",
+      "label": "Date Commerce Secretary Lutnick is due to testify under oath, behind closed doors"
+     },
+     "what": "Huang told senators Nvidia now sees how China may get restricted chips. DOJ subpoenas Nvidia, but a source says it is not a target.",
+     "why": "Export enforcement is tightening, and Nvidia is the AI supply chain's key supplier, so customers may face tracking rules.",
+     "say": "Would new chip-tracking or export rules delay our AI hardware plans?",
+     "deeper": [
+      "Huang said Nvidia is now requiring customers to use software that tracks chips. He denied selling restricted chips to customers it believed were diverting them. Megaspeed, the firm under investigation, denies wrongdoing.",
+      "The House Intelligence Committee has asked Huang to appear at a classified hearing on 9 December. NPR's report was published before the hearing ended, so check later coverage for his answers."
+     ],
+     "sources": [
+      {
+       "title": "NPR: Nvidia CEO Jensen Huang testifies to Senate committee",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+      },
+      {
+       "title": "CBS News: Huang faces blistering questions from skeptical senators",
+       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "News scan",
+   "title": "AI in the enterprise",
+   "sub": "Value, operating model, governance",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Governance",
+     "title": "99% of firms using AI agents had a failure or near miss",
+     "visual": {
+      "type": "bars",
+      "title": "Firms with each agent control, EY survey",
+      "unit": "%",
+      "items": [
+       {
+        "label": "Can halt an agent",
+        "value": 65
+       },
+       {
+        "label": "Live monitoring",
+        "value": 52
+       },
+       {
+        "label": "Human review on every agent",
+        "value": 23
+       },
+       {
+        "label": "Full chain of control",
+        "value": 6,
+        "hot": true
+       }
+      ]
+     },
+     "what": "EY found 41% of firms let agents approve material decisions, but only 6% can monitor, detect and recover across most agents.",
+     "why": "Value depends on control. Firms with those controls report more savings, though EY says this shows correlation, not cause.",
+     "say": "Which of our agents can act alone, and can we stop each one fast?",
+     "deeper": [
+      "EY surveyed 1,754 senior leaders in 25 countries between July and August 2026. Firms with full monitoring and recovery stopped 77% of incorrect agent actions, against 62% for others. They also cited task savings more often, 64% against 39%.",
+      "Caveat: answers are self-reported and unweighted, and the survey did not measure how severe the incidents were. EY is a consultancy that sells advisory work on this topic."
+     ],
+     "sources": [
+      {
+       "title": "EY via PR Newswire: Organizations with connected AI agent controls report greater savings",
+       "url": "https://www.prnewswire.com/il/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
+      },
+      {
+       "title": "Axios: AI agents are outrunning corporate guardrails, EY research shows",
+       "url": "https://www.axios.com/2026/12/03/ey-ai-agents-governance-failures-survey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "News scan",
+   "title": "Strategy move decoded",
+   "sub": "One deal or restructuring",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Deal decoded",
+     "title": "Hershey pays $2.8 billion for Built to lead in protein bars",
+     "visual": {
+      "type": "stat",
+      "value": "$500M",
+      "label": "BUILT's expected 2026 net sales, up about 17%, per Hershey"
+     },
+     "what": "Hershey will buy protein bar maker BUILT for $2.8 billion in cash, plus up to $400 million if targets are met.",
+     "why": "Leadership is buying growth in a faster snacking lane and using its retail reach to scale a brand it did not build.",
+     "say": "Which fast-growing adjacent category could we buy and scale through our own distribution?",
+     "deeper": [
+      "Hershey says BUILT is the No. 2 US protein bar brand in measured channels and fits beside its ONE and FULFIL brands. The price is about $2.3 billion after the present value of expected tax benefits. BUILT will initially run independently.",
+      "Hershey will fund it with cash and short-term borrowing and expects to close in the first quarter of 2027. The sales and No. 2 ranking are Hershey's own claims. Watch how fast it can widen BUILT's distribution."
+     ],
+     "sources": [
+      {
+       "title": "The Hershey Company: Announces intent to acquire BUILT Brands",
+       "url": "https://www.thehersheycompany.com/en_us/home/newsroom/press-release/2026-12-03-The-Hershey-Company-Announces-Intent-to-Acquire-BUILT-Brands.html"
+      },
+      {
+       "title": "Reuters: Hershey to expand protein bar market share with $2.8 billion Built Brands deal",
+       "url": "https://www.reuters.com/business/retail-consumer/hershey-buy-protein-bar-maker-built-28-billion-deal-wsj-reports-2026-12-03/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "group": "News scan",
+   "title": "India and GCC lens",
+   "sub": "Set-ups, talent, regulation",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "GCC Watch",
+     "title": "Bengaluru Airport City and Deloitte team up to win GCC tenants",
+     "visual": {
+      "type": "stat",
+      "value": "65%",
+      "label": "Share of Bengaluru office demand from GCCs in Q3 2026, per Deccan Herald"
+     },
+     "what": "Deloitte India and Bengaluru Airport City signed an MoU to chase GCC clients, pairing set-up advice with a planned GCC district.",
+     "why": "Property owners and advisers now package GCC set-up as a bundle, a sign that demand still looks strong.",
+     "say": "Would a ready-built GCC district cut our time to launch a centre in India?",
+     "deeper": [
+      "The GCC district sits inside a planned 28 million sq ft business park. It targets aerospace and defence, aviation, IT services, healthcare and pharma, and financial services. Bengaluru took 28% of India's office leasing in the first nine months of 2026.",
+      "Caveat: an MoU is a framework for working together, not a signed client or a lease. Both parties sell into the GCC market, so the demand claims come from sellers."
+     ],
+     "sources": [
+      {
+       "title": "Deloitte India: Deloitte India and BACL form strategic alliance for end-to-end GCC solutions",
+       "url": "https://www.deloitte.com/in/en/about/press-room/deloitte-india-and-bengaluru-airport-city-limited--bacl--form-strategic-alliance-to-offer-end-to-end-gcc-solutions.html"
+      },
+      {
+       "title": "Deccan Herald: Deloitte India, BACL sign MoU to boost GCC ecosystem",
+       "url": "https://www.deccanherald.com/business/companies/deloitte-india-bacl-sign-mou-to-boost-global-capability-centre-ecosystem-4239521"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "group": "News scan",
+   "title": "Markets in 60 seconds",
+   "sub": "Indexes, gold, crude, rupee",
+   "minutes": 1,
+   "markets": {
+    "asof": "Closes of Thursday, 3 December",
+    "why": "Cyber stocks jumped on the NSA warning, the Nikkei rose 1.6%, and Brent fell 2.5% on record US output.",
+    "indexes": [
+     {
+      "name": "Nifty 50",
+      "region": "India",
+      "close": "25,648.50",
+      "change": -0.08
+     },
+     {
+      "name": "Sensex",
+      "region": "India",
+      "close": "83,367.37",
+      "change": -0.31
+     },
+     {
+      "name": "Nikkei 225",
+      "region": "Asia",
+      "close": "61,609.90",
+      "change": 1.61
+     },
+     {
+      "name": "Hang Seng",
+      "region": "Asia",
+      "close": "22,536.62",
+      "change": -0.56
+     },
+     {
+      "name": "Shanghai",
+      "region": "Asia",
+      "close": "3,664.02",
+      "change": -0.1
+     },
+     {
+      "name": "FTSE 100",
+      "region": "Europe",
+      "close": "10,926.52",
+      "change": 0.02
+     },
+     {
+      "name": "DAX",
+      "region": "Europe",
+      "close": "25,812.68",
+      "change": null,
+      "note": "Unverified"
+     },
+     {
+      "name": "S&P 500",
+      "region": "US",
+      "close": "7,405.98",
+      "change": 0.06
+     },
+     {
+      "name": "Nasdaq",
+      "region": "US",
+      "close": "24,773.02",
+      "change": 0.34
+     },
+     {
+      "name": "Dow Jones",
+      "region": "US",
+      "close": "51,156.87",
+      "change": -0.2
+     }
+    ],
+    "extras": [
+     {
+      "name": "Gold",
+      "value": "$3,743.80",
+      "change": 2.52,
+      "note": "Comex settle"
+     },
+     {
+      "name": "Brent crude",
+      "value": "$92.94",
+      "change": -2.51,
+      "note": "Futures settle"
+     },
+     {
+      "name": "USD/INR",
+      "value": "92.97",
+      "change": null,
+      "note": "Provisional"
+     }
+    ],
+    "sources": [
+     {
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/3/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+     },
+     {
+      "title": "Armenpress: Asian Stocks - 03-12-26",
+      "url": "https://armenpress.am/en/article/1267335"
+     },
+     {
+      "title": "Business Upturn: European stocks market today, December 3",
+      "url": "https://businessupturn.com/usa/money/us-markets/european-stocks-market-today-december-3-ftse-100-and-dax-rise-while-cac-40-remains-flat/"
+     },
+     {
+      "title": "The Open Press: Stock Market Today, Sensex falls 263 points, Nifty closes at 25,648",
+      "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"
+     },
+     {
+      "title": "Goldseek: Comex Gold Settles 2.52% Higher at $3743.80",
+      "url": "https://goldseek.com/article/comex-gold-settles-252-higher-374380"
+     },
+     {
+      "title": "Nation Thailand: Brent falls 2.5% on Dec 3 as US oil output hits a record",
+      "url": "https://www.nationthailand.com/news/world/40074244"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept",
+   "group": "Learn",
+   "title": "Concept of the day",
+   "sub": "Swiss cheese model",
+   "minutes": 3,
+   "cards": [
+    {
+     "tag": "Concept",
+     "title": "Swiss cheese model: failures happen when holes in every defence line up",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Layered defences",
+        "note": "Each safeguard catches some failures."
+       },
+       {
+        "label": "Holes shift",
+        "note": "Weak spots open and close over time."
+       },
+       {
+        "label": "Holes line up",
+        "note": "One failure slips through every layer.",
+        "hot": true
+       },
+       {
+        "label": "Fix hidden causes",
+        "note": "Remove latent conditions, not just symptoms."
+       }
+      ]
+     },
+     "what": "Every safeguard has weak spots. A failure needs holes in several layers to line up at once. Add layers and fix hidden causes.",
+     "why": "Use it for AI agents, cyber, safety or compliance, wherever one control is trusted to catch everything.",
+     "say": "Name our layers for this risk. Where could the holes line up?",
+     "deeper": [
+      "James Reason set out the model in a 2000 BMJ article, \"Human error: models and management\". He separated active failures, the slips of people on the front line, from latent conditions, the weaknesses built in by designers and managers.",
+      "Active failures keep coming and can only be swatted one by one. Latent conditions can be found and fixed before harm occurs, which is the proactive part of the model."
+     ],
+     "sources": [
+      {
+       "title": "BMJ via PubMed Central: Human error, models and management (Reason, 2000)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1070929/"
+      }
+     ],
+     "whatLabel": "The idea",
+     "whyLabel": "When to use it",
+     "sayLabel": "Use it this week"
+    },
+    {
+     "tag": "Worked example",
+     "title": "EY: layered agent controls stopped 77% of errors, against 62% without",
+     "visual": {
+      "type": "stat",
+      "value": "77%",
+      "label": "Incorrect agent actions stopped before impact in firms with layered controls, per EY"
+     },
+     "what": "Firms with monitoring, detection and recovery across most agents stopped 77% of incorrect actions. Others stopped 62%.",
+     "why": "Layers help, but only 6% of firms have them across agents, and 99% reported an agent issue or near miss.",
+     "say": "Build the layers before agents get authority over money or contracts.",
+     "deeper": [
+      "EY's 1,754 respondents also gave human oversight a role: 62% say capable human judgment covers most agents, but only 23% apply it to every agent. That is one slice of cheese, with visible holes.",
+      "Caveat: the data is self-reported, and EY says the link between controls and results is correlation, not cause. Treat the percentages as a prompt for your own control audit."
+     ],
+     "sources": [
+      {
+       "title": "EY via PR Newswire: Trust in Agentic AI survey",
+       "url": "https://www.prnewswire.com/il/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
+      }
+     ],
+     "whatLabel": "Example",
+     "whyLabel": "The lesson",
+     "sayLabel": "Say it in the room"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "group": "Learn",
+   "title": "Tech to learn",
+   "sub": "How LLMs work: step 3 of 5",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Step 3 of 5",
+     "title": "Attention lets a model weigh every word against every other",
+     "visual": {
+      "type": "flow",
+      "items": [
+       {
+        "label": "Read all tokens",
+        "note": "The whole input is processed together."
+       },
+       {
+        "label": "Score relevance",
+        "note": "Each token rates how much the others matter.",
+        "hot": true
+       },
+       {
+        "label": "Blend context",
+        "note": "High scores pull in more information."
+       },
+       {
+        "label": "Predict next",
+        "note": "The blended view drives the next guess."
+       }
+      ]
+     },
+     "what": "A transformer lets each token look at every other token and weight them by relevance. This replaced slower step-by-step models.",
+     "why": "It processes text in parallel, so it trains faster on GPUs. That is what made today's very large models possible.",
+     "say": "Ask a vendor how cost grows as your documents get longer.",
+     "deeper": [
+      "The 2017 paper \"Attention Is All You Need\" proposed the Transformer, built only on attention. It scored 28.4 BLEU on English-to-German translation and 41.8 on English-to-French, after 3.5 days of training on eight GPUs.",
+      "Next: fine-tuning and alignment. Caveat: the paper tested translation, and today's models are far larger. Because every token is compared with every other, cost rises as inputs get longer."
+     ],
+     "sources": [
+      {
+       "title": "arXiv: Attention Is All You Need (Vaswani et al., 2017)",
+       "url": "https://arxiv.org/abs/1706.03762"
+      }
+     ],
+     "whatLabel": "How it works",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it"
+    }
+   ],
+   "track": {
+    "topic": "How large language models work",
+    "step": 3,
+    "total": 5,
+    "plan": [
+     "Tokens and next-word prediction",
+     "Training on huge text sets",
+     "Transformers and attention",
+     "Fine-tuning and alignment",
+     "Limits, cost and what to ask"
+    ],
+    "next": "Retrieval (RAG) and vector databases"
+   }
+  },
+  {
+   "id": "case",
+   "group": "Learn",
+   "title": "Case file",
+   "sub": "Adobe, 2013: Creative Cloud, revenue down first",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "Case file",
+     "title": "Adobe, 2013: it ended perpetual upgrades and its revenue fell first",
+     "visual": {
+      "type": "bars",
+      "title": "Paid Creative Cloud subscriptions at year end, millions, Adobe 10-K",
+      "items": [
+       {
+        "label": "Fiscal 2012",
+        "value": 0.3,
+        "display": "0.3M"
+       },
+       {
+        "label": "Fiscal 2013",
+        "value": 1.4,
+        "display": "1.4M",
+        "hot": true
+       }
+      ]
+     },
+     "what": "In May 2013 Adobe said new creative features would go only to Creative Cloud subscribers. CS6 became the last major perpetual update.",
+     "why": "Subscriptions rose from 0.3 to 1.4 million, and Creative annual recurring revenue hit $768 million from $155 million.",
+     "say": "Accept a revenue dip now to build predictable recurring revenue.",
+     "deeper": [
+      "Adobe's own filing says the shift cut perpetual licence sales and pulled total net revenue in fiscal 2013 below fiscal 2012. Digital Media revenue fell $476.0 million. Subscription revenue rose to $1,137.9 million across the company.",
+      "Caveat: this is Adobe's account, and fiscal 2013 shows the cost, not the later payoff. The move also needed a product with ongoing updates worth paying for. Fiscal years end late November."
+     ],
+     "sources": [
+      {
+       "title": "Adobe: Form 10-K for fiscal 2013 (SEC filing)",
+       "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000004/adbe10kfy13.htm"
+      }
+     ],
+     "whatLabel": "Situation and move",
+     "whyLabel": "Result",
+     "sayLabel": "The lesson"
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "group": "Learn",
+   "title": "Reference shelf",
+   "sub": "Anderson, 2001: Why Information Security is Hard",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Paper, 2001",
+     "title": "Anderson: security fails when guards do not bear the loss",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Cheap shortcut"
+       },
+       {
+        "label": "Risk shifts away"
+       },
+       {
+        "label": "Weak security",
+        "hot": true
+       },
+       {
+        "label": "Others pay"
+       }
+      ]
+     },
+     "what": "Anderson argues security often fails on incentives, not technology. The party that can fix a weakness often does not bear the loss.",
+     "why": "It turns a technical debate into a budget and accountability debate, which is where leaders can act.",
+     "say": "Who pays when this control fails, and is it the person who can fix it?",
+     "deeper": [
+      "Ross Anderson of the University of Cambridge wrote the paper, presented at the 2001 Annual Computer Security Applications Conference. It applies economics to security failures.",
+      "Caveat: it predates cloud and AI agents, so use it as a lens for who carries risk, not as current evidence."
+     ],
+     "sources": [
+      {
+       "title": "ACSAC 2001: Why Information Security is Hard, an Economic Perspective (Anderson)",
+       "url": "https://www.acsac.org/2001/papers/110.pdf"
+      }
+     ],
+     "whatLabel": "Core idea",
+     "whyLabel": "Why leaders cite it",
+     "sayLabel": "Line to use"
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "group": "Learn",
+   "title": "Term of the day",
+   "sub": "Crypto-agility",
+   "minutes": 1,
+   "cards": [
+    {
+     "tag": "Term",
+     "title": "Crypto-agility",
+     "visual": {
+      "type": "steps",
+      "items": [
+       {
+        "label": "Find algorithms"
+       },
+       {
+        "label": "Isolate them"
+       },
+       {
+        "label": "Swap safely",
+        "hot": true
+       }
+      ]
+     },
+     "what": "Designing systems so encryption methods can be replaced quickly, without rebuilding the product or disrupting users.",
+     "why": "The NSA wants faster quantum-safe moves, and systems with hard-coded encryption will migrate slowly and at higher cost.",
+     "say": "New systems must be crypto-agile, so we can swap encryption without a rebuild.",
+     "deeper": [
+      "NIST has published a white paper, \"Considerations for Achieving Crypto Agility: Strategies and Practices\", now in an updated version. Its keywords include cryptographic risk management and cryptographic transition.",
+      "Agility is not a fix on its own. You still need an inventory of where encryption is used, and vendors who support the new standards."
+     ],
+     "sources": [
+      {
+       "title": "NIST: Considerations for Achieving Crypto Agility, updated version (CSWP 39 upd1)",
+       "url": "https://www.nist.gov/publications/considerations-achieving-crypto-agility-strategies-and-practices-0"
+      },
+      {
+       "title": "Quartz: Post-quantum cryptography after the NSA warning",
+       "url": "https://qz.com/post-quantum-cryptography-after-the-nsa-warning-10-things-to-know"
+      }
+     ],
+     "whatLabel": "Meaning",
+     "whyLabel": "Why it is used now",
+     "sayLabel": "Use it in a sentence"
+    }
+   ]
+  },
+  {
+   "id": "builder",
+   "group": "Build",
+   "title": "Builder edition",
+   "sub": "Fridays only. What sells, distribution, gaps",
+   "minutes": 2,
+   "cards": [
+    {
+     "tag": "What sells",
+     "title": "Generative AI apps doubled revenue in a year, led by one giant",
+     "visual": {
+      "type": "stat",
+      "value": "+103%",
+      "label": "Year-on-year growth in generative AI app revenue in Q3 2026, per Sensor Tower"
+     },
+     "what": "Sensor Tower says generative AI apps grew 103% year on year in Q3 2026 and are now a top three revenue category.",
+     "why": "Money is flowing in, but ChatGPT is now the top grossing app, so niche tools must win on a narrow job.",
+     "say": "Pick one narrow job, find three paying rivals on the store, and price a monthly plan below them.",
+     "deeper": [
+      "Sensor Tower puts global in-app revenue at $45 billion in Q3 2026, up 4.4%. ChatGPT became the world's top grossing app for the first time, passing TikTok. A GameDev Reports summary of the data lists Claude eighth.",
+      "Caveat: Sensor Tower sells estimates, and revenue is gross, before store fees. Rapid category growth also invites many clones, so test demand with a landing page before you build."
+     ],
+     "sources": [
+      {
+       "title": "Sensor Tower: Q3 2026 Digital Market Index",
+       "url": "https://sensortower.com/blog/q3-2026-digital-market-index"
+      },
+      {
+       "title": "GameDev Reports: Sensor Tower, the mobile market in Q3'26",
+       "url": "https://gamedevreports.substack.com/p/sensor-tower-the-mobile-market-in"
+      }
+     ],
+     "whatLabel": "What the data says",
+     "whyLabel": "Why it matters",
+     "sayLabel": "Try it this week"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "group": "Close",
+   "title": "Question of the day",
+   "sub": "One line to raise with a leader",
+   "minutes": 1,
+   "question": {
+    "text": "If agents may soon approve payments or contracts, which of our layers would catch an error before it reaches a customer?",
+    "context": "EY finds 99% of firms using agents had an issue or near miss, and only 6% have monitoring, detection and recovery across most agents."
+   }
+  }
+ ]
+}
