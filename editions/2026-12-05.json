@@ -1,0 +1,621 @@
+{
+  "v": 4,
+  "date": "2026-12-05",
+  "label": "Saturday, 5 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Nvidia delays its quarterly filing and admits weak controls; shares fall 7.8%",
+          "visual": {
+            "type": "stat",
+            "value": "-7.8%",
+            "label": "Nvidia share fall on Friday after the report of a delayed quarterly filing"
+          },
+          "what": "Nvidia told the SEC it will delay its 10-Q. It said senior managers failed to report relationships, so internal controls were not effective.",
+          "why": "Weak controls make investors doubt reported numbers. The CFO had said days earlier that the filing was on track.",
+          "say": "Who in our company must disclose conflicts of interest, and who checks that they do?",
+          "deeper": [
+            "Nvidia said the weaknesses did not misstate results already issued, and that it plans to file within the five-day SEC extension. It also said the auditor PwC's report on controls as of January 25 should no longer be relied on.",
+            "A board probe covers the CEO's relationships, possible export control violations and some shipments in Taiwan. Caveat: Semafor reported the delay first, and the details above are Nvidia's own account. Watch the filing date."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+              "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+            },
+            {
+              "title": "Reuters: Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+              "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "OpenAI trails its internal revenue target and AI stocks sell off",
+          "visual": {
+            "type": "stat",
+            "value": "$50B",
+            "label": "OpenAI annualised revenue at end of November, flat on two months earlier, per WSJ"
+          },
+          "what": "The WSJ reports OpenAI ended November near $50 billion annualised, almost 20% below its fourth-quarter target, after a muted GPT-6.2 launch.",
+          "why": "AI infrastructure bets assume steep demand growth. A slowdown at a top buyer hits chip, cloud and data-centre stocks first.",
+          "say": "How much of our AI plan depends on a vendor that must keep growing fast?",
+          "deeper": [
+            "CoreWeave fell 12.2%, Nebius 11.5% and Iren 11.2%. Among chipmakers, ARM lost 10.2%, AMD 8.0% and Broadcom 7.8%. OpenAI says its enterprise run rate doubled in the third quarter and 1.2 billion people use ChatGPT weekly. Those are company claims.",
+            "Caveat: the figures come from unnamed sources, and targets are internal. OpenAI's measure mixes subscriptions with an estimate of yearly usage. The FT reported earlier this week that it cut its fundraising goal to up to $20 billion."
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+              "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+            },
+            {
+              "title": "Reuters: OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+              "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "US economy sheds 6,000 jobs unexpectedly as a Fed hike looms",
+          "visual": {
+            "type": "stat",
+            "value": "-6,000",
+            "label": "Change in US payrolls in November; economists expected a gain of 86,000"
+          },
+          "what": "Payrolls fell 6,000 in November against a forecast gain of 86,000. Unemployment dipped to 4.0%, and earlier months were revised down by 78,000.",
+          "why": "The Fed is still expected to raise rates 25 basis points next week, but traders trimmed bets on more hikes in 2027.",
+          "say": "If borrowing stays dear and hiring cools, which of our plans still clear the bar?",
+          "deeper": [
+            "Transport and warehousing lost 13,000 jobs and government 12,000, while health care added 17,000. The three-month average is 47,000. Unemployment fell partly because the labour force is shrinking, which Fortune links to ageing and the immigration crackdown.",
+            "The 10-year Treasury yield fell to about 5.04% on the news. Caveat: one report, often revised. Analysts quoted by Fortune say it takes several more reports to tell a trend from a one-off."
+          ],
+          "sources": [
+            {
+              "title": "Fortune: The stunning job loss suggests the labor market is cracking",
+              "url": "https://fortune.com/2026/12/04/jobs-report-loss-us-economys-labor-market-unemployment-rate-goldilocks-pace-fed-rate-hikes/"
+            },
+            {
+              "title": "Reuters: Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+              "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Value",
+          "title": "Daiichi Life will use AI to find weak spots in customer data",
+          "visual": {
+            "type": "stat",
+            "value": "36.5M",
+            "label": "Domestic customers whose data sits in the systems Daiichi plans to scan, per Nikkei"
+          },
+          "what": "Daiichi Life plans to use Anthropic's Claude Mythos from February 2027 to find system weaknesses before attackers do, mainly in policyholder data systems.",
+          "why": "AI moves from helping staff to defending core systems. It is a use case with a clear risk to measure.",
+          "say": "Which of our systems hold sensitive data, and who owns finding their weaknesses?",
+          "deeper": [
+            "Reuters, citing Nikkei, says Daiichi would be the first Japanese insurer publicly known to have approval to use Mythos. Japan logged a record 233 reported cyber incidents in October, per Trend Micro, and an attack on Aflac Life Japan exposed about 4.4 million people's names and addresses.",
+            "Caveat: this is a second-hand report of a plan, not a result, and it is not live until next year. Anthropic is the vendor, so claims of its model's skill need independent testing."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Japan's Daiichi Life to deploy Anthropic's Mythos for cyber defence, Nikkei reports",
+              "url": "https://www.reuters.com/legal/litigation/japans-daiichi-life-deploy-anthropics-mythos-cyber-defence-nikkei-reports-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Capex call",
+          "title": "SK Hynix's Solidigm drops a $45 billion New York chip plant plan",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Plan $45B fab"
+              },
+              {
+                "label": "Licences stall"
+              },
+              {
+                "label": "NAND prices fall"
+              },
+              {
+                "label": "Plan dropped",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Solidigm ended its land option in Marcy, New York. It had tied the plant to US export approvals for SK Hynix's China site, still pending.",
+          "why": "Leadership is protecting capital. A huge, hard-to-reverse build needs policy certainty and firm demand, and both were missing.",
+          "say": "Which of our big commitments depend on approvals or demand we do not control?",
+          "deeper": [
+            "Solidigm had planned $45 billion, and potentially $100 billion in total. A federal tax credit expires at the end of the year. NAND prices fell across all product lines in November, TrendForce said, and it expects supply to outstrip demand in 2027.",
+            "Solidigm says it is exploring sites worldwide, with nothing confirmed. Caveat: the link to the weak NAND market comes from an unnamed source, and the Commerce Department did not comment."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: SK Hynix drops plans for $45 billion chip factory in New York",
+              "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "RBI",
+          "title": "RBI hikes repo rate 50 bps to 6.00% as inflation passes 6%",
+          "visual": {
+            "type": "bars",
+            "title": "RBI policy repo rate, per cent",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Before 4 Dec",
+                "value": 5.5,
+                "display": "5.50%"
+              },
+              {
+                "label": "After 4 Dec",
+                "value": 6.0,
+                "display": "6.00%",
+                "hot": true
+              }
+            ]
+          },
+          "what": "The MPC raised the repo rate by 0.50 points to 6.00% and kept its calibrated tightening stance. October CPI inflation was 6.1%.",
+          "why": "Borrowing costs rise for firms. RBI expects inflation near or above 6% for the next three quarters.",
+          "say": "Do our India plans assume today's borrowing costs, or higher ones?",
+          "deeper": [
+            "RBI raised its GDP forecast to 7.5% for 2026-27 and said core inflation rose from 3.7% to 4.5% by October. It said the size and length of the tightening cycle are unknown and depend on data. Reuters called the move larger than usual.",
+            "The rupee closed at 92.97 per dollar, little changed on the day. Caveat: the policy text is RBI's own view. Watch the next CPI print and whether the central bank signals a pause."
+          ],
+          "sources": [
+            {
+              "title": "RBI: Monetary Policy Statement, 4 December 2026",
+              "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+            },
+            {
+              "title": "Reuters: Outsized RBI rate hike helps Indian rupee hold ground",
+              "url": "https://www.reuters.com/world/india/rupee-hold-near-93-with-traders-weighing-rbi-hike-size-support-measure-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 4 December",
+        "why": "A surprise US job loss and a report that OpenAI missed targets hit AI stocks. Nvidia fell 7.8% and the Nasdaq 2.4%.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,698.90",
+            "change": 0.2
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,796.94",
+            "change": 0.52
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,944.73",
+            "change": -2.7
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,272.52",
+            "change": -1.17
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,618.69",
+            "change": -1.24
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,976.26",
+            "change": 0.46
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,917.05",
+            "change": 0.35
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,297.07",
+            "change": -1.47
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,186.78",
+            "change": -2.37
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,760.79",
+            "change": -0.77
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,756.40",
+            "change": 0.34,
+            "note": "Comex settle"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$91.63",
+            "change": -1.41,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.97",
+            "change": 0.01,
+            "note": "Close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+            "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks - 04-12-26",
+            "url": "https://armenpress.am/en/article/1267449"
+          },
+          {
+            "title": "Anadolu: US stocks close sharply lower on surprise job losses, AI sell-off",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
+          },
+          {
+            "title": "Kotak Neo: Closing Bell, 4 December 2026",
+            "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+          },
+          {
+            "title": "Morningstar: Comex Gold Ends the Week 3.21% Higher at $3756.40",
+            "url": "https://www.morningstar.com/news/dow-jones/202612046003/comex-gold-ends-the-week-321-higher-at-375640-data-talk"
+          },
+          {
+            "title": "Reuters: Oil falls after US employment declines, crude inventories build",
+            "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Real options",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Real options: when a bet is irreversible, waiting has a value",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Irreversible bet",
+                "note": "A big cost you cannot recover."
+              },
+              {
+                "label": "Uncertain payoff",
+                "note": "Demand or rules may change."
+              },
+              {
+                "label": "Value of waiting",
+                "note": "Time buys information, at a price.",
+                "hot": true
+              },
+              {
+                "label": "Stage the bet",
+                "note": "Commit in steps, with clear triggers."
+              }
+            ]
+          },
+          "what": "A real option is the right, not the duty, to invest later. When a bet is irreversible and uncertain, waiting has value.",
+          "why": "Use it for plants, platforms and AI capacity. Staging spend can beat committing everything to one forecast.",
+          "say": "Split our biggest project into stages, each with a trigger to go, wait or stop.",
+          "deeper": [
+            "Avinash Dixit and Robert Pindyck set out the options approach to investment in a 1994 book and a 1995 Harvard Business Review article. They argue that a simple net present value rule ignores the value of waiting and learning.",
+            "Caveat: an option only helps if you can really wait or stop. Delay can also let rivals move first, so price the cost of waiting too."
+          ],
+          "sources": [
+            {
+              "title": "Harvard Business Review: The Options Approach to Capital Investment (Dixit and Pindyck, 1995)",
+              "url": "https://hbr.org/1995/05/the-options-approach-to-capital-investment"
+            },
+            {
+              "title": "Princeton University Press: Investment under Uncertainty (Dixit and Pindyck, 1994)",
+              "url": "https://press.princeton.edu/books/hardcover/9780691034102/investment-under-uncertainty"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Solidigm held only a land option, so it walked from $45 billion",
+          "visual": {
+            "type": "stat",
+            "value": "$45B",
+            "label": "Plant Solidigm dropped before building, as licences and NAND prices did not line up"
+          },
+          "what": "Solidigm held an option to lease the land. It ended it when export licences stalled, rather than sink money into a fab.",
+          "why": "Walking away was cheap. Building first would have left a huge, hard-to-reverse bill as NAND prices fell.",
+          "say": "Buy the right to proceed first. Commit only when approvals and demand are clear.",
+          "deeper": [
+            "Reuters reports Solidigm terminated an option-to-lease agreement for land in Marcy, New York. An option like this caps the loss at what was paid for it, though the price was not reported.",
+            "Caveat: the real-options framing is our reading, not Solidigm's words. Policy delays and weak NAND prices both played a part, so the lesson is about structure, not a verdict on the decision."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: SK Hynix drops plans for $45 billion chip factory in New York",
+              "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "How LLMs work: step 4 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 4 of 5",
+          "title": "Fine-tuning teaches a raw model to follow instructions",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Pretrained model",
+                "note": "Only predicts the next words."
+              },
+              {
+                "label": "Show good answers",
+                "note": "People write ideal responses."
+              },
+              {
+                "label": "Rank outputs",
+                "note": "People rate which answers are better.",
+                "hot": true
+              },
+              {
+                "label": "Tune to match",
+                "note": "The model shifts toward preferred answers."
+              }
+            ]
+          },
+          "what": "After pretraining, models are tuned on human examples, then on human rankings of answers. This makes them follow instructions and cut harmful output.",
+          "why": "It is why assistants answer questions instead of continuing text. Tuning made a 1.3B model preferred over a 175B one.",
+          "say": "Ask a vendor how they tune for your tasks, and who rates the answers.",
+          "deeper": [
+            "OpenAI's 2022 InstructGPT paper reports that human raters preferred outputs from the 1.3 billion parameter tuned model to those of the 175 billion parameter GPT-3. It also found gains in truthfulness and less toxic output, with minimal loss on public benchmarks.",
+            "Next: limits, cost and what to ask. Caveat: this is a vendor paper, the preferences come from hired raters on OpenAI's own prompts, and the models still make simple mistakes."
+          ],
+          "sources": [
+            {
+              "title": "arXiv: Training language models to follow instructions with human feedback (Ouyang et al., 2022)",
+              "url": "https://arxiv.org/abs/2203.02155"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "How large language models work",
+        "step": 4,
+        "total": 5,
+        "plan": [
+          "Tokens and next-word prediction",
+          "Training on huge text sets",
+          "Transformers and attention",
+          "Fine-tuning and alignment",
+          "Limits, cost and what to ask"
+        ],
+        "next": "Retrieval (RAG) and vector databases"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Wells Fargo, 2016: sales targets and fake accounts",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Wells Fargo, 2016: pressure to hit sales targets led to unauthorized accounts",
+          "visual": {
+            "type": "stat",
+            "value": "$185M",
+            "label": "Total penalties: $100M from the CFPB plus $85M from other agencies"
+          },
+          "what": "Staff secretly opened accounts to hit sales targets and earn bonuses. The bank's own review found over two million may have been unauthorized.",
+          "why": "The CFPB fined Wells Fargo $100 million, its largest penalty at the time. Other agencies added $85 million.",
+          "say": "Targets set behaviour. Check what our incentives reward before blaming individuals.",
+          "deeper": [
+            "The CFPB director said employees opened unauthorized accounts to hit sales targets and receive bonuses. The order also required the bank to make sure its sales practices were proper.",
+            "Caveat: this covers the 2016 penalties only, not later actions. It links to today's Nvidia story because both turn on what leaders reward and whether rules that rely on staff reporting are tested."
+          ],
+          "sources": [
+            {
+              "title": "CFPB: Fines Wells Fargo $100 million for secretly opening unauthorized accounts",
+              "url": "https://consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts"
+            },
+            {
+              "title": "CFPB blog: Hundreds of thousands of accounts secretly created by Wells Fargo employees",
+              "url": "https://consumerfinance.gov/about-us/blog/hundreds-thousands-accounts-secretly-created-wells-fargo-bank-employees-leads-historic-100-million-fine-cfpb"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Kerr, 1975: Folly of Rewarding A, Hoping for B",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1975",
+          "title": "Kerr: firms often reward the opposite of what they want",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Hope for B"
+              },
+              {
+                "label": "Reward A",
+                "hot": true
+              },
+              {
+                "label": "Staff do A"
+              }
+            ]
+          },
+          "what": "Kerr shows how reward systems pay for one behaviour while leaders hope for another, so people rationally deliver what is paid for.",
+          "why": "It moves blame from people to design. Leaders can fix pay, targets and metrics.",
+          "say": "What do we say we want, and what do our rewards actually pay for?",
+          "deeper": [
+            "Steven Kerr's article appeared in the Academy of Management Journal in 1975. It uses examples from politics, sport and business, including a manufacturing firm and an insurance company.",
+            "Caveat: it is an argument built on examples, not a controlled study, and the later update says it was written in a pointed tone. Use it as a diagnostic lens."
+          ],
+          "sources": [
+            {
+              "title": "Academy of Management Journal: On the Folly of Rewarding A, While Hoping for B (Kerr, 1975)",
+              "url": "https://journals.aom.org/doi/abs/10.5465/255378"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Material weakness",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Material weakness",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Control gap"
+              },
+              {
+                "label": "Error could slip"
+              },
+              {
+                "label": "Must disclose",
+                "hot": true
+              }
+            ]
+          },
+          "what": "A flaw in financial reporting controls serious enough that a material error might not be prevented or caught in time.",
+          "why": "Nvidia cited material weaknesses on Friday. Companies must disclose them, and investors read them as a warning on reported numbers.",
+          "say": "Our audit committee should know if any control gap could count as a material weakness.",
+          "deeper": [
+            "The PCAOB defines it as a deficiency, or combination of deficiencies, in internal control over financial reporting where there is a reasonable possibility that a material misstatement will not be prevented or detected on time.",
+            "Nvidia said its weaknesses did not lead to a misstatement of results already issued. A weakness is a risk flag, not proof of wrong numbers."
+          ],
+          "sources": [
+            {
+              "title": "PCAOB: Auditing Standard No. 5, Appendix A, Definitions",
+              "url": "https://pcaobus.org/oversight/standards/archived-standards/pre-reorganized-auditing-standards-interpretations/details/Auditing_Standard_5_Appendix_A"
+            },
+            {
+              "title": "Reuters: Nvidia delays 10-Q, admits management failings",
+              "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "If senior leaders must self-report conflicts, who independently checks that they did, and when did we last test it?",
+        "context": "Nvidia says managers failed to self-report relationships, leaving controls ineffective, and delayed its quarterly filing. Self-reporting rules fail quietly unless someone tests them."
+      }
+    }
+  ]
+}
