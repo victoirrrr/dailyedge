@@ -1,0 +1,614 @@
+{
+  "v": 4,
+  "date": "2026-12-06",
+  "label": "Sunday, 6 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Blackstone's $74.5 billion private credit fund sees fewer withdrawal requests",
+          "visual": {
+            "type": "stat",
+            "value": "9%",
+            "label": "Share of fund shares investors asked to cash out in Q4, versus about 10%"
+          },
+          "what": "Investors in the world's largest private credit fund asked to cash out about 9% of shares. The fund will pay 5%, its customary cap.",
+          "why": "Pressure is easing, but new sales are weak. Private wealth credit fundraising fell 49% to $46.5 billion through October.",
+          "say": "How much of our portfolio sits in funds that can cap withdrawals?",
+          "deeper": [
+            "Many requests are resubmissions from investors only partly paid last time. BCRED drew about $650 million of fourth-quarter inflows through December 3, including reinvested dividends. Evercore analysts say weak sales, not redemptions, are now the bigger issue.",
+            "Investors worry about loans to software firms that AI may disrupt. Caveat: this is one fund, and some analysts expect redemptions to stay high into early 2027. Tender offers at Apollo, Ares, BlackRock and Blue Owl funds expire this month."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Blackstone's $75 billion private credit fund sees redemption requests dip; new sales lag",
+              "url": "https://www.reuters.com/legal/transactional/blackstone-private-credit-fund-redemption-requests-dip-fourth-quarter-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "OpenAI and Anthropic bring forward their encryption upgrade to early 2027",
+          "visual": {
+            "type": "stat",
+            "value": "H1 2027",
+            "label": "New deadline both firms set to move their own systems to post-quantum cryptography"
+          },
+          "what": "After finding weaknesses in today's encryption in testing, both firms will migrate their own systems by the first half of 2027.",
+          "why": "The NSA called AI-found weaknesses a significant threat. Any firm holding long-lived sensitive data needs its own migration plan.",
+          "say": "Which of our systems use encryption we cannot swap quickly, and who owns the plan?",
+          "deeper": [
+            "The firms also restrict access to their cryptography research, tighten security on advanced models and withhold how the weaknesses were found. They say there is no immediate threat to the public. A group including Apple, Google, Oracle and Cloudflare urged faster adoption of encryption built to resist quantum computers.",
+            "Caveat: the details of the weaknesses are undisclosed, and the claims come from the two AI vendors' joint statement, so treat their risk framing as their own view. Watch for NSA and NIST guidance."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+              "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "US admiral confirms China's first weapon test fired from a satellite",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Satellite fires"
+              },
+              {
+                "label": "Reuters reports"
+              },
+              {
+                "label": "US confirms",
+                "hot": true
+              }
+            ]
+          },
+          "what": "China tried to intercept a missile with a projectile fired from an orbiting satellite in late October. Admiral Paparo called it brazen.",
+          "why": "Space assets underpin military and commercial networks. The US is speeding up its own space-based interceptors and Golden Dome funding.",
+          "say": "Which of our services depend on satellites, and what is the fallback if they fail?",
+          "deeper": [
+            "Paparo said China tried to hide the test by launching a surface-to-air missile at the same time. The US Air Force secretary said the US is launching more than 200 satellites over three months, about half the number of the previous decade, and remains ahead.",
+            "China says it opposes weaponising space and has not responded to Reuters. Caveat: the test rests on Reuters sources and one US admiral's remarks at a defence forum. China has not confirmed it."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
+              "url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Value",
+          "title": "Most adults try AI, but under 10% use it daily at work",
+          "visual": {
+            "type": "stat",
+            "value": "<10%",
+            "label": "Typical share of adults using AI daily for work, across 62 countries"
+          },
+          "what": "The OECD survey of 62 countries finds 60-75% of adults use generative AI, but daily use for work is typically below 10%.",
+          "why": "Gains arrive as firms rework workflows. The OECD expects a J-curve: costs first, productivity later, and little macro evidence so far.",
+          "say": "Are we measuring daily use inside workflows, or just licences bought?",
+          "deeper": [
+            "The OECD's December Economic Outlook puts AI's long-run lift to productivity growth at 0.2 to 0.6 percentage points a year, in line with its earlier view. It finds no evidence yet that adoption cuts total employment, though entry-level roles in exposed sectors show some early effects.",
+            "Historically, electricity took nearly 20 years, and PCs and the internet about 15, to reach half of firms. Caveat: the survey data are self-reported, and the productivity figures are illustrative estimates, not measured gains."
+          ],
+          "sources": [
+            {
+              "title": "OECD: Adopting Artificial Intelligence: From technological promise to economic gains (Economic Outlook, Dec 2026)",
+              "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Labour deal",
+          "title": "Mercedes swaps unpaid hours for a 7 billion euro German investment pledge",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Cost alarm"
+              },
+              {
+                "label": "Strikes"
+              },
+              {
+                "label": "Investment halt"
+              },
+              {
+                "label": "Deal struck",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Workers give 2.5 extra weekly hours unpaid, plus pay concessions until the early 2030s. Mercedes pledges over 7 billion euros of investment.",
+          "why": "Mercedes had halted German investment and weighed closures. A new metal-sector clause lets firms swap concessions for investment promises.",
+          "say": "Which sites could we commit to, in exchange for clear cost relief?",
+          "deeper": [
+            "Mercedes first raised alarm over high German costs in June. In November it said it would halt all investment in German sites and examine closures. Its HR chief called the package the absolute minimum needed to invest in German locations.",
+            "Volkswagen is now in wage talks for 120,000 German workers. A deal this year looks unlikely, with strikes possible from January. Caveat: the terms come from a joint statement, and the pay concessions are not itemised."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Mercedes reaches labour deal, taking German site closures off the table",
+              "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "Everest: India gains 800 GCCs and 1 million jobs by 2030",
+          "visual": {
+            "type": "bars",
+            "title": "Global capability centres in India, Everest Group via Reuters",
+            "items": [
+              {
+                "label": "Centres in 2026",
+                "value": 2200,
+                "display": "2,200"
+              },
+              {
+                "label": "Added by 2030",
+                "value": 800,
+                "display": "800",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Everest expects 800 new centres and about 1 million net new jobs by 2030. India's 2,200 centres employ about 2.2 million people in 2026.",
+          "why": "About 600,000 of the jobs come from existing centres adding data, product and client-embedded engineering, so skills matter.",
+          "say": "What new capabilities should our India centre own, and what must it hire for?",
+          "deeper": [
+            "India's GCC industry earned $98.4 billion in the year to March 2026, nearly reaching a 2030 forecast by Nasscom and Zinnov four years early. Everest says half of the Fortune Global 2000 have no GCC, and 60 to 65% have none in India, leaving about 1,300 candidates.",
+            "Some move the other way: Best Buy sold its India operations to TCS and BP sold its finance operations to Wipro. Caveat: Everest is a research and advisory firm, and this is a forecast. The report is dated December 2."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
+              "url": "https://www.reuters.com/world/india/india-add-800-tech-centres-1-million-jobs-by-2030-everest-group-says-2026-12-02/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 4 December",
+        "why": "A surprise US job loss and a report of an OpenAI revenue miss hit AI stocks. Nvidia fell 7.8%, the Nasdaq 2.4%.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,698.90",
+            "change": 0.2
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,796.94",
+            "change": 0.52
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,944.73",
+            "change": -2.7
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,272.52",
+            "change": -1.17
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,618.69",
+            "change": -1.24
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,976.26",
+            "change": 0.46
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,917.05",
+            "change": 0.35
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,297.07",
+            "change": -1.47
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,186.78",
+            "change": -2.37
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,760.79",
+            "change": -0.77
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,756.40",
+            "change": 0.34,
+            "note": "Comex settle"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$91.63",
+            "change": -1.41,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.97",
+            "change": 0.01,
+            "note": "Close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+            "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks - 04-12-26",
+            "url": "https://armenpress.am/en/article/1267449"
+          },
+          {
+            "title": "Anadolu: US stocks close sharply lower on surprise job losses, AI sell-off",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
+          },
+          {
+            "title": "Kotak Neo: Closing Bell, 4 December 2026",
+            "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+          },
+          {
+            "title": "Morningstar: Comex Gold Ends the Week 3.21% Higher at $3756.40",
+            "url": "https://www.morningstar.com/news/dow-jones/202612046003/comex-gold-ends-the-week-321-higher-at-375640-data-talk"
+          },
+          {
+            "title": "Reuters: Oil falls after US employment declines, crude inventories build",
+            "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Hold-up problem",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Hold-up problem: once you sink cash, the other side can squeeze you",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Specific investment",
+                "note": "Costly asset worth little elsewhere."
+              },
+              {
+                "label": "Leverage shifts",
+                "note": "The partner can demand better terms later."
+              },
+              {
+                "label": "Fear of hold-up",
+                "note": "So firms under-invest or refuse.",
+                "hot": true
+              },
+              {
+                "label": "Fix the terms",
+                "note": "Lock terms first or share the risk."
+              }
+            ]
+          },
+          "what": "Once you sink money into an asset only one partner values, that partner can later renegotiate and take more of the gain.",
+          "why": "Fear of this stops investment. Long contracts, shared ownership or staged commitments remove the threat.",
+          "say": "List our biggest sunk investments, then check who could renegotiate terms once the money is spent.",
+          "deeper": [
+            "Benjamin Klein, Robert Crawford and Armen Alchian described the problem in a 1978 article in the Journal of Law and Economics, on why firms integrate vertically. Oliver Williamson developed related ideas in transaction cost economics.",
+            "The usual fix is to settle terms before the spend, or to share the risk. Caveat: it applies when the asset is specific and hard to redeploy. Where switching is easy, the hold-up risk is small."
+          ],
+          "sources": [
+            {
+              "title": "RePEc: Vertical Integration, Appropriable Rents, and the Competitive Contracting Process (Klein, Crawford and Alchian, 1978)",
+              "url": "https://ideas.repec.org/a/ucp/jlawec/v21y1978i2p297-326.html"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Mercedes froze investment until workers agreed to terms",
+          "visual": {
+            "type": "stat",
+            "value": "EUR 7B+",
+            "label": "Investment pledged for German sites after workers accepted 2.5 extra unpaid weekly hours"
+          },
+          "what": "Mercedes halted German investment in November. After the deal, it pledged over 7 billion euros for extra hours and pay concessions.",
+          "why": "Plants are sunk assets. Pausing spend avoided being squeezed, and terms were fixed before the money went in.",
+          "say": "Settle terms before sinking cash. Make the pledge conditional on what the other side delivers.",
+          "deeper": [
+            "Reuters reports Mercedes said in November it would halt all investment in its German sites and examine closures. The deal announced on December 5 pairs investment pledges with extra working time and pay concessions.",
+            "Caveat: the hold-up framing is our reading, not the company's or the union's words. Chinese competition, tariffs and technology change also drove the deal, so this is one lens, not the full story."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Mercedes reaches labour deal, taking German site closures off the table",
+              "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "How LLMs work: step 5 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 5 of 5",
+          "title": "Models still guess when unsure, so ask how a vendor measures errors",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Guessing rewarded",
+                "note": "Tests count only right answers."
+              },
+              {
+                "label": "Model guesses",
+                "note": "Wrong answers sound confident.",
+                "hot": true
+              },
+              {
+                "label": "Errors cost you",
+                "note": "Review time, rework and risk."
+              },
+              {
+                "label": "Ask the vendor",
+                "note": "Error rate, abstention and review."
+              }
+            ]
+          },
+          "what": "Models can state falsehoods with confidence, because common tests reward guessing over saying I don't know.",
+          "why": "Errors cost review time. In OpenAI's test, one model was wrong 26% of the time, an older one 75%.",
+          "say": "Ask each vendor for error and abstention rates on your own questions, not only accuracy.",
+          "deeper": [
+            "A September 2025 paper by Kalai, Nachum, Vempala and Zhang argues hallucinations persist because training and scoring reward guessing, and arbitrary facts cannot be predicted from patterns alone. OpenAI's summary table shows gpt-5-thinking-mini abstained 52% of the time, with 26% errors and 22% accuracy. The older o4-mini abstained 1%, with 75% errors and 24% accuracy.",
+            "Cost also grows with usage, so long prompts and retries add up. Next: retrieval (RAG) and vector databases. Caveat: OpenAI wrote the paper and the table, and it covers one type of test."
+          ],
+          "sources": [
+            {
+              "title": "arXiv: Why Language Models Hallucinate (Kalai et al., 2025)",
+              "url": "https://arxiv.org/abs/2509.04664"
+            },
+            {
+              "title": "OpenAI: Why language models hallucinate",
+              "url": "https://openai.com/index/why-language-models-hallucinate/"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "How large language models work",
+        "step": 5,
+        "total": 5,
+        "plan": [
+          "Tokens and next-word prediction",
+          "Training on huge text sets",
+          "Transformers and attention",
+          "Fine-tuning and alignment",
+          "Limits, cost and what to ask"
+        ],
+        "next": "Retrieval (RAG) and vector databases"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Volkswagen, 1993: the four-day week to save jobs",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Volkswagen, 1993: a 28.8-hour week to avoid cutting 30,000 jobs",
+          "visual": {
+            "type": "stat",
+            "value": "30,000",
+            "label": "Jobs VW threatened to cut unless unions accepted a four-day week"
+          },
+          "what": "VW lost $900 million in nine months. It proposed a 28.8-hour week instead of 36, with gross annual pay down about 10%.",
+          "why": "The union agreed to secure jobs. The deal ran through 1995 and kept monthly pay level by trimming bonuses and vacation pay.",
+          "say": "Share the pain across everyone to protect jobs, and set a fixed end date.",
+          "deeper": [
+            "VW production fell 30% to 1.02 million cars in the first nine months of 1993. The company threatened to cut 30,000 of 100,000 jobs at six German plants if IG Metall rejected the four-day week. The union wanted full pay and a voluntary plan. One critic argued hourly labour costs would still rise, as hours fell 20% but costs fell 10%.",
+            "Caveat: this is a 1993 news account of terms before final approval, and VW called it a VW model, not a model for German industry. It links to today's Mercedes deal: concessions traded for jobs."
+          ],
+          "sources": [
+            {
+              "title": "Tampa Bay Times: To save jobs, VW gets 4-day workweek (1993)",
+              "url": "https://www.tampabay.com/archive/1993/11/26/to-save-jobs-vw-gets-4-day-workweek/"
+            },
+            {
+              "title": "New York Times: VW Plan For 4-Day Workweek Is Adopted (1993)",
+              "url": "https://www.nytimes.com/1993/11/26/business/vw-plan-for-4day-workweek-is-adopted.html"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Putnam, 1988: Logic of Two-Level Games",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1988",
+          "title": "Putnam: every big negotiation is two games at once",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Table talks"
+              },
+              {
+                "label": "Approval at home",
+                "hot": true
+              },
+              {
+                "label": "Deal holds"
+              }
+            ]
+          },
+          "what": "Negotiators must win a deal at the table and also win approval from their own side, so both games shape what they accept.",
+          "why": "It explains why negotiators can only accept deals their own side will ratify, whether voters, boards or unions.",
+          "say": "Before we negotiate, ask what our own side will ratify, not only what the other side will accept.",
+          "deeper": [
+            "Robert Putnam's article appeared in International Organization, volume 42, issue 3, in 1988. It draws on cases including Western economic summits, the Panama Canal and Versailles treaty talks, and IMF programmes.",
+            "Caveat: it was written about diplomacy between states, so applying it to company and union talks, as with Mercedes today, is an analogy."
+          ],
+          "sources": [
+            {
+              "title": "International Organization: Diplomacy and domestic politics: the logic of two-level games (Putnam, 1988)",
+              "url": "https://www.cambridge.org/core/journals/international-organization/article/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/B2E11FB757C4465C4097015BD421035F"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Harvest now, decrypt later",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Harvest now, decrypt later",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Capture data"
+              },
+              {
+                "label": "Store it"
+              },
+              {
+                "label": "Decrypt later",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Attackers copy encrypted data today and keep it, hoping future quantum computers will break the encryption later.",
+          "why": "It makes long-lived secrets risky now. Today's news: OpenAI and Anthropic pulled their own migration forward to the first half of 2027.",
+          "say": "Our contracts and health data stay sensitive for years, so harvest now, decrypt later is a risk today.",
+          "deeper": [
+            "NIST explains that some secrets stay valuable for many years. An adversary that cannot break encryption now could still capture the data and wait. NIST names this as one reason to adopt post-quantum techniques as soon as possible.",
+            "Caveat: the danger depends on a future computer that does not yet exist, and the term describes a strategy, not a confirmed attack. The weaknesses AI firms found this week are a separate issue; they say post-quantum standards do not share them."
+          ],
+          "sources": [
+            {
+              "title": "NIST: What Is Post-Quantum Cryptography?",
+              "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography"
+            },
+            {
+              "title": "Reuters: OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+              "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our contracts, records or customer data must stay secret for ten years, and when will we move their encryption?",
+        "context": "OpenAI and Anthropic will migrate their own systems by the first half of 2027 after finding weaknesses in encryption. Data stolen now can be read later, so retention periods matter."
+      }
+    }
+  ]
+}

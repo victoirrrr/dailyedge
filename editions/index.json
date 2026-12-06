@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-05",
+  "latest": "2026-12-06",
   "editions": [
+    {"date": "2026-12-06", "label": "Sunday, 6 December 2026", "lead": "Blackstone's $74.5 billion private credit fund sees fewer withdrawal requests"},
     {"date": "2026-12-05", "label": "Saturday, 5 December 2026", "lead": "Nvidia delays its quarterly filing and admits weak controls; shares fall 7.8%"},
     {"date": "2026-12-04", "label": "Friday, 4 December 2026", "lead": "Apollo and CPP Investments buy Capital Power for C$14 billion"},
     {"date": "2026-12-03", "label": "Thursday, 3 December 2026", "lead": "AI borrowing tops $500 billion this year, and data-centre bonds lag"},
