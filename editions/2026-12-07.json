@@ -1,0 +1,614 @@
+{
+  "v": 4,
+  "date": "2026-12-07",
+  "label": "Monday, 7 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Fed set to hike Wednesday; its 2027 signals are the real test",
+          "visual": {
+            "type": "stat",
+            "value": "3.3%",
+            "label": "October core PCE inflation, year on year, against the Fed's 2% target"
+          },
+          "what": "Markets see a near-certain quarter-point hike Wednesday, from 3.75% to 4%. Investors will focus on the Fed's 2027 projections.",
+          "why": "A hawkish outlook could revive stock volatility. Economists expect the projections to show about two more hikes next year.",
+          "say": "If rates rise twice more in 2027, what happens to our borrowing costs and plans?",
+          "deeper": [
+            "Reuters reports the Fed raised rates in September for the first time in three years and held in October. A weak November jobs report cast doubt on how far hikes go next year, but economists say it will not stop this one. US CPI follows on Thursday.",
+            "Caveat: a hike of a half point is a small but real chance, and Chair Kevin Warsh's press conference could move markets more than the decision. Broadcom's results on Wednesday will test AI sentiment too."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via BusinessDay: Wall St Week Ahead, Fed rate decision puts stock market's shaky recovery to the test",
+              "url": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "LG Energy Solution halts every plant worldwide after a cyberattack",
+          "visual": {
+            "type": "stat",
+            "value": "-5.5%",
+            "label": "LG Energy Solution's steepest morning share drop, against 1.3% for the Korean benchmark"
+          },
+          "what": "The battery maker shut its network and all plants at home and abroad after an attack on Sunday. No restart date is set.",
+          "why": "It supplies Tesla, GM and Hyundai. One cyber event can stop physical output in many countries at once.",
+          "say": "If our top supplier's systems went dark tomorrow, how many days could we keep running?",
+          "deeper": [
+            "LG Energy Solution said in a filing that it shut down its networks as a precaution after detecting an external attack early on Sunday. Plants restart once security checks finish. It has set up a round-the-clock emergency response.",
+            "It was not the only incident reported today: Reuters also carried stories on Woolworths in Australia, where a sample of customer data was published online, and a cyberattack that disrupted the IPO plan of software firm WHI. Caveat: the cause and attacker of the LG incident are not stated."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Battery maker LG Energy Solution suspends plants globally over cyberattack",
+              "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/"
+            },
+            {
+              "title": "Reuters: Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+              "url": "https://www.reuters.com/world/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say-2026-12-07/"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "US says friendly fire downed its F-16 near Hormuz",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Drone, missile threats"
+              },
+              {
+                "label": "F-16 pilot ejects"
+              },
+              {
+                "label": "CENTCOM: US aircraft",
+                "hot": true
+              }
+            ]
+          },
+          "what": "CENTCOM says incorrect targeting by another US aircraft brought down the F-16 on Friday. The pilot was rescued and is in good condition.",
+          "why": "Iranian drone and missile threats to shipping near Hormuz continue, so oil, freight and insurance costs stay exposed.",
+          "say": "Which of our shipments or energy costs depend on Hormuz, and what is plan B?",
+          "deeper": [
+            "This is the first public explanation the US military has given. Iran gave conflicting accounts: its armed forces said another US F-16 shot the jet down, while Mehr news agency said Iranian air defence did. A full US investigation is ongoing.",
+            "Caveat: this is a preliminary assessment, not a final finding. Reuters notes a US F-15E was shot down over Iran in April, so the risk to aircraft in the region is not new."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+              "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "Chip licence rules make banks question AI data centre loans in Asia",
+          "visual": {
+            "type": "stat",
+            "value": "$3.1B",
+            "label": "Size of the Zankore GPU loan facility whose syndication has stalled"
+          },
+          "what": "US rules effective 19 November require licences for advanced chips going to five countries. Lenders now ask if AI firms can legally use them.",
+          "why": "Licence risk is now credit risk. Compute you rent or finance can be delayed by rules, not only by price.",
+          "say": "For each AI contract, who carries the risk if a chip licence is delayed or denied?",
+          "deeper": [
+            "The rules cover Indonesia, Malaysia, Singapore, Thailand and Brazil. Citigroup, ING, Natixis and UOB are asking Indonesian neocloud Zankore whether its Nvidia chips can legally be shipped and used, including for remote computing. Syndication of its up to $3.1 billion loan has stalled, say sources.",
+            "Caveat: Reuters relies on four unnamed sources, and licences may still be granted. Watch whether lenders make a US licence a condition before borrowers can draw funds."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+              "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Leadership move",
+          "title": "Honda reportedly picks a self-driving engineer as president after EV hit",
+          "visual": {
+            "type": "stat",
+            "value": "$12B+",
+            "label": "Honda's EV restructuring hit, among the largest by a legacy automaker"
+          },
+          "what": "Nikkei reports Mahito Shikama, 49, will replace the president on April 1. Honda has not confirmed it.",
+          "why": "Honda is recovering from its first annual loss as a listed company, with EV writedowns and weak China sales.",
+          "say": "Are we choosing our next leader for the problem ahead, or the one we just solved?",
+          "deeper": [
+            "Shikama joined Honda in 2002, led the Legend sedan, and has been chief transformation officer since June. Nikkei says he also led the software collaboration with Nissan announced in August. Honda shares rose 2.9% on Monday.",
+            "Caveat: this rests on a Nikkei report that Honda declined to comment on, so the board could still change course. Reuters notes the current president faced calls to resign earlier this year but kept board backing."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Honda shares rise 2.9% after report Shikama to become president",
+              "url": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Regulation",
+          "title": "India now wants proof of real operations for treaty tax relief",
+          "visual": {
+            "type": "stat",
+            "value": "90+",
+            "label": "Countries with which India has tax treaties, now needing proof of substance"
+          },
+          "what": "Foreign investors claiming treaty benefits on post-April 2017 investments must show local directors, board meetings, bank accounts and tax filings.",
+          "why": "Entities without real substance may lose treaty relief. It follows the Tiger Global ruling on a $1.6 billion Flipkart stake sale.",
+          "say": "Does each foreign holding entity in our group have local directors, board meetings and bank accounts on record?",
+          "deeper": [
+            "The tax department's notification on Friday follows the Supreme Court's January ruling that a tax residency certificate alone does not guarantee treaty benefits. Pre-April 2017 investments keep existing protections, and scrutiny needs written reasons and senior approval.",
+            "Analysts say the rules add certainty. Caveat: this applies to foreign investors claiming treaty relief, not directly to capability centres, but groups that hold Indian units through offshore entities should check their structures."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: India sets out documents for foreign investors to claim tax treaty benefits",
+              "url": "https://www.reuters.com/legal/transactional/india-sets-out-documents-foreign-investors-claim-tax-treaty-benefits-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 4 December",
+        "why": "A surprise US job loss and Nvidia's filing delay hit AI stocks. The S&P 500 is about 7% below its October record.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,698.90",
+            "change": 0.2
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,796.94",
+            "change": 0.52
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,944.73",
+            "change": -2.7
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,272.52",
+            "change": -1.17
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,618.69",
+            "change": -1.24
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,976.26",
+            "change": 0.46
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,917.05",
+            "change": 0.35
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,297.07",
+            "change": -1.47
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,186.78",
+            "change": -2.37
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,760.79",
+            "change": -0.77
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,756.40",
+            "change": 0.34,
+            "note": "Comex settle"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$91.63",
+            "change": -1.41,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.97",
+            "change": 0.01,
+            "note": "Close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+            "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks - 04-12-26",
+            "url": "https://armenpress.am/en/article/1267449"
+          },
+          {
+            "title": "Anadolu: US stocks close sharply lower on surprise job losses, AI sell-off",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
+          },
+          {
+            "title": "Kotak Neo: Closing Bell, 4 December 2026",
+            "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+          },
+          {
+            "title": "Morningstar: Comex Gold Ends the Week 3.21% Higher at $3756.40",
+            "url": "https://www.morningstar.com/news/dow-jones/202612046003/comex-gold-ends-the-week-321-higher-at-375640-data-talk"
+          },
+          {
+            "title": "Reuters: Oil falls after US employment declines, crude inventories build",
+            "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/"
+          },
+          {
+            "title": "Reuters via BusinessDay: Wall St Week Ahead, Fed rate decision puts stock market's shaky recovery to the test",
+            "url": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Bullwhip effect",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Bullwhip effect: small demand shifts become big order swings upstream",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Small demand change",
+                "note": "Customers buy at a steady pace."
+              },
+              {
+                "label": "Tiers pad orders",
+                "note": "Forecasts, batching and shortage fears add up."
+              },
+              {
+                "label": "Orders swing wildly",
+                "note": "Suppliers see a distorted signal.",
+                "hot": true
+              },
+              {
+                "label": "Share real demand",
+                "note": "Pass on sales data, steady prices."
+              }
+            ]
+          },
+          "what": "Small shifts in customer demand grow into large order swings as they move up the supply chain.",
+          "why": "It causes excess stock, shortages and rush costs. Sharing real sales data and steadier pricing dampen it.",
+          "say": "Which suppliers see our real demand, and which only see our orders?",
+          "deeper": [
+            "Hau Lee, V. Padmanabhan and Seungjin Whang analysed and named the effect in 1997 after Procter and Gamble saw wild swings in Pampers orders behind steady baby demand. They showed it can come from rational behaviour: forecast updating, order batching, price swings and shortage gaming.",
+            "Caveat: it needs a multi-tier chain with delays. Where data is shared or one firm owns several tiers, the effect is smaller. Fixes include shared point-of-sale data and fewer price promotions."
+          ],
+          "sources": [
+            {
+              "title": "MIT Sloan Management Review: The Bullwhip Effect in Supply Chains (Lee, Padmanabhan, Whang, 1997)",
+              "url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains/"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Motorola's shortage led distributors to over-order, and its shares fell nearly 10%",
+          "visual": {
+            "type": "stat",
+            "value": "~10%",
+            "label": "Fall in Motorola's stock after distributors' over-ordering came to light"
+          },
+          "what": "Motorola could not meet phone demand in the 1992 and 1993 holidays. Distributors then over-ordered by late 1994 and held excess stock.",
+          "why": "Shortage fears made orders a poor signal of real demand. Rationing invites gaming.",
+          "say": "Do not read a surge in orders as demand until you check end sales.",
+          "deeper": [
+            "The Sloan Management Review article describes distributors such as AirTouch and the Baby Bells ordering defensively. Once Wall Street saw that dealers were swamped with inventory and new orders were weaker, Motorola's stock tumbled almost 10%.",
+            "Link to today: if the LG Energy stoppage drags on, buyers may over-order from rivals. That is our reading, not reported. Caveat: the example is from the mid-1990s and one source."
+          ],
+          "sources": [
+            {
+              "title": "MIT Sloan Management Review: The Bullwhip Effect in Supply Chains",
+              "url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "RAG and vector databases: step 1 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 1 of 5",
+          "title": "RAG lets a model read your own documents before it answers",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Ask a question",
+                "note": "A user types a plain question."
+              },
+              {
+                "label": "Find your documents",
+                "note": "Search picks the best matching passages.",
+                "hot": true
+              },
+              {
+                "label": "Add to prompt",
+                "note": "Passages go to the model with the question."
+              },
+              {
+                "label": "Model answers",
+                "note": "It replies from your data."
+              }
+            ]
+          },
+          "what": "RAG searches your own documents first, then gives the best passages to the model along with the question.",
+          "why": "The model can answer from current company data without retraining, and users can see where answers came from.",
+          "say": "Ask a chatbot about a company policy, then check whether it names the source document.",
+          "deeper": [
+            "The name comes from a 2020 paper by Patrick Lewis and colleagues, accepted at NeurIPS 2020, which combined a language model with a searchable index of Wikipedia. Vendors such as AWS and Google Cloud describe the same pattern: a question is turned into numbers and matched against a vector database.",
+            "Next in this track: embeddings, which turn meaning into numbers. Caveat: AWS and Google are vendors selling these tools. Google notes that if retrieval returns irrelevant text, the answer can be grounded but off-topic."
+          ],
+          "sources": [
+            {
+              "title": "arXiv: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (Lewis et al., 2020)",
+              "url": "https://arxiv.org/abs/2005.11401"
+            },
+            {
+              "title": "AWS: What is RAG?",
+              "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/"
+            },
+            {
+              "title": "Google Cloud: What is Retrieval-Augmented Generation (RAG)?",
+              "url": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Retrieval (RAG) and vector databases",
+        "step": 1,
+        "total": 5,
+        "plan": [
+          "Why models need your data",
+          "Embeddings: meaning as numbers",
+          "Vector databases and search",
+          "Chunking, ranking and grounding",
+          "Cost, security and evaluation"
+        ],
+        "next": "OpenAI and Anthropic platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Norsk Hydro, 2019: ran plants by hand, told everyone",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Norsk Hydro, 2019: it ran plants by hand and told the public",
+          "visual": {
+            "type": "stat",
+            "value": "$71M+",
+            "label": "Estimated loss from the 2019 ransomware attack; recovery took about four weeks"
+          },
+          "what": "Ransomware hit the aluminium maker in March 2019. Plants switched to manual operation, and the firm shared updates openly.",
+          "why": "Recovery took about four weeks and cost over $71 million. Other estimates run higher, near NOK 800 million.",
+          "say": "Rehearse running our key processes by hand, and decide in advance who speaks to the public.",
+          "deeper": [
+            "Microsoft's account says the attackers deployed ransomware through Hydro's own domain controllers. Workers at plants such as the one in Portland, Oregon, made specific customer orders by hand. The article credits openness with the response.",
+            "Caveat: Microsoft is a vendor and tells the story as a case for its security tools. Cost estimates differ by source, from about NOK 650 million, or $71 million, to NOK 800 million. Link to today: LG Energy Solution's shutdown."
+          ],
+          "sources": [
+            {
+              "title": "Microsoft News: Hackers hit Norsk Hydro with ransomware. The company responded with transparency",
+              "url": "https://news.microsoft.com/source/features/digital-transformation/hackers-hit-norsk-hydro-ransomware-company-responded-transparency/"
+            },
+            {
+              "title": "INL CyOTE: LockerGoga ransomware attack on Norsk Hydro 2019",
+              "url": "https://cyote.inl.gov/content/uploads/24/2025/12/CyOTE-Case-Study_Norsk-Hydro.pdf"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Weick, 1993: Collapse of Sensemaking in Organizations",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1993",
+          "title": "Weick: in a crisis, a team can lose shared understanding",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Roles hold"
+              },
+              {
+                "label": "Surprise hits"
+              },
+              {
+                "label": "Meaning collapses",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Weick studied the Mann Gulch fire, where 13 men died, and showed how a team can lose its shared understanding of events.",
+          "why": "Crisis plans fail when roles and meaning break down. Leaders need to keep people oriented, not only following procedure.",
+          "say": "In a crisis, our first job is to restore a shared picture of what is happening.",
+          "deeper": [
+            "Karl Weick's article appeared in Administrative Science Quarterly, volume 38, issue 4, in 1993, pages 628 to 652. It reanalyses the fire described in Norman Maclean's book Young Men and Fire.",
+            "Caveat: it studies a small crew in one event, so applying it to a company hit by a cyberattack, such as today's LG Energy case, is an analogy."
+          ],
+          "sources": [
+            {
+              "title": "APA PsycNet: The collapse of sensemaking in organizations: The Mann Gulch disaster (Weick, 1993)",
+              "url": "https://psycnet.apa.org/record/1994-23633-001"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Dot plot",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Dot plot",
+          "visual": {
+            "type": "bars",
+            "title": "Fed officials' year-end 2027 views vs the then rate, Bondsavvy count of September 2026 dots",
+            "unit": " dots",
+            "items": [
+              {
+                "label": "+50 bp",
+                "value": 8,
+                "hot": true
+              },
+              {
+                "label": "+25 bp",
+                "value": 6
+              },
+              {
+                "label": "-25 bp",
+                "value": 3
+              },
+              {
+                "label": "-75 bp",
+                "value": 1
+              }
+            ]
+          },
+          "what": "A chart showing where each Fed policymaker expects the interest rate to be at the end of coming years.",
+          "why": "New dots arrive Wednesday. Investors expect about two hikes next year; more would be a hawkish signal.",
+          "say": "The dot plot is a set of opinions, not a plan, so we plan for a range of rates.",
+          "deeper": [
+            "The Fed began publishing the dot plot in January 2012 as part of its Summary of Economic Projections, updated quarterly. Each dot is one participant's view. A Fed paper finds it forecasts well but can go stale between updates.",
+            "Caveat: the dots change as data arrives and are not a promise. The September count comes from a bond adviser, Bondsavvy, using Fed data, and shows 18 dots."
+          ],
+          "sources": [
+            {
+              "title": "Federal Reserve: Anchored to the Dot Plot (Engstrom, 2026)",
+              "url": "https://www.federalreserve.gov/econres/feds/anchored-to-the-dot-plot-central-bank-projections-and-interest-rate-expectations.htm"
+            },
+            {
+              "title": "Bondsavvy: September 2026 Fed Dot Plot",
+              "url": "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot"
+            },
+            {
+              "title": "Reuters via BusinessDay: Wall St Week Ahead",
+              "url": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our critical suppliers could stop us for a week after a cyberattack like LG Energy's, and have we rehearsed it?",
+        "context": "LG Energy Solution halted all plants worldwide on Monday after a cyberattack. It supplies Tesla, GM and Hyundai. Supplier outages are now a board-level risk."
+      }
+    }
+  ]
+}
