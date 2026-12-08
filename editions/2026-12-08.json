@@ -1,0 +1,644 @@
+{
+  "v": 4,
+  "date": "2026-12-08",
+  "label": "Tuesday, 8 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Tesla and SpaceX end merger talks; Tesla shares fall 10.4%",
+          "visual": {
+            "type": "stat",
+            "value": "-10.4%",
+            "label": "Tesla's share drop on Monday after merger talks ended"
+          },
+          "what": "Both firms disbanded special committees after failing to agree terms, including valuation. SpaceX is valued at $1.79 trillion, Tesla at $1.62 trillion.",
+          "why": "Musk holds over 80% of SpaceX votes but about a fifth of Tesla, so Tesla's committee could say no.",
+          "say": "When a founder controls one side of a deal, who protects the other side's shareholders?",
+          "deeper": [
+            "Reuters reports the deal would have been the largest in history, combining Tesla's energy, robotics and manufacturing with SpaceX's rockets, Starlink and xAI. Analysts had flagged valuation as a key hurdle. Both firms formed the special committees in October.",
+            "Tesla now has to show that its robotics and robotaxi businesses can grow alone, while its core auto business faces tougher competition. Caveat: one analyst called the collapse possibly a negotiating tactic, and Reuters shows Tesla down 12% at one point but 10.4% at the close."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+              "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+            },
+            {
+              "title": "Reuters: Wall Street drops as AI growth worries mount, Tesla tumbles",
+              "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Nvidia's lawyer says no single executive owns export control",
+          "visual": {
+            "type": "stat",
+            "value": "100K+",
+            "label": "GPUs enrolled so far in Nvidia's Fleet Intelligence tracking system, per its general counsel"
+          },
+          "what": "Nvidia's top lawyer told House committees export control is shared across several departments and Nvidia cannot locate every chip it ships.",
+          "why": "He knew of no in-country checks on H200 chips sold to China, which feeds scrutiny from US lawmakers.",
+          "say": "If a regulator asked, could we show who owns this risk and where our products end up?",
+          "deeper": [
+            "Committees released a 183-page transcript on Monday. Tim Teter said responsibility sits across sales, finance, legal and shipping. Reuters notes this contradicts Jensen Huang's closed-door testimony that Teter was the main person in charge.",
+            "Teter also said Nvidia called for Megaspeed to be blocked in October 2025 but did not automatically tell all its manufacturing partners or the US government. Caveat: this is testimony, not a finding of wrongdoing, and he said Megaspeed's 2023 onboarding raised no red flags."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Takeaways from Nvidia lawyer's testimony on China chip sales",
+              "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/"
+            },
+            {
+              "title": "Reuters: Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+              "url": "https://www.reuters.com/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "US government faces a Friday shutdown as House and Senate split",
+          "visual": {
+            "type": "stat",
+            "value": "4th",
+            "label": "US government shutdown since Trump returned to office, if funding lapses after Friday"
+          },
+          "what": "House Republicans are readying a bare-bones stopgap to 19 March. The Senate wants a sweeping mega bill. Funding ends after midnight Friday.",
+          "why": "A lapse would be painful just before the holidays, and Democrats want Iran war funding limited to defensive operations.",
+          "say": "If agencies shut down, which of our contracts or approvals depend on federal staff?",
+          "deeper": [
+            "Reuters reports House appropriator Tom Cole is close to a bipartisan deal funding veterans services, military construction and Congress through 30 September 2027. Senate leader John Thune says a broad package is the best route and hopes the House gives the Senate time.",
+            "Any final deal needs Republicans, Democrats and the White House. Caveat: talks are fluid, and the Senate's bipartisan talks over the weekend produced no deal, so the outcome before Friday is open."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+              "url": "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI Value",
+          "title": "62% of AI leaders fear that publishing true ROI would hurt credibility",
+          "visual": {
+            "type": "bars",
+            "title": "Harris Poll for Dataiku, 3,151 AI decision-makers, %",
+            "unit": "%",
+            "items": [
+              {
+                "label": "AI beat expectations",
+                "value": 63
+              },
+              {
+                "label": "Verifiable productivity gains",
+                "value": 57
+              },
+              {
+                "label": "Fear disclosing true ROI",
+                "value": 62,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Most say AI beat expectations, but up to 36% cannot measure its contribution in some areas, and 51% wasted a quarter or more of budget.",
+          "why": "Boards will ask for proof of return. Without measurement, AI spend looks like faith, not value.",
+          "say": "Which of our AI projects can show a measured return today, and which only a story?",
+          "deeper": [
+            "Dataiku's report surveyed 3,151 AI decision-makers in nine countries and six industries, at firms with at least $500 million in revenue. It also found 51% say a quarter or more of their AI budget was wasted on projects that never reached production, and 77% spent significant time retrofitting generic tools.",
+            "Caveat: Dataiku is a vendor selling an AI platform and argues industry-specific AI is the fix, so read the conclusions with that in mind. The figures are survey answers, not audited results."
+          ],
+          "sources": [
+            {
+              "title": "Business Wire via Morningstar: Dataiku's Enterprise AI Success Report 2026",
+              "url": "https://www.morningstar.com/news/business-wire/20261207361798/dataikus-enterprise-ai-success-report-2026-91-of-ai-decision-makers-say-industry-specific-ai-will-be-a-competitive-requirement-by-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Dana investors approve a $5.1 billion Eaton mobility deal",
+          "visual": {
+            "type": "bars",
+            "title": "Share price change since the June deal, Reuters",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Dana",
+                "value": 35,
+                "display": "-35%",
+                "hot": true
+              },
+              {
+                "label": "Eaton",
+                "value": 17,
+                "display": "-17%"
+              }
+            ]
+          },
+          "what": "Dana shareholders approved combining with Eaton's mobility unit, valued at about $5.1 billion. Eaton wants out of weaker auto businesses.",
+          "why": "Eaton's holders end up owning most of the combined firm, a Reverse Morris Trust. Dana gains aftermarket exposure.",
+          "say": "When we exit a weak unit, who pays the price: our shareholders, the buyer or both?",
+          "deeper": [
+            "About 85% of eligible Dana shares voted in favour. The combination joins Dana's powertrain, thermal and sealing technologies with Eaton Mobility's commercial vehicle transmissions, engine and emissions products and electrification skills. It is expected to close around the end of the first quarter of 2027.",
+            "Dana says it wants to tap resilient aftermarket demand. Caveat: Dana's shares have fallen 35% since the announcement, and fell 4% in extended trading after the vote, so investors are not cheering the terms."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Dana stockholders approve $5.1 billion Eaton mobility deal",
+              "url": "https://www.reuters.com/legal/transactional/dana-stockholders-approve-51-billion-eaton-mobility-deal-2026-12-07/"
+            },
+            {
+              "title": "Reuters: Dana to combine with Eaton mobility unit in $5.1 billion deal",
+              "url": "https://www.reuters.com/legal/transactional/dana-combine-with-eaton-mobility-unit-51-billion-deal-2026-06-11/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "RBI Watch",
+          "title": "RBI draft lets banks sell general-purpose bonds, capped at 25%",
+          "visual": {
+            "type": "stat",
+            "value": "25%",
+            "label": "Proposed cap on general-purpose bonds, as a share of a bank's Tier 1 capital"
+          },
+          "what": "Draft rules would let banks sell rupee bonds of over one year, open only to institutional buyers, from April 2027. Comments due 25 December.",
+          "why": "Banks gain funding beyond deposits, with a lower cash reserve ratio proposed on these bonds.",
+          "say": "If banks fund more through bonds, does credit for our India expansion get cheaper?",
+          "deeper": [
+            "Under the draft, the bonds would be unsecured, carry no deposit insurance, and have a minimum allotment of 1 crore rupees. A bank could call them only after three years. They would be excluded from the base for the statutory liquidity ratio. Infrastructure and affordable housing bonds would stay outside the cap, with minimum maturity cut from seven to five years.",
+            "Caveat: these are draft directions, not final rules. The RBI raised its repo rate by 50 basis points to 6% on 4 December, so funding costs for banks are rising."
+          ],
+          "sources": [
+            {
+              "title": "Taxguru: RBI Proposes 25% Tier 1 Capital Cap on Banks' General Purpose Bonds",
+              "url": "https://taxguru.in/rbi/rbi-proposes-25-percent-tier-1-capital-cap-banks-general-purpose-bonds.html"
+            },
+            {
+              "title": "Economic Times: RBI issues guidelines for general purpose bonds",
+              "url": "https://m.economictimes.com/wealth/invest/rbi-issues-guidelines-for-general-purpose-bonds-can-retail-investors-invest-in-these-bonds-like-fds-check-minimum-investment/articleshow/136529090.cms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Monday, 7 December",
+        "why": "AI worries and Tesla's slide hit US stocks ahead of the Fed. Indian shares rose, led by IT.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,921.20",
+            "change": 0.87
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,478.13",
+            "change": 0.81
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,623.36",
+            "change": -0.54
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,351.86",
+            "change": 0.36
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,600.62",
+            "change": -0.5
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,981.47",
+            "change": 0.05
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,790.08",
+            "change": -0.49
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,222.54",
+            "change": -1.02
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,826.04",
+            "change": -1.49
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,420.61",
+            "change": -0.67
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,758.40",
+            "change": 0.05,
+            "note": "Comex settle"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$89.89",
+            "change": -1.9,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.72",
+            "change": -0.33,
+            "note": "Rupee firmer"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: Wall Street drops as AI growth worries mount, Tesla tumbles",
+            "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks - 07-12-26",
+            "url": "https://armenpress.am/en/article/1267639"
+          },
+          {
+            "title": "MLQ: European stocks close lower as Vestas sinks 18% and chipmakers fall",
+            "url": "https://mlq.ai/news/european-stocks-close-lower-as-vestas-sinks-18-and-chipmakers-fall/"
+          },
+          {
+            "title": "Business Today: BT Closing Bell, Sensex rises 681 pts, Nifty closes above 25900",
+            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+          },
+          {
+            "title": "Reuters: Oil settles down almost 2% on mixed supply outlook",
+            "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+          },
+          {
+            "title": "Morningstar: Comex Gold Settles 0.05% Higher at $3758.40",
+            "url": "https://www.morningstar.com/news/dow-jones/202612075976/comex-gold-settles-005-higher-at-375840-data-talk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Three lines model",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Three lines model: who runs risk, who guards it, who checks",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Own it",
+                "note": "Managers run the work and its risks."
+              },
+              {
+                "label": "Set rules",
+                "note": "Risk and compliance advise and monitor.",
+                "hot": true
+              },
+              {
+                "label": "Check it",
+                "note": "Internal audit gives independent assurance."
+              },
+              {
+                "label": "Board oversight",
+                "note": "Governing body holds all three to account."
+              }
+            ]
+          },
+          "what": "Risk needs a clear owner, a specialist function that sets rules, and an independent checker. The board oversees all three.",
+          "why": "Without named owners, risks fall between departments and surface only when a regulator asks.",
+          "say": "Name the owner of this risk, the team that monitors it, and who audits it.",
+          "deeper": [
+            "The Institute of Internal Auditors published the updated Three Lines Model in July 2020, revising its earlier Three Lines of Defense. The update stresses that good governance also helps strategy and creates value, not only protection.",
+            "Caveat: the lines are roles, not boxes on a chart. In small firms one team may hold more than one, but independent checking should stay separate."
+          ],
+          "sources": [
+            {
+              "title": "The IIA: The IIA's Three Lines Model, an update of the Three Lines of Defense",
+              "url": "https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense/"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Nvidia's export controls show what happens with no clear owner",
+          "visual": {
+            "type": "stat",
+            "value": "None",
+            "label": "single executive owns export control at Nvidia, per its general counsel's testimony"
+          },
+          "what": "Export control sat across sales, finance, legal and shipping. Nvidia could not locate every chip, and knew of no in-country H200 checks in China.",
+          "why": "Fleet Intelligence tracking has over 100,000 GPUs enrolled, but is not suited to older Hopper chips.",
+          "say": "Pick one cross-team risk and write down its owner, its monitor and its auditor.",
+          "deeper": [
+            "Reuters reports Tim Teter's testimony: no single executive had overall responsibility, and Megaspeed was blocked in October 2025 without a general alert to partners or the US government. Under the three lines idea, the first line owns the risk, so a shared owner means no owner.",
+            "Caveat: this is one lawyer's testimony released by House committees, not a ruling. Nvidia has not been found to have broken export rules in anything cited here."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Takeaways from Nvidia lawyer's testimony on China chip sales",
+              "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Embeddings: step 2 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 2 of 5",
+          "title": "Embeddings turn the meaning of text into a list of numbers",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Take some text",
+                "note": "A sentence, document or image."
+              },
+              {
+                "label": "Embedding model",
+                "note": "A trained model reads it."
+              },
+              {
+                "label": "List of numbers",
+                "note": "A vector that captures meaning.",
+                "hot": true
+              },
+              {
+                "label": "Compare by distance",
+                "note": "Similar meanings sit close together."
+              }
+            ]
+          },
+          "what": "An embedding model converts text into a vector, a long list of numbers. Texts with similar meaning get vectors that sit close together.",
+          "why": "This lets search match on meaning, not exact words, which is how RAG finds the right passage.",
+          "say": "Ask your team which embedding model feeds our search, and who chose it.",
+          "deeper": [
+            "Google's BigQuery documentation describes embeddings as high-dimensional numerical vectors that represent an item such as a piece of text or an audio file. AWS says they capture inherent properties and relationships in the data.",
+            "Next in this track: vector databases, which store these numbers and search them fast. Caveat: AWS and Google are vendors, and an embedding is only as good as the model that made it, so a model change means re-embedding your documents."
+          ],
+          "sources": [
+            {
+              "title": "AWS: What are Embeddings in Machine Learning?",
+              "url": "https://aws.amazon.com/what-is/embeddings/"
+            },
+            {
+              "title": "Google Cloud: Introduction to embeddings and vector search (BigQuery)",
+              "url": "https://docs.cloud.google.com/bigquery/docs/vector-search-intro"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Retrieval (RAG) and vector databases",
+        "step": 2,
+        "total": 5,
+        "plan": [
+          "Why models need your data",
+          "Embeddings: meaning as numbers",
+          "Vector databases and search",
+          "Chunking, ranking and grounding",
+          "Cost, security and evaluation"
+        ],
+        "next": "OpenAI and Anthropic platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Daimler, 1998: a $36 billion merger undone",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Daimler bought Chrysler for $36 billion, then sold it for $7.4 billion",
+          "visual": {
+            "type": "bars",
+            "title": "Daimler and Chrysler, $ billion, PBS NewsHour",
+            "unit": "B",
+            "items": [
+              {
+                "label": "1998 merger value",
+                "value": 36,
+                "display": "$36B"
+              },
+              {
+                "label": "2007 sale to Cerberus",
+                "value": 7.4,
+                "display": "$7.4B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "In 1998 Daimler-Benz and Chrysler joined in a $36 billion merger, billed as a dream corporate marriage. Nine years later Daimler sold out.",
+          "why": "Cerberus paid $7.4 billion for the majority in 2007; the Guardian called the merger highly unsuccessful.",
+          "say": "Before any mega-merger, ask what the price looks like if the promised gains never arrive.",
+          "deeper": [
+            "PBS reported in 2007 that Daimler agreed to sell the majority of Chrysler to Cerberus for $7.4 billion. The New York Times said Cerberus would invest $5 billion in the new Chrysler. Outlets differ slightly on the 1998 value: PBS says $36 billion, the Guardian $35 billion.",
+            "Caveat: the 2007 price is for a majority stake and includes new investment into Chrysler, so it is not a clean like-for-like fall. The reasons for the failure are debated. The link to today's Tesla and SpaceX talks is the valuation question."
+          ],
+          "sources": [
+            {
+              "title": "PBS NewsHour: Daimler to Sell Bulk of Chrysler to Equity Group",
+              "url": "https://www.pbs.org/newshour/show/daimler-to-sell-bulk-of-chrysler-to-equity-group"
+            },
+            {
+              "title": "The Guardian: From $35bn to $7.4bn in nine years",
+              "url": "https://www.theguardian.com/business/2007/may/14/motoring.lifeandhealth"
+            },
+            {
+              "title": "New York Times: Chrysler Group to Be Sold for $7.4 Billion",
+              "url": "https://www.nytimes.com/2007/05/15/automobiles/15chrysler-web.html"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Kindleberger, 1978: Manias, Panics, and Crashes",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 1978",
+          "title": "Kindleberger: financial manias follow a repeating pattern",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Credit expands"
+              },
+              {
+                "label": "Euphoria builds"
+              },
+              {
+                "label": "Panic and crash",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Charles Kindleberger traced centuries of financial crises and argued that manias, panics and crashes share a recurring pattern fed by credit.",
+          "why": "Leaders cite it when markets look stretched, as with today's worry about AI borrowing and valuations.",
+          "say": "History says booms fuelled by cheap credit end badly, so we stress-test our plans for a sharp reversal.",
+          "deeper": [
+            "The book was first published by Basic Books in 1978 and has been republished in later editions by Palgrave Macmillan. It is a history of financial crises, not a forecasting tool.",
+            "Caveat: knowing the pattern does not tell you the timing. Italy's finance minister compared today's tech bubble talk to 2008, per Reuters, but that is a warning, not proof."
+          ],
+          "sources": [
+            {
+              "title": "Springer Nature: Manias, Panics and Crashes, A History of Financial Crises (Kindleberger)",
+              "url": "https://link.springer.com/book/10.1057/9780230536753"
+            },
+            {
+              "title": "Reuters: Italy warns 'tech bubble' has parallels with 2008 financial crisis",
+              "url": "https://www.reuters.com/business/finance/italy-warns-tech-bubble-has-parallels-with-2008-financial-crisis-2026-12-07/"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Reverse Morris Trust",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Reverse Morris Trust",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Spin off unit"
+              },
+              {
+                "label": "Merge with partner"
+              },
+              {
+                "label": "Holders keep majority",
+                "hot": true
+              }
+            ]
+          },
+          "what": "A parent spins off a unit that merges with another company, so the parent's shareholders end up owning most of the result.",
+          "why": "Dana and Eaton's mobility deal uses it. It can let a parent exit a business tax-efficiently.",
+          "say": "We could use a Reverse Morris Trust to exit this unit and keep our shareholders in the combined business.",
+          "deeper": [
+            "Reuters describes the structure in the Dana deal: about 85% of eligible Dana shares voted for the Reverse Morris Trust. Investopedia calls it a tax optimization strategy that pairs a qualifying spin-off with a merger.",
+            "Caveat: it works only if tax rules are met, and the buyer's own shareholders can end up diluted, which may explain why Dana shares have fallen 35% since the deal was announced."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Dana stockholders approve $5.1 billion Eaton mobility deal",
+              "url": "https://www.reuters.com/legal/transactional/dana-stockholders-approve-51-billion-eaton-mobility-deal-2026-12-07/"
+            },
+            {
+              "title": "Investopedia: Reverse Morris Trust (RMT)",
+              "url": "https://www.investopedia.com/terms/r/reverse-morris-trust.asp"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Who owns our biggest compliance risk that spans several departments, and can we show where regulated products end up after sale?",
+        "context": "Nvidia's lawyer told Congress export control is shared across several departments and Nvidia cannot locate every chip it ships. Shared ownership can mean no owner."
+      }
+    }
+  ]
+}
