@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-08",
+  "latest": "2026-12-09",
   "editions": [
+    {"date": "2026-12-09", "label": "Wednesday, 9 December 2026", "lead": "CoreWeave sells Jane Street $3 billion of stock and warrants"},
     {"date": "2026-12-08", "label": "Tuesday, 8 December 2026", "lead": "Tesla and SpaceX end merger talks; Tesla shares fall 10.4%"},
     {"date": "2026-12-07", "label": "Monday, 7 December 2026", "lead": "Fed set to hike Wednesday; its 2027 signals are the real test"},
     {"date": "2026-12-06", "label": "Sunday, 6 December 2026", "lead": "Blackstone's $74.5 billion private credit fund sees fewer withdrawal requests"},

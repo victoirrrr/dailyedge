@@ -1,0 +1,631 @@
+{
+  "v": 4,
+  "date": "2026-12-09",
+  "label": "Wednesday, 9 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "CoreWeave sells Jane Street $3 billion of stock and warrants",
+          "visual": {
+            "type": "stat",
+            "value": "$3B",
+            "label": "equity CoreWeave is raising from Jane Street at $60 a share"
+          },
+          "what": "Jane Street buys stock and warrants at $60 a share, a 25% premium. It also gets 50 million warrants struck at $95.",
+          "why": "The cash funds its customer backlog through 2027, but shareholders give up upside if the shares recover.",
+          "say": "Which of our AI suppliers could be forced to trade equity upside for cash?",
+          "deeper": [
+            "CoreWeave said on December 7 that it priced a $3 billion offering that Jane Street agreed to buy. Reuters Breakingviews notes the stock closed at $47.94 on December 4, and that a recovery to May's $130 would add about 11% to the share count.",
+            "CoreWeave also priced a $4.3 billion loan backed by chips and Meta payments, and expects over $1.5 billion in customer prepayments. Caveat: the column is one analyst's view, and the offering was due to close on December 9, subject to conditions."
+          ],
+          "sources": [
+            {
+              "title": "Reuters Breakingviews: CoreWeave's lifeline comes at a cost",
+              "url": "https://www.breakingviews.com/columns/breaking-view/coreweaves-lifeline-comes-cost-2026-12-07/"
+            },
+            {
+              "title": "CoreWeave: Advances financing strategy to fund existing backlog through 2027",
+              "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "Microsoft asks Congress for an AI safety law in 2027",
+          "visual": {
+            "type": "stat",
+            "value": "5",
+            "label": "steps in Microsoft's AI safety plan, led by legal limits on dangerous capabilities"
+          },
+          "what": "Microsoft's president wants legal limits on the most dangerous AI, government tests of frontier models, and cloud providers that know their AI customers.",
+          "why": "An AI maker is asking to be regulated, which signals rules may arrive and vendor contracts may change.",
+          "say": "If cloud providers must know their AI customers, what will our vendors ask of us?",
+          "deeper": [
+            "Brad Smith published the plan on December 8 with a white paper and a Washington gathering. The five steps: legal limits on dangerous capabilities, safety rules with government evaluations for frontier models, requiring cloud providers to know who uses AI models, resilience to AI incidents, and stronger international cooperation.",
+            "Microsoft asks Congress to pass bipartisan AI safety legislation in the first half of 2027, and says AI agents should be governed like insider risks. Caveat: Microsoft is a vendor with its own interests, and this is a proposal, not law."
+          ],
+          "sources": [
+            {
+              "title": "Microsoft: AI safety can't wait",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            },
+            {
+              "title": "Broadband Breakfast (AP): Microsoft president joins calls for AI safety guardrails",
+              "url": "https://broadbandbreakfast.com/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "Brent rises 1% to $90.75 as Houthis hit a Saudi gas site",
+          "visual": {
+            "type": "stat",
+            "value": "$90.75",
+            "label": "Brent crude settle on Tuesday, up 1.0% as Middle East supply worries return"
+          },
+          "what": "A Houthi drone hit a gas facility in Saudi Arabia, the coalition said. Brent rose 86 cents after Monday's lowest close since November 23.",
+          "why": "Surplus fears and war risk pull oil in opposite directions, so fuel and freight costs stay hard to plan.",
+          "say": "Which of our costs move with oil, and how much is hedged through March?",
+          "deeper": [
+            "Reuters reports Brent rose 86 cents, or 1.0%, to settle at $90.75 on Tuesday, and US crude rose 70 cents to $82.29. The US also issued sanctions on a shipping network that moved Iranian oil. Analysts expected US crude stocks to rise 1.3 million barrels in the week to December 4.",
+            "The US EIA projects world oil use falling from a record 104.8 million barrels a day in 2025 to 102.5 million in 2026. Caveat: the stock build is an analyst estimate until official data arrive on Wednesday."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Oil prices rise as Middle East supply concerns offset demand fears",
+              "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "EY: leaders cut closed-model-first AI from 52% to 28% in two years",
+          "visual": {
+            "type": "bars",
+            "title": "Closed-model-first AI strategy, EY survey of 504 leaders",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Two years ago",
+                "value": 52
+              },
+              {
+                "label": "Today",
+                "value": 28
+              },
+              {
+                "label": "In two years",
+                "value": 13,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Among leaders investing in AI, 85% see reliance on a single model vendor as a significant risk. Open-weight-first use is now 47%.",
+          "why": "Leaders are paying for control: 69% pick security and compliance over speed to market.",
+          "say": "How hard would it be to swap our main AI model vendor within a quarter?",
+          "deeper": [
+            "EY polled 504 US senior vice presidents and above between September 30 and October 21, 2026, with a margin of error of 4 points. Only 24% of AI investors have spent a quarter or more of their total budget on AI, against 48% who planned to a year ago.",
+            "Caveat: EY sells AI advisory services, the sample is US only, and the survey records stated priorities, not behaviour."
+          ],
+          "sources": [
+            {
+              "title": "EY: C-suites prioritize AI trust and data control over deployment speed",
+              "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Thomson Reuters buys Qive to own Brazil's e-invoice flow",
+          "visual": {
+            "type": "stat",
+            "value": "220K",
+            "label": "companies connected through Qive, which handles over 2 billion documents a year"
+          },
+          "what": "Thomson Reuters signed a deal to buy Qive, which automates supplier invoices from receipt to payment. Close is expected in Q1 2027.",
+          "why": "Brazil is entering a new phase of tax reform. Owning the invoice flow lets it sell tax compliance and payables together.",
+          "say": "Which regulated data flow could we own, so compliance and payments sit on one platform?",
+          "deeper": [
+            "The problem leadership is solving: tax rules in Brazil are changing, and customers want compliance and invoice processing in one place. Qive is based in Sao Carlos, has over 350 staff and integrates with customers' ERP systems. The 220,000 companies and 2 billion documents come from a deal summary by Acquiry that cites the announcement.",
+            "Caveat: the announcement did not state a price, and closing needs customary regulatory approvals. Thomson Reuters is also the owner of the Reuters news brand cited elsewhere in this edition."
+          ],
+          "sources": [
+            {
+              "title": "Thomson Reuters: Signs agreement to acquire Brazilian e-invoicing platform Qive",
+              "url": "https://www.thomsonreuters.com/en/press-releases/2026/december/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive"
+            },
+            {
+              "title": "Acquiry: Thomson Reuters to acquire Qive",
+              "url": "https://www.acquiry.com/deal-intelligence/thomson-reuters-to-acquire-qive/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "BCG: India's GCC exports could reach $255 billion by FY31",
+          "visual": {
+            "type": "bars",
+            "title": "India GCC export value, BCG via PTI",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "FY26",
+                "value": 98,
+                "display": "$98B"
+              },
+              {
+                "label": "FY31",
+                "value": 255,
+                "display": "$255B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "BCG projects exports rising from about $98 billion in FY26 to $250-260 billion by FY31. Staff grow only from 2.4 million to 2.9-3.4 million.",
+          "why": "Export value grows over 20% a year against about 6% for staff, so mandates and AI skills matter more than headcount.",
+          "say": "Which mandates could our India centre own end to end, and which roles need reskilling first?",
+          "deeper": [
+            "PTI reports the BCG study, titled Unlocking Nonlinear GCC Growth, expects the AI-build workforce to more than triple to about 3 lakh by FY31. New mandates, expansion and AI capabilities could create demand for around 1.6 million additional employees.",
+            "Caveat: this is a consultancy projection, not an official forecast, and the report says reskilling will be needed as AI agents take over routine work."
+          ],
+          "sources": [
+            {
+              "title": "PTI via Rediff: India GCC exports to hit $260B by FY31, driven by AI",
+              "url": "https://money.rediff.com/news/market/india-gcc-exports-to-hit-260b-by-fy31-driven-by-ai/59636520261208"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Tuesday, 8 December",
+        "why": "US stocks rebounded on software gains ahead of the Fed decision. Oil rose 1% on Middle East supply worries.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,935.35",
+            "change": 0.05
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,406.94",
+            "change": -0.08
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "60,012.33",
+            "change": 0.65
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,552.78",
+            "change": 0.9
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,639.60",
+            "change": 1.08
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,951.70",
+            "change": -0.23
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,758.99",
+            "change": -0.16
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,257.08",
+            "change": 0.48
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,026.11",
+            "change": 0.84
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,738.80",
+            "change": 0.63
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,755.69",
+            "change": null,
+            "note": "Unverified"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$90.75",
+            "change": 0.96,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.73",
+            "change": -0.26,
+            "note": "Indicative close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Yahoo Finance: Dow, S&P 500, Nasdaq rebound as software stocks climb",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+          },
+          {
+            "title": "Yahoo Finance: NIFTY 50 price history",
+            "url": "https://finance.yahoo.com/quote/%5ENSEI/history/"
+          },
+          {
+            "title": "Yahoo Finance: Nikkei 225 price history",
+            "url": "https://finance.yahoo.com/quote/%5EN225/history/"
+          },
+          {
+            "title": "Reuters: Oil prices rise as Middle East supply concerns offset demand fears",
+            "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+          },
+          {
+            "title": "Reuters: Gold subdued as US Fed rate decision looms",
+            "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/"
+          },
+          {
+            "title": "Yahoo Finance: USD/INR price history",
+            "url": "https://finance.yahoo.com/quote/INR%3DX/history/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Switching costs",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Switching costs: the price a customer pays to leave a supplier",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Lock in",
+                "note": "Data, contracts and training tie you in."
+              },
+              {
+                "label": "Pay to leave",
+                "note": "Migration, retraining and running two systems."
+              },
+              {
+                "label": "Price power",
+                "note": "Supplier can charge up to your exit cost.",
+                "hot": true
+              },
+              {
+                "label": "Plan the exit",
+                "note": "Keep a second option ready."
+              }
+            ]
+          },
+          "what": "Switching costs are what a buyer loses by changing supplier: migration work, retraining, contract penalties and lost data.",
+          "why": "A supplier can raise prices by up to the cost of leaving, so price that exit before you sign.",
+          "say": "Name our top three suppliers and what it would cost, in months and money, to leave.",
+          "deeper": [
+            "Michael Porter listed switching costs as a barrier to entry in Competitive Strategy (1980). Paul Klemperer's 1987 paper analysed how switching costs affect competition among sellers. Carl Shapiro and Hal Varian applied the idea to technology lock-in in Information Rules (1998).",
+            "Caveat: low switching costs help buyers, but a supplier can still win loyalty with quality and service, so read contracts as well as prices."
+          ],
+          "sources": [
+            {
+              "title": "Klemperer: Markets with Consumer Switching Costs, Quarterly Journal of Economics, 1987",
+              "url": "https://academic.oup.com/qje/article-abstract/102/2/375/1931195"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Leaders now pay extra to avoid single-vendor AI lock-in",
+          "visual": {
+            "type": "stat",
+            "value": "85%",
+            "label": "of AI-investing leaders call reliance on one model vendor a significant risk"
+          },
+          "what": "In EY's survey, 59% rank vendor independence above low maintenance, and 49% plan a mix of closed and open-weight models in two years.",
+          "why": "They accept more upkeep to keep an exit open, because lock-in hands the supplier pricing power.",
+          "say": "Before we sign, what would leaving this AI vendor cost, and who has costed it?",
+          "deeper": [
+            "EY's sixth AI Pulse wave found primary use of closed-proprietary model-first strategies fell from 52% to 28% in two years, and is expected to reach 13% in the next two. Open-weight-first use rose from 31% to 47%.",
+            "Caveat: EY sells AI advisory, the sample is 504 US leaders, and stated intentions are not the same as contracts signed or workloads moved."
+          ],
+          "sources": [
+            {
+              "title": "EY: C-suites prioritize AI trust and data control over deployment speed",
+              "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Vector databases: step 3 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 3 of 5",
+          "title": "Vector databases find the closest meaning, not the exact words",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Embed the question",
+                "note": "Turn it into a vector."
+              },
+              {
+                "label": "Search the index",
+                "note": "Compare with stored vectors.",
+                "hot": true
+              },
+              {
+                "label": "Approximate match",
+                "note": "Trade a little accuracy for speed."
+              },
+              {
+                "label": "Return top results",
+                "note": "Best passages go to the model."
+              }
+            ]
+          },
+          "what": "A vector database stores embeddings and returns the stored items closest to a query vector, using a distance measure such as cosine similarity.",
+          "why": "Comparing a query with every vector is slow, so most systems use approximate search that trades a little accuracy for speed.",
+          "say": "Ask your team which vector store holds our documents and how often it is refreshed.",
+          "deeper": [
+            "Google Cloud describes nearest neighbor search as finding the k vectors closest to a query, and approximate nearest neighbor methods as a faster option that gives up a small amount of recall. Microsoft notes that many relational, NoSQL and search databases now also offer vector search.",
+            "Next in this track: chunking, ranking and grounding. Caveat: Google and Microsoft are vendors, and a separate vector database is not always needed."
+          ],
+          "sources": [
+            {
+              "title": "Google Cloud: What is a vector database and how does it work?",
+              "url": "https://cloud.google.com/discover/what-is-a-vector-database"
+            },
+            {
+              "title": "Microsoft Azure: What is a vector database?",
+              "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-vector-database"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Retrieval (RAG) and vector databases",
+        "step": 3,
+        "total": 5,
+        "plan": [
+          "Why models need your data",
+          "Embeddings: meaning as numbers",
+          "Vector databases and search",
+          "Chunking, ranking and grounding",
+          "Cost, security and evaluation"
+        ],
+        "next": "OpenAI and Anthropic platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Dropbox, 2016: left AWS storage for its own",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Dropbox moved 90% of its data off AWS and its margin rose",
+          "visual": {
+            "type": "bars",
+            "title": "Dropbox gross margin, from its S-1 via TechCrunch",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Q1 2016",
+                "value": 46
+              },
+              {
+                "label": "Q4 2017",
+                "value": 70,
+                "hot": true
+              }
+            ]
+          },
+          "what": "By March 2016 Dropbox stored and served over 90% of user data on its own servers, after a three-year build.",
+          "why": "Gross margin rose from 46% in Q1 2016 to 70% in Q4 2017, while revenue grew from $185.0 million to $305.5 million.",
+          "say": "Own the layer where you are huge and your needs are unusual. Rent the rest.",
+          "deeper": [
+            "Dropbox grew on Amazon's cloud for years, then built custom storage servers to cut its unit costs. Computerworld reported the move as taking back about 500 petabytes of data.",
+            "Caveat: TechCrunch says many factors were at play in the margin rise, Dropbox still uses AWS for some services, and few firms have Dropbox's scale. Building your own can fail if growth stalls."
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: Moving storage in-house helped Dropbox thrive",
+              "url": "https://techcrunch.com/2020/01/02/moving-storage-in-house-helped-dropbox-thrive/"
+            },
+            {
+              "title": "Computerworld: Dropbox mostly quits Amazon cloud, takes back 500 PB of data",
+              "url": "https://www.computerworld.com/article/1660162/dropbox-quits-amazon-aws-s3-itbwcw.html"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Brynjolfsson, 1993: The Productivity Paradox of IT",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1993",
+          "title": "Brynjolfsson: big IT spending did not show up in productivity data",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Mismeasurement",
+                "note": "Output and quality are hard to measure."
+              },
+              {
+                "label": "Time lags",
+                "note": "Benefits arrive after years of learning.",
+                "hot": true
+              },
+              {
+                "label": "Redistribution",
+                "note": "Gains may shift between firms, not grow."
+              },
+              {
+                "label": "Mismanagement",
+                "note": "Work is not redesigned around the tool."
+              }
+            ]
+          },
+          "what": "Computer spending had not shown clear productivity gains. Erik Brynjolfsson reviews four explanations for the gap.",
+          "why": "It is the classic answer to where the AI payoff is: check measurement, timing and management first.",
+          "say": "Before we judge this AI pilot, are we measuring the right outputs, and have we given it time?",
+          "deeper": [
+            "The paper appeared in Communications of the ACM in December 1993 and reviewed the evidence on IT and productivity. Today's EY survey shows a similar gap: only 24% of AI investors have spent a quarter of their budget on AI, against 48% who planned to.",
+            "Caveat: the paper reviews data from the 1980s, and newer technology may behave differently."
+          ],
+          "sources": [
+            {
+              "title": "ACM: The productivity paradox of information technology",
+              "url": "https://dl.acm.org/doi/10.1145/163298.163309"
+            },
+            {
+              "title": "CACM: The productivity paradox of information technology",
+              "url": "https://cacm.acm.org/practice/the-productivity-paradox-of-information-technology/"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Open-weight model",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Open-weight model",
+          "visual": {
+            "type": "stat",
+            "value": "47%",
+            "label": "of AI-investing leaders say open-weight models are their primary strategy, per EY"
+          },
+          "what": "An AI model whose trained weights are published, so a firm can run, host and tune it on its own systems.",
+          "why": "Leaders want data control and less vendor risk, and open-weight-first use rose from 31% to 47% in two years.",
+          "say": "We prefer an open-weight model in our own cloud because customer data never leaves.",
+          "deeper": [
+            "Open-weight is not the same as open source: the numbers that make the model work are public, but the training data and licence limits may not be. Reuters Breakingviews says Chinese firm Z.ai published the weights of GLM-5.3, which turned out to be powerful at crafting hacks.",
+            "Caveat: once weights are public they cannot be recalled, so safety rules apply to the publisher and the user."
+          ],
+          "sources": [
+            {
+              "title": "EY: C-suites prioritize AI trust and data control over deployment speed",
+              "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed"
+            },
+            {
+              "title": "Reuters Breakingviews: Buyout barons face higher cyber premiums",
+              "url": "https://www.breakingviews.com/columns/considered-view/buyout-barons-face-higher-cyber-premiums-2026-12-08/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "If AI vendors may soon face legal limits, how quickly could we move our key workloads to a second model?",
+        "context": "Microsoft is urging AI safety laws in 2027, and EY finds 85% of leaders see single-vendor reliance as a significant risk."
+      }
+    }
+  ]
+}
