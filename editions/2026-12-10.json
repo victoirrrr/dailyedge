@@ -1,0 +1,621 @@
+{
+  "v": 4,
+  "date": "2026-12-10",
+  "label": "Thursday, 10 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Fed raises rates to 4% to 4.25% and signals more in 2027",
+          "visual": {
+            "type": "stat",
+            "value": "4.25%",
+            "label": "top of the new Fed policy range after a unanimous quarter-point hike"
+          },
+          "what": "The Fed raised rates by a quarter point in a unanimous vote. New projections show at least another half point in 2027.",
+          "why": "Money stays costly for longer, which lifts the hurdle rate for every investment case, AI build-outs included.",
+          "say": "Which of our approved projects still clear the bar if rates stay above 4% through 2027?",
+          "deeper": [
+            "Chair Kevin Warsh said inflation is too high and it is the Fed's job to bring it down. Reuters reports 8 of 18 officials see a third quarter-point rise in 2027, and CME futures showed about a 70% chance of another hike in January. The Fed also lifted its 2026 growth forecast to 2.9% from 2.3% and its long-term neutral rate to 3.4% from 3.2%.",
+            "Caveat: projections are officials' views, not commitments, and November inflation data is due on Thursday. President Trump had pushed for a cut and criticised the decision."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+              "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+            },
+            {
+              "title": "Federal Reserve: FOMC statement, December 9, 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Nscale pauses its West Virginia AI campus while it waits for financing",
+          "visual": {
+            "type": "stat",
+            "value": "$45B",
+            "label": "Anthropic's reported August deal to rent compute from the Nscale campus"
+          },
+          "what": "Nscale is ramping down construction at its Monarch campus until financing closes, which it expects in the first quarter of 2027.",
+          "why": "AI capacity is only as firm as the funding behind it, so a buyer's plans can slip on a supplier's financing.",
+          "say": "Ask our AI vendors how much of their planned capacity is fully financed today.",
+          "deeper": [
+            "Nscale, backed by Nvidia, said full financing for the campus is not yet secured and market conditions are making it take longer. Work will pause in stages, not through an immediate sitewide shutdown. Reuters links the move to investor scrutiny of debt-funded AI infrastructure, and earlier reports said Nscale may delay a planned $35 billion US listing to 2027.",
+            "Caveat: the $45 billion Anthropic deal was reported in August by Bloomberg and Reuters, and this report does not say how the pause affects it."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+              "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+            },
+            {
+              "title": "Reuters: AI cloud firm Nscale considers delaying $35 billion listing, Telegraph reports",
+              "url": "https://www.reuters.com/world/europe/ai-cloud-firm-nscale-considers-delaying-35-billion-listing-telegraph-reports-2026-11-10/"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "EU agrees digital euro rules, with caps on wallet holdings",
+          "visual": {
+            "type": "stat",
+            "value": "2029",
+            "label": "year the ECB wants to introduce the digital euro"
+          },
+          "what": "EU institutions agreed the law for a digital euro, including limits on how much can sit in a wallet, plus safeguards for cash.",
+          "why": "The ECB wants it as an alternative to the dominant US-based Visa and Mastercard systems for online payments.",
+          "say": "If Europe builds its own payment rail, how exposed is our payments stack to two US networks?",
+          "deeper": [
+            "The Council of the EU announced the deal on Thursday. The ECB describes the digital euro as essentially an electronic wallet backed by the central bank, and wants to launch it from 2029.",
+            "Caveat: the short Reuters report does not give the holding limit or the remaining approval steps. Watch for the size of the limit, how banks react, and whether the 2029 date holds."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: EU institutions reach agreement on legal framework for digital euro",
+              "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "Nvidia's filing shows how fast weak oversight becomes legal risk",
+          "visual": {
+            "type": "stat",
+            "value": "$1",
+            "label": "Jensen Huang's new annual salary, as Nvidia lists probes and control weaknesses"
+          },
+          "what": "Nvidia's delayed 10-Q names probes by the SEC, Justice and Commerce, admits material control weaknesses, and cuts Huang's salary to $1.",
+          "why": "Its risk section ran 14 pages, more than double last quarter's. Leader oversight is now a disclosed risk.",
+          "say": "Who tracks our biggest AI supplier's compliance, and what is our plan if its leader leaves?",
+          "deeper": [
+            "Nvidia also said it bought or committed about $11 billion more in equity investments since quarter end, on top of roughly $114 billion held. For the first time it warned that AI data-centre partners are struggling to raise capital, and that guarantees it gave could leave it facing large payments if customers default.",
+            "Nvidia says the control weaknesses did not change past results, though they could affect future reports. Caveat: Huang is due to testify in a closed-door House hearing on Thursday, so facts may move."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+              "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+            },
+            {
+              "title": "Reuters: US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Nexans pays $4.4 billion for Viakable and its shares fall 20%",
+          "visual": {
+            "type": "stat",
+            "value": "-20.3%",
+            "label": "Nexans share fall on the day it agreed to buy Viakable"
+          },
+          "what": "Nexans will buy Mexico's Viakable from Xignux for $4.4 billion including debt, refinancing a bridge loan with a rights issue and new bonds.",
+          "why": "Investors punished the size: about 2.1 billion euros of new equity dilutes holders before the deal's gains show.",
+          "say": "Would we still do this deal if the market sold our shares 20% on the day?",
+          "deeper": [
+            "Nexans, a French cable maker, closed at 99.05 euros, down from 124.20. The enterprise value is about 4.1 billion euros. It plans about 2.1 billion euros from a rights issue and about 2.0 billion euros of new bonds. Shareholders vote on the capital increase on January 28.",
+            "Problem being solved: buying scale in cable for power grids and data centres is costly, and it needs fresh equity to keep debt in check. Caveat: the strategic rationale comes from press reports of the deal, and the share fall is one day's reaction."
+          ],
+          "sources": [
+            {
+              "title": "MLQ.ai: Melrose closes up 22% on bid, Nexans down 20% as Europe gains before Fed",
+              "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"
+            },
+            {
+              "title": "Investing.com: Nexans shares slump 20% on $4.4 billion deal for cable maker Viakable",
+              "url": "https://www.investing.com/news/stock-market-news/nexans-shares-slump-20-on-44-billion-deal-for-cable-maker-viakable-5075613"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "India's GCC exports may hit $260 billion by FY31; jobs lag",
+          "visual": {
+            "type": "bars",
+            "title": "GCC export value, report cited by ETCFO",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "FY26 (approx)",
+                "value": 98,
+                "display": "$98B"
+              },
+              {
+                "label": "FY31 (approx)",
+                "value": 255,
+                "display": "$255B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "A report sees GCC exports rising from about $98 billion in FY26 to $250-260 billion by FY31, with staff growing about 6% a year.",
+          "why": "Value will grow far faster than headcount, so GCC leaders will be judged on specialised, AI-linked mandates, not seats.",
+          "say": "What share of our India centre's work is AI-build or specialised, and how fast must we reskill?",
+          "deeper": [
+            "The report, called Unlocking Nonlinear GCC Growth, was reported on Tuesday. It sees the workforce rising from 2.4 million to 2.9-3.4 million, and demand for about 1.6 million extra staff from new mandates and AI work. The AI-build workforce could more than triple to about 3 lakh by FY31.",
+            "Caveat: these are projections, and the report says reskilling and redeployment will matter as AI agents take over routine tasks. A BCG partner is quoted on the findings."
+          ],
+          "sources": [
+            {
+              "title": "ETCFO: India GCC exports to jump 2.6x to $260 bn by FY31, jobs to grow slower: Report",
+              "url": "https://cfo.economictimes.indiatimes.com/news/india-gcc-exports-to-jump-2-6x-to-260-bn-by-fy31-jobs-to-grow-slower-report/136585792"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Wednesday, 9 December",
+        "why": "US stocks ended flat after the Fed hiked and signalled more in 2027. Brent fell 1.2% on a US crude stock build.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,963.35",
+            "change": 0.11
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,512.45",
+            "change": 0.13
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,354.99",
+            "change": -1.1
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,443.30",
+            "change": -0.49
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,635.07",
+            "change": -0.12
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,985.06",
+            "change": 0.3
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "26,002.06",
+            "change": 0.94
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,258.07",
+            "change": 0.01
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,063.38",
+            "change": 0.16
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,735.17",
+            "change": -0.01
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,801.80",
+            "change": 0.12,
+            "note": "Futures settle"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$89.70",
+            "change": -1.16,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.54",
+            "change": -0.11,
+            "note": "Rupee close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
+            "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+          },
+          {
+            "title": "The Hindu BusinessLine: Sensex gains 105 points, Nifty ends above 25,950 ahead of Fed",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece"
+          },
+          {
+            "title": "MLQ.ai: Europe closes, December 9",
+            "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"
+          },
+          {
+            "title": "AFP: US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+            "url": "https://www.afp.com/en/us-stocks-end-near-flat-after-rollercoaster-sparked-latest-fed-rate-hike"
+          },
+          {
+            "title": "Mainichi: Tokyo stocks drop amid Nvidia scandal concerns, Fed decision awaited",
+            "url": "http://mainichi.jp/english/articles/20261209/p2g/00m/0bu/040000c"
+          },
+          {
+            "title": "CNBC: Gold briefly turns negative as Fed hikes rates, signals more",
+            "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Reflexivity",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Reflexivity: beliefs change the facts they describe",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Belief",
+                "note": "Investors expect a firm to win."
+              },
+              {
+                "label": "Cheap funding",
+                "note": "Rising price eases raising cash.",
+                "hot": true
+              },
+              {
+                "label": "Real results",
+                "note": "Money builds capacity and sales."
+              },
+              {
+                "label": "Belief grows",
+                "note": "Or the loop reverses."
+              }
+            ]
+          },
+          "what": "Reflexivity means beliefs shape the facts they describe: rising prices ease funding, easier funding lifts results, and the loop can reverse.",
+          "why": "Use it when a firm's share price decides its access to cash, as with AI suppliers funded by equity and debt.",
+          "say": "Where do our suppliers' share prices decide whether they can finish what they promised us?",
+          "deeper": [
+            "George Soros built his investing approach on the idea, which says investors' views can move the economic fundamentals they are judging. He set it out in his book The Alchemy of Finance and in a 2009 Financial Times article titled General Theory of Reflexivity.",
+            "Caveat: academics debated the idea with Soros at a 2012 INET conference, and it is better as a lens for spotting loops than as a forecasting formula."
+          ],
+          "sources": [
+            {
+              "title": "Investopedia: Reflexivity theory, how George Soros impacts markets",
+              "url": "https://www.investopedia.com/terms/r/reflexivity.asp"
+            },
+            {
+              "title": "Financial Times: Soros, General Theory of Reflexivity",
+              "url": "https://www.ft.com/content/0ca06172-bfe9-11de-aed2-00144feab49a"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Nvidia backs its partners, and now their funding is getting harder",
+          "visual": {
+            "type": "stat",
+            "value": "39%",
+            "label": "Nvidia share fall since an October report, per Reuters"
+          },
+          "what": "Nvidia held about $114 billion of equity stakes and added about $11 billion more, while warning partners struggle to raise capital.",
+          "why": "Nvidia backs customers who buy its chips, so weaker funding for them can feed back into Nvidia.",
+          "say": "Which of our AI bets depend on a rising share price to stay funded?",
+          "deeper": [
+            "Reuters reports Nvidia warned for the first time that AI data-centre partners are struggling to raise capital and secure land and power. A day later Nscale said it would pause work at a West Virginia campus until financing closes.",
+            "Caveat: this is our reading through the concept. Reuters does not call it a loop, Nvidia's shares rose 2.3% on Wednesday, and the 39% fall followed an October report on a separate scandal."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+              "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+            },
+            {
+              "title": "Reuters: Nscale to temporarily pause work at West Virginia AI campus",
+              "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Chunking and grounding: step 4 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 4 of 5",
+          "title": "Good RAG answers depend on how you split, rank and ground",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Chunk documents",
+                "note": "Split into passages before storing."
+              },
+              {
+                "label": "Retrieve candidates",
+                "note": "Pull a broad set of matches."
+              },
+              {
+                "label": "Rerank",
+                "note": "Score matches against the question.",
+                "hot": true
+              },
+              {
+                "label": "Ground the answer",
+                "note": "Model answers from the top passages."
+              }
+            ]
+          },
+          "what": "Documents are split into chunks, a broad set is retrieved, a reranker scores them against the question, and the best passages ground the answer.",
+          "why": "Chunks that are too small lose meaning, and too large dilute search. Reranking keeps weak matches from burying good evidence.",
+          "say": "Ask your team what chunk size we use, and whether answers cite their source passages.",
+          "deeper": [
+            "One practitioner guide puts the practical sweet spot at about 400 to 512 tokens with modest overlap, and says short documents like FAQs may need no chunking. Box explains that the first pass gives a broad candidate set, and reranking scores it more precisely before the best passages reach the model.",
+            "Next in this track: cost, security and evaluation. Caveat: Box is a vendor, the chunk size is one author's rule of thumb, and Box notes grounding can reduce hallucinations but does not remove them."
+          ],
+          "sources": [
+            {
+              "title": "Box: Retrieval-augmented generation (RAG), explained",
+              "url": "https://blog.box.com/retrieval-augmented-generation-rag-explained"
+            },
+            {
+              "title": "Adnan Masood: Chunking strategies for retrieval-augmented generation",
+              "url": "https://medium.com/@adnanmasood/chunking-strategies-for-retrieval-augmented-generation-rag-a-comprehensive-guide-5522c4ea2a90"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Retrieval (RAG) and vector databases",
+        "step": 4,
+        "total": 5,
+        "plan": [
+          "Why models need your data",
+          "Embeddings: meaning as numbers",
+          "Vector databases and search",
+          "Chunking, ranking and grounding",
+          "Cost, security and evaluation"
+        ],
+        "next": "OpenAI and Anthropic platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Melrose, 2018: hostile bid for GKN",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case, 2018",
+          "title": "Melrose won GKN in a hostile bid; now it draws one",
+          "visual": {
+            "type": "stat",
+            "value": "£8.1bn",
+            "label": "price Melrose paid to win GKN in a hostile takeover in 2018"
+          },
+          "what": "In 2018 Melrose narrowly won a hostile bid for engineer GKN, worth £8.1 billion. It now owns GKN Aerospace.",
+          "why": "On December 9 Melrose shares rose 21.9% to 655.2p after Advent and Bain proposed up to 705.4p a share.",
+          "say": "Which of our past big acquisitions would a buyer now pay more for than we did?",
+          "deeper": [
+            "Melrose confirmed a conditional proposal of 700 pence in cash plus a dividend of up to 5.4 pence, and its board is minded to recommend it. The consortium has until January 6, 2027 to make a firm offer or walk away.",
+            "Caveat: this card skips the years between 2018 and today, and a possible offer is not a firm one. The close left Melrose about 7% below the headline value, so the market doubts the deal."
+          ],
+          "sources": [
+            {
+              "title": "Sky News: Melrose claims victory in 8.1bn pound takeover battle for GKN",
+              "url": "https://news.sky.com/story/melrose-claims-victory-in-gkn-takeover-battle-11308460"
+            },
+            {
+              "title": "Reuters: Melrose wins UK engineer GKN with $11 billion hostile bid",
+              "url": "https://www.reuters.com/article/world/melrose-wins-uk-engineer-gkn-with-11-billion-hostile-bid-idUSKBN1H52Z3/"
+            },
+            {
+              "title": "MLQ.ai: Melrose closes up 22% on bid, Nexans down 20%",
+              "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Friedman, 1968: The Role of Monetary Policy",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1968",
+          "title": "Friedman: cheap money cannot hold unemployment below its natural rate",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Push below natural",
+                "note": "Easy money cuts unemployment at first."
+              },
+              {
+                "label": "Prices rise",
+                "note": "Inflation picks up."
+              },
+              {
+                "label": "Expectations adjust",
+                "note": "Workers and firms expect more inflation.",
+                "hot": true
+              },
+              {
+                "label": "Gain fades",
+                "note": "Unemployment returns, inflation stays."
+              }
+            ]
+          },
+          "what": "Milton Friedman argued that monetary policy cannot hold unemployment below a natural rate for long without rising inflation.",
+          "why": "It frames today's clash: pressure for cuts against a Fed that says inflation is too high.",
+          "say": "Easy money may buy a short boost, but it cannot hold the gain once people expect inflation.",
+          "deeper": [
+            "Friedman gave the talk as his American Economic Association presidential address, published in the American Economic Review in March 1968. It introduced the idea of a natural rate of unemployment and argued monetary policy should aim at stable prices.",
+            "Caveat: later research has challenged parts of the natural-rate idea, and the paper does not settle what today's neutral rate or inflation target should be."
+          ],
+          "sources": [
+            {
+              "title": "FRASER, St. Louis Fed: Role of Monetary Policy, Vol. 58, No. 1",
+              "url": "https://fraser.stlouisfed.org/title/american-economic-review-1161/role-monetary-policy-2352"
+            },
+            {
+              "title": "Bruegel: Milton Friedman's Role of Monetary Policy, 50 years later",
+              "url": "https://www.bruegel.org/blog-post/milton-friedmans-role-monetary-policy-50-years-later"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Neutral rate",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Neutral rate",
+          "visual": {
+            "type": "stat",
+            "value": "3.4%",
+            "label": "Fed officials' long-term neutral rate estimate, up from 3.2%"
+          },
+          "what": "The interest rate that neither speeds up nor slows the economy once it is running steadily. Central banks estimate it but cannot observe it.",
+          "why": "Fed officials raised their estimate to 3.4%, and the policy rate now sits above it at 4.00% to 4.25%.",
+          "say": "If the neutral rate is higher than we assumed, our planning rate for new projects is too low.",
+          "deeper": [
+            "Reuters says the higher estimate nods to structural changes that may be under way in the economy, alongside a higher long-term growth estimate of 2.2%. The figures come from the Fed's December 9 projections.",
+            "Caveat: the neutral rate cannot be measured directly, officials differ on it, and a rise in the estimate does not by itself tell you where rates will go."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+              "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+            },
+            {
+              "title": "Federal Reserve: FOMC projections, December 9, 2026",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our AI projects rely on a supplier whose own financing is not yet secured, and what is plan B?",
+        "context": "Nscale paused a campus over financing, and Nvidia warned partners struggle to raise capital. Rates are also set to stay higher through 2027."
+      }
+    }
+  ]
+}
