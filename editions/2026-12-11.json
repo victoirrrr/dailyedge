@@ -1,0 +1,729 @@
+{
+  "v": 4,
+  "date": "2026-12-11",
+  "label": "Friday, 11 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Wall Street falls about 3% as AI financing fears meet sticky inflation",
+          "visual": {
+            "type": "stat",
+            "value": "-2.91%",
+            "label": "S&P 500 fall on December 10, its deepest daily drop since November 20"
+          },
+          "what": "The S&P 500 lost 2.91%, the Dow 3.13% and the Nasdaq 3.03%, as AI financing worries and high inflation hit stocks.",
+          "why": "Funding for AI projects is getting harder to find, and the Fed still projects two more hikes in 2027.",
+          "say": "Which of our big commitments assume cheap financing for suppliers or partners through 2027?",
+          "deeper": [
+            "Reuters says tech fell 3.8% after Nvidia-backed Nscale paused a West Virginia data center. Caterpillar dropped 7.8%, CoreWeave 6.4% and Nebius 9.9%. Chip stocks fell 4.7%. All 11 S&P sectors closed lower, and the VIX fear gauge hit 26.23, its highest close since November 26.",
+            "Strategists also blamed year-end tax-loss selling. Caveat: this is one day, and November consumer prices fell on cheaper gasoline and matched forecasts. Broadcom, up 2%, was the only tech stock to rise."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            },
+            {
+              "title": "AP: The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street",
+              "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Nvidia will keep ownership of chips sent to some foreign clouds",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Chips shipped",
+                "note": "To some foreign cloud providers."
+              },
+              {
+                "label": "Nvidia keeps title",
+                "note": "A cloud firm cannot resell systems it does not own.",
+                "hot": true
+              },
+              {
+                "label": "Periodic checks",
+                "note": "Nvidia inspects where systems sit."
+              },
+              {
+                "label": "Location software",
+                "note": "Required for some foreign customers."
+              }
+            ]
+          },
+          "what": "Huang told a House panel that Nvidia will keep ownership of chips at some foreign cloud customers and inspect them periodically.",
+          "why": "Lawmakers were not satisfied, and chip export limits already sit in both draft versions of the 2027 defense bill.",
+          "say": "Where do we depend on chips or cloud capacity whose ownership and location we cannot verify?",
+          "deeper": [
+            "After a nearly three-hour closed hearing, Representative Jim Himes, the top Democrat on the House Intelligence Committee, called it a \"counterintelligence catastrophe\". US and Singapore authorities are investigating Megaspeed, a former Nvidia customer, over possible chip smuggling to China.",
+            "Draft defense bills carry the AI OVERWATCH Act, Chip Security Act and MATCH Act, which would add congressional review of licences, chip tracking safeguards and tighter equipment controls. Caveat: these are drafts, talks are unresolved, and no transcript of the classified hearing is expected."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: US lawmakers blast Nvidia despite new move to fight chip smuggling",
+              "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
+            },
+            {
+              "title": "Yahoo Finance: Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+              "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "Eisenkot ousts Netanyahu as Israel's PM in a 58 to 50 vote",
+          "visual": {
+            "type": "bars",
+            "title": "Knesset confidence vote on December 10, per BBC (61 needed)",
+            "unit": "",
+            "items": [
+              {
+                "label": "For",
+                "value": 58,
+                "display": "58",
+                "hot": true
+              },
+              {
+                "label": "Against",
+                "value": 50,
+                "display": "50"
+              },
+              {
+                "label": "Abstained",
+                "value": 11,
+                "display": "11"
+              }
+            ]
+          },
+          "what": "Gadi Eisenkot's government won 58 votes to 50, with 11 abstentions. It fell short of the 61 needed for a majority.",
+          "why": "He leads a minority government, and says the Gaza and Iran fronts are still open.",
+          "say": "Which of our Middle East exposures assume a stable government in Israel, and what triggers a review?",
+          "deeper": [
+            "Israel's October 27 election was inconclusive. Netanyahu's bloc won 53 seats and Eisenkot's bloc 48, including 21 for his Yashar party. Arab-led parties hold 19 seats. Ra'am backed the new government and the Joint List abstained, which let it take office. Avigdor Lieberman is defence minister and Yair Lapid foreign minister.",
+            "Eisenkot said he sees no imminent need to restart US-Israeli attacks on Iran. Caveat: analysts call the cabinet built out of contradictions, and Netanyahu has vowed to return."
+          ],
+          "sources": [
+            {
+              "title": "BBC: Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+              "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o"
+            },
+            {
+              "title": "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+              "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI economics",
+          "title": "Broadcom lifts its fiscal 2027 AI chip forecast to $125 billion",
+          "visual": {
+            "type": "bars",
+            "title": "Broadcom fiscal 2027 AI chip revenue forecast, per Reuters",
+            "unit": "$bn",
+            "items": [
+              {
+                "label": "Prior forecast",
+                "value": 115,
+                "display": "$115B"
+              },
+              {
+                "label": "New forecast",
+                "value": 125,
+                "display": "$125B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Broadcom raised its fiscal 2027 AI chip revenue forecast to $125 billion from $115 billion. Four frontier labs get custom chips.",
+          "why": "Demand is real, but a few customers carry it, so their financing becomes Broadcom's risk.",
+          "say": "Which of our AI vendors depend on a handful of customers, and what happens if those customers cut orders?",
+          "deeper": [
+            "Broadcom's fiscal fourth-quarter revenue rose 97% to $35.44 billion, and AI chip revenue rose 245% to $22.3 billion, per TokenPost. It guides to about $26 billion of AI chip revenue next quarter. Its shares rose about 2% on December 10 while the rest of tech fell.",
+            "An analyst told Reuters the question is concentration, not demand. Caveat: this is company guidance, and TokenPost is a secondary source for the quarterly figures."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+              "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+            },
+            {
+              "title": "TokenPost: Broadcom raises fiscal 2027 AI semiconductor revenue forecast to $125 billion",
+              "url": "https://www.tokenpost.com/news/business/71750"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Samsung pays $14.5 billion for Modexus, a data center cooling maker",
+          "visual": {
+            "type": "stat",
+            "value": "$14.5B",
+            "label": "Equity value Samsung will pay for Modexus, its largest acquisition so far"
+          },
+          "what": "Samsung will pay $267.35 a share in cash for Modexus, which makes cooling gear for AI data centers. Closing is expected mid 2027.",
+          "why": "Samsung is buying scarce physical capacity: Modexus data center sales rose 73% to over $1.1 billion in fiscal 2026.",
+          "say": "What physical bottleneck, such as power, cooling or space, limits our AI plans, and who controls it?",
+          "deeper": [
+            "The problem: AI data centers need heat removal at scale. Samsung bought FlaktGroup in 2025 and now adds Modexus, with 29 plants in 10 countries and North American hyperscaler customers. Modexus targets 60% to 80% yearly data center growth through fiscal 2029, and analysts question the price. Against about $2.1 billion of fiscal 2026 revenue, the price is roughly seven times sales (our arithmetic).",
+            "Caveat: the deal needs two-thirds shareholder approval and regulatory clearance. Growth targets are the company's, and Data Center Frontier is trade press."
+          ],
+          "sources": [
+            {
+              "title": "Samsung Newsroom: Samsung Electronics to acquire Modexus Solutions",
+              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+            },
+            {
+              "title": "Data Center Frontier: Samsung and the industrialization of AI data center cooling",
+              "url": "https://www.datacenterfrontier.com/cooling/article/55424229/samsung-and-the-industrialization-of-ai-data-center-cooling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "India's GCC workforce passes 3 million; 46.7% work outside tech and engineering",
+          "visual": {
+            "type": "bars",
+            "title": "GCC staff by function, thousands, per Quess (November 2026)",
+            "unit": "K",
+            "items": [
+              {
+                "label": "Strategy, consulting",
+                "value": 325,
+                "display": "325K",
+                "hot": true
+              },
+              {
+                "label": "Finance, accounts",
+                "value": 286,
+                "display": "286K"
+              },
+              {
+                "label": "Engineering",
+                "value": 270,
+                "display": "270K"
+              }
+            ]
+          },
+          "what": "Quess counts 2,500 GCCs with 3.025 million staff. Strategy, consulting and programme management is the second largest function, at 325,000 people.",
+          "why": "Hyderabad took 48 of 124 new centres against 35 for Bengaluru, and 91 were first-time set-ups.",
+          "say": "Which functions could we own in India end to end, not just support, and who would lead them?",
+          "deeper": [
+            "Quess says median experience is 8.9 years and 85.2% of staff have four or more years. BFSI is the largest industry with 755,000 people, ahead of technology with 701,000. Six cities hold 88.4% of the workforce, and 15.2% of staff have data and AI skills. Quess counts 1,341 Forbes Global 2000 firms with no GCC in India yet.",
+            "Caveat: Quess is a staffing firm, and its count differs from the Nasscom-Zinnov FY26 figure of 2,117 GCCs and 2.36 million people, because definitions differ."
+          ],
+          "sources": [
+            {
+              "title": "Business Standard: India's GCC workforce crosses 3 mn across 2,500 centres, Quess report",
+              "url": "https://www.business-standard.com/industry/news/india-s-gcc-workforce-crosses-3-mn-across-2-500-centres-quess-report-126121000801_1.html"
+            },
+            {
+              "title": "YourStory: Will captive GCCs become the next big customers for India's AI startups?",
+              "url": "https://yourstory.com/2026/12/will-captive-gccs-become-the-next-big-customers-for-indias-ai-startups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Thursday, 10 December",
+        "why": "Wall Street fell about 3% on AI financing fears and sticky inflation. Gold fell about 3.6% while bonds and the dollar gained.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,719.45",
+            "change": -0.94
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,839.77",
+            "change": -0.8
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,814.04",
+            "change": 0.77
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,424.43",
+            "change": -0.08
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,652.71",
+            "change": 0.49
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,877.32",
+            "change": -0.92
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,598.44",
+            "change": -1.45
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,046.57",
+            "change": -2.91
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,334.34",
+            "change": -3.03
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "49,148.59",
+            "change": -3.13
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,692.60",
+            "change": -3.63,
+            "note": "Kitco US close"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$90.18",
+            "change": 0.5,
+            "note": "Futures settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.75",
+            "change": 0.18,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters: Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+            "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+          },
+          {
+            "title": "AFP: Stocks slump, dollar jumps as inflation boosts US rate hike bets",
+            "url": "https://www.afp.com/en/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets"
+          },
+          {
+            "title": "MLQ.ai: European stocks fall 1.2% at the close as SAP drops and NCC sinks 25%",
+            "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/"
+          },
+          {
+            "title": "Moneycontrol: Closing bell, Nifty below 25,750, Sensex sheds 673 pts",
+            "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-10-12-2026-alpha-liveblog-14100240.html"
+          },
+          {
+            "title": "Reuters: Stocks sell off with AI shares, bonds get safe-haven bid",
+            "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+          },
+          {
+            "title": "The Hindu: Rupee falls 17 paise to close at 92.75 against U.S. dollar",
+            "url": "https://www.thehindu.com/business/Industry/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799336.ece"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Correlation in a crash",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Correlations rise in a crash, so diversification protects less than it seems",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Calm market",
+                "note": "Assets move on their own news."
+              },
+              {
+                "label": "Shock hits",
+                "note": "Fear drives sellers of everything."
+              },
+              {
+                "label": "Correlations jump",
+                "note": "Assets fall at the same time.",
+                "hot": true
+              },
+              {
+                "label": "Hedge weakens",
+                "note": "Spreading bets protects less."
+              }
+            ]
+          },
+          "what": "In a calm market, assets move on their own news. In a crash they fall together, so spreading risk protects less.",
+          "why": "Use it to stress test plans: assume suppliers, customers and funding all weaken in the same month.",
+          "say": "If three of our risks hit in one quarter, would our plan still hold?",
+          "deeper": [
+            "Harry Markowitz showed in 1952 that diversification lowers risk. Francois Longin and Bruno Solnik tested the limit in a 2001 Journal of Finance paper: correlation between international stock markets rises in bear markets, but not in bull markets.",
+            "Caveat: it is a statistical tendency in equity markets, not a law, and results depend on how a crash is defined. Use it as a prompt to ask what shared cause could link your risks."
+          ],
+          "sources": [
+            {
+              "title": "JSTOR: Longin and Solnik, Extreme Correlation of International Equity Markets",
+              "url": "https://www.jstor.org/stable/222577"
+            },
+            {
+              "title": "Longin: Extreme correlation of international equity markets",
+              "url": "https://www.longin.fr/Recherche_Publications/recherche_publications_extreme_correlation_us.htm"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "On December 10 all 11 S&P sectors fell, and gold fell 3.6%",
+          "visual": {
+            "type": "stat",
+            "value": "11/11",
+            "label": "S&P 500 sector indexes that closed lower on December 10, per Reuters"
+          },
+          "what": "All 11 S&P 500 sectors fell, Europe's STOXX 600 lost 1.24%, and gold dropped 3.63%. Bonds and the dollar gained.",
+          "why": "Even gold fell. Only bonds and the dollar cushioned the day, so spread is not the same as protection.",
+          "say": "Which of our supposedly separate risks share one funding source or one customer group?",
+          "deeper": [
+            "On the NYSE, 21 stocks hit new highs and 388 hit new lows, and decliners beat advancers 4.9 to 1. A BMO strategist said many old worries came out at once. Reuters noted bonds got a safe-haven bid.",
+            "Caveat: one day proves little, and correlation is measured over many days. Gold had also just touched a three-week high, so some of its drop was profit taking."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            },
+            {
+              "title": "MLQ.ai: European stocks fall 1.2% at the close as SAP drops and NCC sinks 25%",
+              "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "RAG cost, security, evaluation: step 5 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 5 of 5",
+          "title": "Trust RAG only after testing answers, locking data and watching cost",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Test answers",
+                "note": "Check retrieval finds the right passages."
+              },
+              {
+                "label": "Lock the data",
+                "note": "Permission checks at the vector store.",
+                "hot": true
+              },
+              {
+                "label": "Distrust content",
+                "note": "Retrieved text can carry hidden instructions."
+              },
+              {
+                "label": "Watch cost",
+                "note": "Track spend per answered question."
+              }
+            ]
+          },
+          "what": "Test whether retrieval finds the right passages and answers stick to them. Control who can retrieve what, and treat retrieved text as untrusted.",
+          "why": "OWASP says RAG does not fully stop prompt injection, and poisoned or leaked vector data can change answers.",
+          "say": "Ask your team for a test set of real questions, and who can see each document.",
+          "deeper": [
+            "OWASP lists four vector and embedding risks: unauthorized access, cross-context leakage, embedding inversion and data poisoning. WorkOS summarises the fixes: access control at the vector store, tenant separation and checking documents before they enter the knowledge base. OWASP's 2026 list keeps this risk but numbers it LLM09.",
+            "Cost comes from storing and re-indexing documents, retrieval calls and longer prompts; no sourced figure here, so ask for cost per answered question. Caveat: WorkOS is a vendor. Next track: OpenAI and Anthropic platforms."
+          ],
+          "sources": [
+            {
+              "title": "OWASP: LLM08:2025 Vector and Embedding Weaknesses",
+              "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/"
+            },
+            {
+              "title": "WorkOS: The OWASP Top 10 for LLM applications, what developers need to know",
+              "url": "https://workos.com/blog/the-owasp-top-10-for-llm-applications-what-developers-shipping-ai-features-need-to-know"
+            },
+            {
+              "title": "Giskard: OWASP Top 10 for LLM 2026",
+              "url": "https://www.giskard.ai/knowledge/owasp-top-10-for-llm-2026"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Retrieval (RAG) and vector databases",
+        "step": 5,
+        "total": 5,
+        "plan": [
+          "Why models need your data",
+          "Embeddings: meaning as numbers",
+          "Vector databases and search",
+          "Chunking, ranking and grounding",
+          "Cost, security and evaluation"
+        ],
+        "next": "OpenAI and Anthropic platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Toyota, 1997: one supplier fire",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case, 1997",
+          "title": "One supplier fire stopped Toyota for days; its supplier network saved it",
+          "visual": {
+            "type": "stat",
+            "value": "70,000",
+            "label": "Vehicles Toyota lost to the 1997 Aisin fire, per MIT Sloan Management Review"
+          },
+          "what": "On February 1, 1997 a fire destroyed the Aisin lines making brake P-valves for Toyota. Toyota held one day of stock.",
+          "why": "Over 200 firms helped, about 62 making valves. Toyota lost about 70,000 vehicles and 160 billion yen of revenue.",
+          "say": "Which single supplier, tool or team could stop us, and have we tested a plan to replace it?",
+          "deeper": [
+            "Nishiguchi and Beaudet report that the plant made 32,500 P-valves a day. On February 3 Toyota halted 20 of its 30 assembly lines. Suppliers improvised lines with little direct control from Toyota and no haggling over rights or pay. Tahara reopened by February 6 and all group plants were normal by February 10.",
+            "Caveat: Toyota says it recouped most lost output through overtime, and the 99% share of P-valves comes from secondary sources. The case is old but fits today's AI supplier concentration."
+          ],
+          "sources": [
+            {
+              "title": "MIT Sloan Management Review: The Toyota Group and the Aisin Fire",
+              "url": "https://sloanreview.mit.edu/article/the-toyota-group-and-the-aisin-fire/"
+            },
+            {
+              "title": "Wikipedia: 1997 Aisin fire",
+              "url": "https://en.wikipedia.org/wiki/1997_Aisin_fire"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Prahalad and Hamel, 1990: Core Competence",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1990",
+          "title": "Prahalad and Hamel: build on skills rivals cannot copy, not just products",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Roots: skills",
+                "hot": true
+              },
+              {
+                "label": "Trunk: core products"
+              },
+              {
+                "label": "Branches: units"
+              },
+              {
+                "label": "Fruit: end products"
+              }
+            ]
+          },
+          "what": "A firm is like a tree: end products are the fruit, but lasting advantage grows from the roots, its shared skills.",
+          "why": "It asks whether a deal or investment builds skills that reach many markets and are hard to copy.",
+          "say": "Does this buy us a skill that serves many products, or just one more product line?",
+          "deeper": [
+            "The authors say a core competence passes three tests: it opens access to a wide variety of markets, adds real value for customers, and is hard for rivals to imitate. It appeared in Harvard Business Review, May to June 1990.",
+            "Caveat: it is a framework, not proof, and the tests need judgment. Read Samsung's Modexus deal through it: does thermal engineering become a skill that serves many Samsung products?"
+          ],
+          "sources": [
+            {
+              "title": "Harvard Business Review: The Core Competence of the Corporation",
+              "url": "https://hbr.org/1990/05/the-core-competence-of-the-corporation"
+            },
+            {
+              "title": "SCIRP: Prahalad and Hamel (1990), Harvard Business Review 68, 79-91",
+              "url": "https://www.scirp.org/reference/referencespapers?referenceid=4030142"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Tax-loss selling",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Tax-loss selling",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Share falls"
+              },
+              {
+                "label": "Sell at loss"
+              },
+              {
+                "label": "Offset tax bill"
+              },
+              {
+                "label": "Extra pressure",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Investors sell shares that have lost value before year end, so the loss can reduce their tax bill.",
+          "why": "Reuters said year-end tax-loss trading added pressure on money-losing stocks during the December 10 sell-off.",
+          "say": "Part of this fall may be tax-loss selling, so I would wait before reading it as news about the business.",
+          "deeper": [
+            "In the US, a loss counts for 2026 only if the sale happens by December 31, which pulls selling into December. A BMO strategist told Reuters that stocks already falling get extra pressure until year end.",
+            "Caveat: the effect is small next to the AI financing and inflation worries, and tax rules differ by country."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            },
+            {
+              "title": "Mercer Street: Tax-loss harvesting by December 31, 2026",
+              "url": "https://mercerst.com/blog/tax-loss-harvesting-before-december-31-2026"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "builder",
+      "group": "Build",
+      "title": "Builder edition",
+      "sub": "Fridays only. What sells, distribution, gaps",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Builder: distribution",
+          "title": "App launches rose 60%; creator videos are one way to get seen",
+          "visual": {
+            "type": "stat",
+            "value": "+60%",
+            "label": "Worldwide app releases in Q1 2026 versus a year earlier, per Appfigures"
+          },
+          "what": "Appfigures says app releases rose 60% year on year in Q1 2026, and 80% on the App Store, with AI tools a possible cause.",
+          "why": "More apps compete for attention. Views do not equal installs: one Cluely video got 49M views and under 100 downloads.",
+          "say": "Film ten short demos of your app's one visible result, post them, and count installs per video.",
+          "deeper": [
+            "Agniverse Media, a UGC agency and so a vendor with an interest, compiled public cases. Cal AI kept about 250 creators on retainer and reached 15M downloads and $30M annual revenue before MyFitnessPal bought it in March 2026. Pingo AI paid micro creators with 5K to 30K followers. Starla fell from 100K downloads a day to about 20K within weeks.",
+            "Caveat: company figures are as reported, not audited, and these are winners. Retention must be fixed in the product, or spikes fade."
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: The App Store is booming again, and AI may be why",
+              "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/"
+            },
+            {
+              "title": "Agniverse Media: Apps that grew from TikTok UGC, 21 public examples",
+              "url": "https://agniverse.co/guides/apps-that-grew-from-tiktok-ugc"
+            }
+          ],
+          "whatLabel": "What the data says",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it this week"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "If chip export rules tighten again, which of our AI plans depend on hardware we cannot trace or replace?",
+        "context": "Nvidia will keep ownership of chips at some foreign clouds, and draft defense bills carry chip curbs. AI supply chains are becoming a compliance question."
+      }
+    }
+  ]
+}
