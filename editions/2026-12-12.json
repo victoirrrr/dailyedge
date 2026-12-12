@@ -1,0 +1,661 @@
+{
+  "v": 4,
+  "date": "2026-12-12",
+  "label": "Saturday, 12 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Brent crude falls 6% to a four-month low on Iran peace hopes",
+          "visual": {
+            "type": "stat",
+            "value": "-6%",
+            "label": "Brent crude fall on December 11, to its lowest level since August, per AP"
+          },
+          "what": "Brent fell about 6% to near $85 after the House voted to curb the Iran war and Netanyahu lost office.",
+          "why": "Fuel is a big cost for airlines and manufacturers, and the IEA sees 2026 oil demand shrinking 2.7 million barrels a day.",
+          "say": "Which of our cost or pricing assumptions break if Brent stays near $85?",
+          "deeper": [
+            "AP says airlines led the US rebound as Brent touched a four-month low. The BBC links the drop to the House war powers vote and to Eisenkot replacing Netanyahu, which removed part of the risk premium. Bloomberg says thin trading and algorithmic selling added to the fall. Trading Economics shows Brent at $84.49, down 6.3%, after $95.84 on November 13.",
+            "India gained too: PTI says the rupee rose 22 paise to 92.51 on softer crude. Caveat: this is a risk premium unwinding, not new supply, so prices can rebound fast if tensions return."
+          ],
+          "sources": [
+            {
+              "title": "AP via CTV News: U.S. markets point higher as oil prices tumble after power shift in Israel",
+              "url": "https://www.ctvnews.ca/business/article/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+            },
+            {
+              "title": "BBC: Oil price falls to lowest since August on US-Iran war peace hopes",
+              "url": "https://www.bbc.com/news/articles/c3vg2qy2v857o"
+            },
+            {
+              "title": "Anadolu: Brent falls to lowest since August as Middle East tensions ease",
+              "url": "https://www.aa.com.tr/en/energy/oil/brent-falls-to-lowest-since-august-as-middle-east-tensions-ease/61497"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Kospi plunges 5.4% as Samsung and SK Hynix lead Asia's AI sell-off",
+          "visual": {
+            "type": "bars",
+            "title": "Friday December 11 index moves, % fall, per Korea Exchange and Trading Economics",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Kospi",
+                "value": 5.36,
+                "display": "-5.36%",
+                "hot": true
+              },
+              {
+                "label": "Nikkei 225",
+                "value": 3.76,
+                "display": "-3.76%"
+              },
+              {
+                "label": "Hang Seng",
+                "value": 0.88,
+                "display": "-0.88%"
+              },
+              {
+                "label": "Shanghai",
+                "value": 0.65,
+                "display": "-0.65%"
+              }
+            ]
+          },
+          "what": "The Kospi closed 5.36% lower at 5,064.32. SK Hynix fell 8.1%, Samsung Electronics 5.9%, and foreigners sold for a seventh day.",
+          "why": "Investors now price the cost of financing AI build-outs, and memory chipmakers sit at the centre of that bet.",
+          "say": "Which of our suppliers' plans depend on cheap AI financing, and how would we know early?",
+          "deeper": [
+            "Business Korea reports a sidecar, a five-minute pause on program selling, began seven minutes after the open as foreign and institutional investors sold 3.21 trillion won. KED Global ties the fall to the Wall Street rout and the prospect of more US rate hikes raising the cost of the AI build-out.",
+            "Caveat: Korean chip stocks swing sharply, and the Nasdaq rose 1.1% later that Friday, so this may be one volatile day, not a trend."
+          ],
+          "sources": [
+            {
+              "title": "Business Korea: KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears",
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283553"
+            },
+            {
+              "title": "KED Global: Foreign investors flee Korean stocks as AI financing fears deepen",
+              "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202612110006"
+            },
+            {
+              "title": "Korea Times: KOSPI plunges over 5% as Wall Street sell-off broadens",
+              "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "House passes a fourth Iran war powers resolution, 213 to 208",
+          "visual": {
+            "type": "bars",
+            "title": "House vote on December 10, per Reuters",
+            "unit": "",
+            "items": [
+              {
+                "label": "For",
+                "value": 213,
+                "display": "213",
+                "hot": true
+              },
+              {
+                "label": "Against",
+                "value": 208,
+                "display": "208"
+              }
+            ]
+          },
+          "what": "Four Republicans joined Democrats to back a resolution to stop the Iran war unless Congress authorizes it.",
+          "why": "Democrats will hold large majorities after the midterms, and the war has hit household costs and oil prices.",
+          "say": "Which parts of our plan assume the Iran war and its energy-price effects last through 2027?",
+          "deeper": [
+            "Reuters says the war began with US and Israeli attacks on February 28, and the House and Senate have voted on war powers resolutions nearly two dozen times. Democrats will hold 56 of 100 Senate seats and at least a 260 to 173 House majority, after midterms that reflected voter frustration with the war. CBS counts this as the fourth House passage.",
+            "Caveat: it passed by five votes, and the sources do not say how it would become binding, so watch the Senate and the White House."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: US House backs resolution seeking to end Iran war",
+              "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/"
+            },
+            {
+              "title": "CBS News: Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+              "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "Salesforce is in talks to buy AI-agent security firm Noma",
+          "visual": {
+            "type": "stat",
+            "value": "$1.7B",
+            "label": "Reported top price Salesforce may pay for Noma Security, per Calcalist"
+          },
+          "what": "Salesforce is reported to be in talks to buy Noma, which secures enterprise AI systems and agents, for $1.6 billion to $1.7 billion.",
+          "why": "Agent permissions are becoming the gate to adoption, so platforms are buying governance rather than building it.",
+          "say": "Who owns permissions for our AI agents, and can we list every agent running today?",
+          "deeper": [
+            "Calcalist reports Noma's platform finds AI systems and agents in a company, flags exposures, manages data permissions and detects threats live. Dealroom says Noma has raised $132 million in total, so the reported price is over 12 times that. Nothing is signed, and neither company has commented.",
+            "For buyers, the point is operating model: agent security is turning into a platform feature, not a separate tool. Caveat: this is a press report of talks, and Dealroom is a secondary source."
+          ],
+          "sources": [
+            {
+              "title": "Calcalist: Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+              "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+            },
+            {
+              "title": "Dealroom: Salesforce in talks to buy Israeli AI-agent security startup Noma",
+              "url": "https://app.dealroom.co/news/note/salesforce-in-talks-to-buy-israeli-ai-agent-security-startup-noma-for-up-to-1-7b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Zeta closes its $525 million Tealium deal for the AI data layer",
+          "visual": {
+            "type": "stat",
+            "value": "$525M",
+            "label": "Zeta's price for Tealium: $175M cash, $350M stock, up to $200M more"
+          },
+          "what": "Zeta paid $175 million cash and $350 million stock for Tealium, a customer data platform with over 1,300 integrations.",
+          "why": "Tealium works across rival marketing clouds, and Zeta wants that data layer for enterprise AI. One independent vendor is gone.",
+          "say": "If our data platform vendor were bought, which contract terms would protect our neutrality?",
+          "deeper": [
+            "The problem: customer profiles, identity and consent data are the base for AI that acts on customers. Zeta will fold Tealium and its business intelligence unit into a new division, Zeta Intelligent Infrastructure, led by Tealium CEO Jeff Lunsford, and link it to its AthenaOS platform. It expects about $170 million of added 2027 revenue, mostly recurring.",
+            "Up to $200 million more depends on 2027 to 2029 results, so the total could reach $725 million (our sum). Caveat: BigDATAwire is trade press, and the revenue target is Zeta's own."
+          ],
+          "sources": [
+            {
+              "title": "BigDATAwire: Zeta Closes $525M Tealium Deal as Independent CDPs Keep Disappearing",
+              "url": "https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Regulation",
+          "title": "NITI Aayog asks RBI, SEBI and TRAI to push quantum risk checks",
+          "visual": {
+            "type": "stat",
+            "value": "18",
+            "label": "Parameters in NITI Aayog's quantum risk score for each application, scored 0 to 100"
+          },
+          "what": "NITI Aayog will ask three regulators to make banks, securities firms and telecoms assess how exposed they are to quantum attacks.",
+          "why": "Banking and telecom GCCs may soon need a quantum risk score. RBI's panel report is open for comment until December 22.",
+          "say": "Which of our India systems use encryption that a future quantum computer could break, and who owns the fix?",
+          "deeper": [
+            "Professor Abhay Karandikar of NITI Aayog said on December 11 that the framework will go to RBI, SEBI and TRAI, who will be asked to collect findings from supervised firms. It has two tiers: a spreadsheet tool scoring an application on 18 parameters from 0 to 100, and a full assessment for large organisations. India targets quantum resilience in critical infrastructure by 2029 and wider post-quantum cryptography by 2033.",
+            "RBI's Q-SAFE committee report, released December 9, has 21 recommendations. Caveat: the framework is recommendatory, and I read only the Adgully report in full."
+          ],
+          "sources": [
+            {
+              "title": "Adgully: NITI Aayog to seek RBI, SEBI and TRAI intervention on quantum cybersecurity risks",
+              "url": "https://www.adgully.com/post/24991/niti-aayog-to-seek-rbi-sebi-and-trai-intervention-on-quantum-cybersecurity-risks"
+            },
+            {
+              "title": "Moneycontrol: NITI Aayog to approach RBI, SEBI, TRAI for quantum risk assessment of regulated entities",
+              "url": "https://www.moneycontrol.com/news/business/niti-aayog-to-approach-rbi-sebi-trai-for-quantum-risk-assessment-of-regulated-entities-14101859.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 11 December",
+        "why": "Oil fell about 6% on Iran peace hopes. US tech rebounded, but Asia's AI sell-off hit the Nikkei and Kospi.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,921.80",
+            "change": 0.79
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,605.19",
+            "change": 0.91
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "57,564.61",
+            "change": -3.76
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,227.41",
+            "change": -0.88
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,629.10",
+            "change": -0.65
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,790.92",
+            "change": -0.79
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,315.60",
+            "change": -1.13
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,066.17",
+            "change": 0.28
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,587.96",
+            "change": 1.09
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "48,993.88",
+            "change": -0.31
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,725.94",
+            "change": 1.15,
+            "note": "Spot, rebound"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$84.49",
+            "change": -6.31,
+            "note": "Four-month low"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.51",
+            "change": -0.24,
+            "note": "Rupee firmer"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via Yahoo Finance: How major US stock indexes fared Friday 12/11/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+          },
+          {
+            "title": "Business Standard: Sensex gains 765 pts, Nifty settles at 25,922",
+            "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+          },
+          {
+            "title": "BBC: Oil price falls to lowest since August on US-Iran war peace hopes",
+            "url": "https://www.bbc.com/news/articles/c3vg2qy2v857o"
+          },
+          {
+            "title": "Business Korea: KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears",
+            "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283553"
+          },
+          {
+            "title": "ThePrint (PTI): Rupee rises 22 paise to 92.51 against US dollar",
+            "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+          },
+          {
+            "title": "Trading Economics: Brent oil price and history",
+            "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Pre-mortem",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Run a pre-mortem: assume the plan failed, then explain why",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Imagine failure",
+                "note": "Say the plan failed a year from now."
+              },
+              {
+                "label": "List causes alone",
+                "note": "Everyone writes reasons silently, before talking.",
+                "hot": true
+              },
+              {
+                "label": "Rank causes",
+                "note": "Group the reasons and pick the likeliest."
+              },
+              {
+                "label": "Change the plan",
+                "note": "Fix or watch the top few."
+              }
+            ]
+          },
+          "what": "Before launch, tell the team the plan has failed. Ask each person to write why. It surfaces doubts people would not raise.",
+          "why": "Use it before big commitments, such as AI investments, deals or new set-ups, when optimism and group pressure hide risks.",
+          "say": "Ask your team: it is December 2027 and this plan failed. Why?",
+          "deeper": [
+            "Gary Klein described the premortem in Harvard Business Review in 2007. It builds on a 1989 study by Deborah Mitchell, Jay Russo and Nancy Pennington, who found that prospective hindsight, imagining an event has already happened, increases the ability to correctly identify reasons for future outcomes by 30%, as Klein reports.",
+            "Caveat: the 30% comes from one older study, so treat it as a hint, not a promise. The method works only if the leader invites dissent and does not punish it."
+          ],
+          "sources": [
+            {
+              "title": "Harvard Business Review: Performing a Project Premortem (Gary Klein, 2007)",
+              "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+            },
+            {
+              "title": "IEEE Engineering Management Review: Performing a Project Premortem",
+              "url": "https://www.researchgate.net/publication/3229642_Performing_a_Project_Premortem"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "A pre-mortem on AI financing would list what hit Korea Friday",
+          "visual": {
+            "type": "stat",
+            "value": "-5.36%",
+            "label": "Kospi fall on December 11 as AI financing fears hit Samsung and SK Hynix"
+          },
+          "what": "A premortem on an AI build-out would list higher rates, paused projects and foreign selling. Friday's Kospi fall shows all three at once.",
+          "why": "The Fed signals two more hikes in 2027, and a US data center was paused. Causes arrive together.",
+          "say": "If AI financing stayed tight for a year, which of our plans would fail first?",
+          "deeper": [
+            "Picture a company that planned around cheap AI capacity in 2027. A pre-mortem would list: financing tightens, a supplier pauses a site, customers cut orders. KED Global ties the Kospi drop to the US rout, sticky inflation and rate-hike fears that raise the cost of the AI build-out, and Korea Times reports Samsung down 5.89% and SK hynix down 8.12%.",
+            "Caveat: the Nasdaq rose 1.1% later that Friday, so this illustrates how to use the tool. It is not proof that the AI build-out will fail."
+          ],
+          "sources": [
+            {
+              "title": "KED Global: Foreign investors flee Korean stocks as AI financing fears deepen",
+              "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202612110006"
+            },
+            {
+              "title": "Korea Times: KOSPI plunges over 5% as Wall Street sell-off broadens",
+              "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Models as an API: step 1 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 1 of 5",
+          "title": "Both platforms let your software call a model over an API",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Your app",
+                "note": "Sends a request over the internet."
+              },
+              {
+                "label": "Model API",
+                "note": "Anthropic or OpenAI endpoint receives it.",
+                "hot": true
+              },
+              {
+                "label": "Model answers",
+                "note": "Text returns with token counts."
+              },
+              {
+                "label": "Pay per token",
+                "note": "Input and output billed separately."
+              }
+            ]
+          },
+          "what": "Your software sends text to a model over the internet and gets text back. Anthropic uses a Messages API; OpenAI uses a Responses API.",
+          "why": "Every AI feature your teams build sits on this call, so the price per token and the model choice drive cost.",
+          "say": "Ask your team which model each product calls, and what it costs per million tokens.",
+          "deeper": [
+            "Anthropic's docs describe a REST API with a Messages API, a Batches API at a 50 percent cost reduction for asynchronous work, and token counting. It also offers Managed Agents, where Anthropic runs the tool loop. OpenAI's docs list its Responses API and four GPT-6 models, priced from $0.1 to $8 per million input tokens and $0.5 to $40 per million output tokens.",
+            "Caveat: both are vendor docs, and prices change often. Next, step 2: prompts, context and tokens."
+          ],
+          "sources": [
+            {
+              "title": "Claude Platform Docs: API overview",
+              "url": "https://platform.claude.com/docs/en/api/overview"
+            },
+            {
+              "title": "OpenAI API docs: Models",
+              "url": "https://developers.openai.com/api/docs/models"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "OpenAI and Anthropic platforms",
+        "step": 1,
+        "total": 5,
+        "plan": [
+          "Models as an API",
+          "Prompts, context and tokens",
+          "Tools and agents",
+          "Pricing, caching and limits",
+          "Safety, data and enterprise controls"
+        ],
+        "next": "Databricks and Snowflake data platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Southwest, 2008: fuel hedging in a price spike",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Southwest locked in fuel prices and saved an estimated $3.5 billion",
+          "visual": {
+            "type": "stat",
+            "value": "$3.5B",
+            "label": "Estimated savings versus industry-average fuel prices, 1998 to summer 2008, per Southwest"
+          },
+          "what": "Southwest hedged fuel well ahead of use to fix part of its bill. In 2008 it booked $1.1 billion of net hedging gains.",
+          "why": "Fuel cost per gallon still rose to $2.44 from $1.80 in 2008. Hedging cushions a shock; it does not remove it.",
+          "say": "Hedging buys predictability, not profit. Decide which costs you would rather fix than forecast.",
+          "deeper": [
+            "Southwest's own history page says it saved an estimated $3.5 billion from 1998 to the summer of 2008, against paying the industry average for jet fuel. DWU Consulting, citing the 10-K, puts net hedging gains at $1.1 billion in 2008 and $686 million in 2007. Link to today: airlines led the US rebound as Brent fell 6%.",
+            "Caveat: the $3.5 billion is Southwest's own estimate, and a hedge loses value when prices fall, as Brent did this week."
+          ],
+          "sources": [
+            {
+              "title": "Southwest Airlines History: The Southwest Jet Fuel Hedge Strategy",
+              "url": "https://history.southwest.com/our-stories/the-southwest-jet-fuel-hedge-strategy/"
+            },
+            {
+              "title": "DWU Consulting: Airline Fuel Hedging Strategies and Financial Impact",
+              "url": "https://dwuconsulting.com/dwu-ai/airline-fuel-hedging-strategies"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Coase, 1937: The Nature of the Firm",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1937",
+          "title": "Coase explains why firms exist: using markets has costs",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Market has costs"
+              },
+              {
+                "label": "Firm does it"
+              },
+              {
+                "label": "Inside costs grow"
+              },
+              {
+                "label": "Boundary found",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Using the market costs time and effort. A firm forms to do some things inside, until organising one more task costs more than buying it.",
+          "why": "It frames build-or-buy calls, from Zeta buying Tealium to Salesforce's reported Noma talks, as a cost comparison.",
+          "say": "Where is it cheaper to coordinate this work inside our walls than across a contract?",
+          "deeper": [
+            "Ronald Coase published it in Economica in 1937. He argued that firms exist because using the price system has costs, and that a firm grows until the cost of organising an extra transaction inside equals the cost of doing it in the open market or through another entrepreneur.",
+            "Caveat: it is a theory of why firms exist, not a rule for any single deal."
+          ],
+          "sources": [
+            {
+              "title": "Wiley Online Library: The Nature of the Firm (Coase, 1937)",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x"
+            },
+            {
+              "title": "Wikipedia: The Nature of the Firm",
+              "url": "https://en.wikipedia.org/wiki/The_Nature_of_the_Firm"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Sidecar",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Sidecar",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Futures drop 5%"
+              },
+              {
+                "label": "For one minute"
+              },
+              {
+                "label": "Selling paused",
+                "hot": true
+              },
+              {
+                "label": "Five minutes"
+              }
+            ]
+          },
+          "what": "A sidecar is a short pause on program selling in Korea, when Kospi 200 futures fall 5% for a full minute.",
+          "why": "It fired on December 11, seven minutes after the open, when the Kospi fell more than 5% on AI financing fears.",
+          "say": "The sidecar paused program selling for five minutes, but the index still closed 5.36% lower.",
+          "deeper": [
+            "Per the Seoul Economic Daily, quoted by Startup Fortune, a sell-side sidecar is a five-minute pause on program selling that starts when Kospi 200 futures drop 5% for a full minute. Business Korea says it began on December 11 with futures at 777.42, down 5.22% from the base price.",
+            "A sidecar slows automated selling but does not stop the market. Caveat: Startup Fortune is a secondary source, so check the Korea Exchange rules."
+          ],
+          "sources": [
+            {
+              "title": "Business Korea: KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears",
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283553"
+            },
+            {
+              "title": "Startup Fortune: Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff",
+              "url": "https://startupfortune.com/kospi-falls-more-than-4-as-samsung-and-sk-hynix-lead-seouls-ai-selloff/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Assume our biggest 2027 plan failed. What are the three likeliest reasons, and which do we control?",
+        "context": "A pre-mortem moves doubts from corridors to the table. With AI financing tightening and rates rising, it tests whether plans survive a bad quarter."
+      }
+    }
+  ]
+}
