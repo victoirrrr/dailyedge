@@ -1,0 +1,625 @@
+{
+  "v": 4,
+  "date": "2026-12-14",
+  "label": "Monday, 14 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Policy",
+          "title": "G20 opens in Florida with the US-China trade truce at stake",
+          "visual": {
+            "type": "stat",
+            "value": "Jan 10",
+            "label": "Date the US-China trade truce expires unless Trump and Xi extend it"
+          },
+          "what": "Leaders meet at Doral from Monday. Trump and Xi will talk about extending the truce, and Trump is expected to sign a Vietnam deal.",
+          "why": "Tariffs, rare earths and chip rules all hang on this truce. A short extension keeps firms planning in two-month blocks.",
+          "say": "Ask: which of our supply contracts break first if the truce lapses?",
+          "deeper": [
+            "Reuters says experts expect any extension to be short, possibly two months again, so Washington keeps pressure on Beijing over rare earths, critical minerals and magnets. Talks on cutting tariffs on $30 billion of goods each have made little progress since September.",
+            "Caveat: terms are unknown until announced. Reuters also reports Trump and Xi dine on Tuesday night, so headlines may come late in the week. Putin joins remotely; Ukraine's leader is not invited."
+          ],
+          "sources": [
+            {
+              "title": "Jerusalem Post (Reuters): What to expect from this week's G20 summit",
+              "url": "https://www.jpost.com/international/article-918077"
+            },
+            {
+              "title": "Reuters via Metrobank: Asia stocks bounce, eyes on central banks and Nvidia",
+              "url": "https://wealthinsights.metrobank.com.ph/news/global-markets-asia-stocks-bounce-eyes-on-central-banks-and-nvidia"
+            }
+          ]
+        },
+        {
+          "tag": "Central banks",
+          "title": "ECB, BoE and BoJ are all expected to hike this week",
+          "visual": {
+            "type": "stat",
+            "value": "1.5%",
+            "label": "Bank of Japan rate if it hikes Friday, the highest since 1995"
+          },
+          "what": "ECB and Bank of England decide Thursday, Bank of Japan Friday. Each is expected to add 25 basis points; the BoE is the closer call.",
+          "why": "Higher rates in Europe and Japan lift borrowing costs for firms worldwide and pull money away from US assets.",
+          "say": "Ask: how much of our floating-rate debt resets before the end of March?",
+          "deeper": [
+            "Reuters reports the BoJ plans to move from 1.25% to 1.5%. LSEG data put the chance of a BoE hike near 75%. Sweden and Norway are expected to hold. JPMorgan's chief economist says central banks look committed to higher rates in coming months.",
+            "Caveat: the BoJ move comes from sources, not an announcement. A sharp oil fall could ease inflation fears and soften later hikes. Watch Thursday's decisions first."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Major central banks keep hiking rates, but next year could see some cuts",
+              "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/"
+            },
+            {
+              "title": "Reuters via Metrobank: Asia stocks bounce, eyes on central banks and Nvidia",
+              "url": "https://wealthinsights.metrobank.com.ph/news/global-markets-asia-stocks-bounce-eyes-on-central-banks-and-nvidia"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Lutnick faces the Senate Thursday over Nvidia chips reaching China",
+          "visual": {
+            "type": "stat",
+            "value": "$2.8T",
+            "label": "Nvidia market value lost since its October peak, about Italy's yearly GDP"
+          },
+          "what": "The Commerce Secretary testifies on his department's handling of Nvidia exports. A Republican senator says all roads lead to him.",
+          "why": "The outcome shapes chip export rules and Nvidia's leadership. Both sit under every AI infrastructure plan.",
+          "say": "Ask: which of our AI plans assume current chip export rules stay put?",
+          "deeper": [
+            "Reuters says Nvidia has almost halved in value since its October peak. One analyst expects the hearing to help or hurt Jensen Huang's path as CEO. The Guardian reports Senator Thom Tillis said Lutnick should not keep his job; Lutnick is reportedly blaming the Treasury Secretary.",
+            "Caveat: these are allegations and political claims ahead of testimony. Nvidia says it complied with export controls and is cooperating with investigators."
+          ],
+          "sources": [
+            {
+              "title": "The Guardian: US commerce secretary faces mounting scrutiny in Nvidia scandal",
+              "url": "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
+            },
+            {
+              "title": "Reuters via Metrobank: Asia stocks bounce, eyes on central banks and Nvidia",
+              "url": "https://wealthinsights.metrobank.com.ph/news/global-markets-asia-stocks-bounce-eyes-on-central-banks-and-nvidia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "Australia blames AI for a hack wave, takes it to G20",
+          "visual": {
+            "type": "stat",
+            "value": "11",
+            "label": "Australian companies hit in the recent wave of suspected AI-assisted breaches"
+          },
+          "what": "Woolworths, Bunnings and NAB were among targets. Prime Minister Albanese wants a global response and will raise it at the G20.",
+          "why": "Attackers that use AI find flaws faster. Slow patching and weak monitoring now become board-level operating risks.",
+          "say": "Ask: how many hours do we take to patch a critical flaw?",
+          "deeper": [
+            "Reuters reports Woolworths could not fulfil online orders after two attacks in under a week, and Wesfarmers said about 70,000 Bunnings customer and supplier records were accessed. Regulators met financial firms on AI and the sector.",
+            "Caveat: officials and experts believe AI is fuelling these attacks, but that is a belief, not a proven finding in every case. Count and details come from news reports."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Yahoo: Australia calls for global response to wave of AI-fuelled hacks",
+              "url": "https://www.yahoo.com/news/articles/australia-calls-global-response-wave-235659284.html"
+            },
+            {
+              "title": "The Independent: Major Australian supermarket still offline due to huge cyber attack",
+              "url": "https://www.independent.co.uk/bulletin/news/woolworths-australia-cyber-hack-monash-ivf-b3100180.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "New York Times pays $330 million for film site Letterboxd",
+          "visual": {
+            "type": "stat",
+            "value": "$330M",
+            "label": "Price the New York Times Company agreed to pay for Letterboxd"
+          },
+          "what": "The Times buys a profitable film-fan community with 35 million members. It will run stand-alone, stay free, and close in the first quarter of 2027.",
+          "why": "The Times is adding habit-forming lifestyle products beside its news, after Wirecutter and Wordle.",
+          "say": "Ask: which of our products could we pair with a daily habit?",
+          "deeper": [
+            "The CEO said the Times wants products people seek out by name and build habits with. Letterboxd's founders stay on, and the site stays in Auckland. Seller Tiny Ltd. took its majority stake in 2023.",
+            "Caveat: UPI's report gives no revenue or profit figures. Whether habit products lift news subscriptions is untested. Watch bundling and any change to free access after closing."
+          ],
+          "sources": [
+            {
+              "title": "UPI: New York Times acquiring film site Letterboxd for $330 million",
+              "url": "https://www.upi.com/Top_News/US/2026/12/07/new-york-times-acquiring-letterboxd-announcement/6441796657370/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "India macro",
+          "title": "India may seal a US trade deal at G20, tariff to 17%",
+          "visual": {
+            "type": "bars",
+            "title": "US tariff on goods, % (Business Standard, Reuters)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "India, no deal",
+                "value": 25
+              },
+              {
+                "label": "Vietnam",
+                "value": 20
+              },
+              {
+                "label": "India, with deal",
+                "value": 17,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Modi and Goyal are in Miami. A US official sees a good chance of announcing substantial completion of the first-phase trade deal.",
+          "why": "A 17% rate would give India a small edge over rivals in apparel, electronics and other exports to the US.",
+          "say": "Ask: which of our US-facing costs change if India's rate falls to 17%?",
+          "deeper": [
+            "Business Standard says the US proposed 25% duties on India after a Section 301 probe on excess capacity. A deal could cut that to 17%, a 1 point edge over Bangladesh, Cambodia, Indonesia, Malaysia and Thailand, and 3 points over Vietnam and China.",
+            "Caveat: nothing is signed. Goyal said the absolute rate matters less than how it compares with rivals. The US Supreme Court struck down earlier reciprocal tariffs in February, so legal footing is still shifting."
+          ],
+          "sources": [
+            {
+              "title": "Business Standard (PTI): Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+              "url": "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html"
+            },
+            {
+              "title": "Jerusalem Post (Reuters): What to expect from this week's G20 summit",
+              "url": "https://www.jpost.com/international/article-918077"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 11 December",
+        "why": "Friday's closes. Nasdaq rebounded 1.09%, yet the S&P 500 lost 3.2% on the week. Brent sits near an August low.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,921.80",
+            "change": 0.79
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,605.19",
+            "change": 0.91
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "57,564.61",
+            "change": -3.76
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,227.41",
+            "change": -0.88
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,629.10",
+            "change": -0.65
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,790.92",
+            "change": -0.79
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,315.60",
+            "change": -1.13
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,066.17",
+            "change": 0.28
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,587.96",
+            "change": 1.09
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "48,993.88",
+            "change": -0.31
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,725.94",
+            "change": 1.15,
+            "note": "Spot, rebound"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$84.49",
+            "change": -6.31,
+            "note": "Four-month low"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.51",
+            "change": -0.24,
+            "note": "Rupee firmer"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via Yahoo Finance: How major US stock indexes fared Friday 12/11/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+          },
+          {
+            "title": "Business Standard: Sensex gains 765 pts, Nifty settles at 25,922",
+            "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+          },
+          {
+            "title": "BBC: Oil price falls to lowest since August on US-Iran war peace hopes",
+            "url": "https://www.bbc.com/news/articles/c3vg2qy2v857o"
+          },
+          {
+            "title": "Business Korea: KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears",
+            "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283553"
+          },
+          {
+            "title": "ThePrint (PTI): Rupee rises 22 paise to 92.51 against US dollar",
+            "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+          },
+          {
+            "title": "CNBC: Stock futures rise following a losing week for traders",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Loss aversion",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Loss aversion: a loss hurts more than an equal gain pleases",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "The idea",
+                "note": "Losses weigh more than equal gains."
+              },
+              {
+                "label": "Where it applies",
+                "note": "Pricing, change plans, sell-or-hold calls.",
+                "hot": true
+              },
+              {
+                "label": "Spot the bias",
+                "note": "Holding losers, resisting small changes."
+              },
+              {
+                "label": "Apply it",
+                "note": "Frame choices around what is kept."
+              }
+            ]
+          },
+          "what": "People feel a loss more strongly than an equal gain. This skews decisions on risk, change and sunk projects.",
+          "why": "Teams cling to failing projects and resist reorganisations because the loss feels bigger than the gain.",
+          "say": "Name what each person loses first, then show what they gain.",
+          "deeper": [
+            "Daniel Kahneman and Amos Tversky set this out in prospect theory in 1979, saying losses loom larger than gains. They later put a number on it in 1992. It sits behind many behavioural finance ideas and explains why investors hold losing positions too long.",
+            "Caveat: later work argues the usual estimate is too high, so treat it as a direction, not a law. Size depends on stakes and context."
+          ],
+          "sources": [
+            {
+              "title": "Kahneman and Tversky: Prospect Theory, An Analysis of Decision under Risk (1979)",
+              "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "A $100 loss can feel like a $225 gain, by one estimate",
+          "visual": {
+            "type": "bars",
+            "title": "Felt weight of $100 (Tversky and Kahneman 1992 estimate)",
+            "items": [
+              {
+                "label": "Gain of $100",
+                "value": 100
+              },
+              {
+                "label": "Loss of $100",
+                "value": 225,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Tversky and Kahneman's 1992 estimate sets the loss aversion coefficient at 2.25. A loss counts for about 2.25 times a gain of the same size.",
+          "why": "To win a change, the gain must look much larger than what people give up.",
+          "say": "If staff lose a perk, I will show a gain worth about twice as much.",
+          "deeper": [
+            "Read it as a rule of thumb. A change that gives people $100 of value and takes away $100 will usually feel like a loss. The offer has to clear a higher bar.",
+            "A paper in the Journal of Judgment and Decision Making argues the 2.25 figure is probably too high. The direction holds; the exact multiple is debated. Kahneman and Tversky first described the idea in 1979."
+          ],
+          "sources": [
+            {
+              "title": "Cambridge, Judgment and Decision Making: Prospect theory's loss aversion is robust to stake size",
+              "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/prospect-theorys-loss-aversion-is-robust-to-stake-size/E36163758B43A3AF57F91DD60E46BF33"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Tools and agents: step 3 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 3 of 5",
+          "title": "Tools let a model ask your software to act, under your control",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "You define tools",
+                "note": "Name, purpose and inputs."
+              },
+              {
+                "label": "Model asks",
+                "note": "It returns a tool call, not an action.",
+                "hot": true
+              },
+              {
+                "label": "Code runs it",
+                "note": "Checks and limits sit here."
+              },
+              {
+                "label": "Result goes back",
+                "note": "The model then writes its answer."
+              }
+            ]
+          },
+          "what": "A tool is a function you describe. The model decides when to call it, and your app runs it and returns the result.",
+          "why": "Tools turn a chat model into an agent that checks data and acts. Your code sets the limits.",
+          "say": "Try it: list three actions an assistant may take and three it never should.",
+          "deeper": [
+            "Anthropic's docs split tools by where code runs. Client tools run in your application. Server tools, such as web search, run on Anthropic's infrastructure. The model returns a tool_use request, and your code sends back a tool_result.",
+            "Caveat: this is vendor documentation, and details change by model. Agent safety depends on your permissions and checks, not on the model alone. Next, step 4: pricing, caching and limits."
+          ],
+          "sources": [
+            {
+              "title": "Claude Platform Docs: Tool use with Claude",
+              "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "OpenAI and Anthropic platforms",
+        "step": 3,
+        "total": 5,
+        "plan": [
+          "Models as an API",
+          "Prompts, context and tokens",
+          "Tools and agents",
+          "Pricing, caching and limits",
+          "Safety, data and enterprise controls"
+        ],
+        "next": "Databricks and Snowflake data platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Lego, 2004: cut first, then grow",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case",
+          "title": "Lego lost DKK 1.9 billion in 2004, then cut its way back",
+          "visual": {
+            "type": "stat",
+            "value": "-1.93bn",
+            "label": "Lego's 2004 net result in Danish kroner, its largest loss"
+          },
+          "what": "Lego had stretched into too many lines. New CEO Knudstorp cut costs, sold most of its theme parks and trimmed parts.",
+          "why": "Lego made DKK 505 million in 2005, with sales up 12% to DKK 7.05 billion.",
+          "say": "Before we add a new line, what should we stop?",
+          "deeper": [
+            "Lego's 2004 report shows a net loss of DKK 1,931 million against DKK 935 million in 2003. Knudstorp was appointed in October 2004. Secondary sources say it sold a 70% parks stake to Blackstone for $460 million in 2005 and cut a catalogue of over 12,000 parts.",
+            "Caveat: the recovery also owed to product hits such as Bionicle, and some figures come from secondary summaries. Cutting alone does not rebuild growth."
+          ],
+          "sources": [
+            {
+              "title": "LEGO Group: Annual Report 2004",
+              "url": "https://www.lego.com/cdn/cs/aboutus/assets/blt07abb4b8a3da3f39/Annual_Report_2004_ENG.pdf"
+            },
+            {
+              "title": "BrickReport: How LEGO Almost Went Under in the Early 2000s",
+              "url": "https://www.brickreport.io/blog/how-lego-almost-went-under"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Meadows, 2008: Thinking in Systems",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 2008",
+          "title": "Meadows: small changes in the right place can move a whole system",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Numbers"
+              },
+              {
+                "label": "Feedback loops"
+              },
+              {
+                "label": "Rules and goals"
+              },
+              {
+                "label": "Mindset",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Donella Meadows ranks places to intervene in a system. Tweaking numbers has little effect; changing goals or mindset has far more.",
+          "why": "Leaders cite it to explain why tariff or budget tweaks often fail while rule or goal changes work.",
+          "say": "We keep adjusting numbers; which goal or rule is really driving this?",
+          "deeper": [
+            "Meadows, a systems analyst, set out a list of twelve leverage points, from parameters at the bottom to paradigms near the top. The list appears in Thinking in Systems (2008) and in her earlier essay.",
+            "Caveat: her ranking is a guide, not a formula. She warned that leverage points are often pushed the wrong way."
+          ],
+          "sources": [
+            {
+              "title": "Donella Meadows Institute: Leverage Points, Places to Intervene in a System",
+              "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+            },
+            {
+              "title": "Wikipedia: Twelve leverage points",
+              "url": "https://en.wikipedia.org/wiki/Twelve_leverage_points"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Section 301 investigation",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Section 301 investigation",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Probe opens"
+              },
+              {
+                "label": "Duty proposed",
+                "hot": true
+              },
+              {
+                "label": "Deal talks"
+              },
+              {
+                "label": "Rate cut"
+              }
+            ]
+          },
+          "what": "A US trade law probe into a country's practices. If it finds a problem, the Trade Representative can propose tariffs.",
+          "why": "After the Supreme Court struck down reciprocal tariffs, Washington is using these probes to rebuild its tariff system.",
+          "say": "The 25% proposal on India comes from a Section 301 probe, and a deal could cut it.",
+          "deeper": [
+            "Business Standard reports two probes: one on forced-labour inputs, giving a 10% duty on India, and one on excess capacity, with a proposed 25% that would absorb the 10%. A trade deal could cut that to 17%."
+          ],
+          "sources": [
+            {
+              "title": "Business Standard (PTI): Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+              "url": "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "If the US-China truce lapses on January 10, which of our suppliers or customers is hit first?",
+        "context": "The G20 may extend the truce only briefly. Mapping exposure to tariffs, rare earths and chip rules now is cheaper than doing it after a lapse."
+      }
+    }
+  ]
+}
