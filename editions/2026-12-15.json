@@ -1,0 +1,686 @@
+{
+  "v": 4,
+  "date": "2026-12-15",
+  "label": "Tuesday, 15 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Oracle's cloud sales jump 80%, but it burned $24.4 billion of cash",
+          "visual": {
+            "type": "stat",
+            "value": "-$24.4B",
+            "label": "Oracle free cash flow in the November quarter, as capex hit about $31 billion"
+          },
+          "what": "Oracle beat revenue guidance by nearly $1 billion. Its backlog is $638 billion, but heavy data-centre spending left free cash flow deeply negative.",
+          "why": "Investors now judge AI spenders on cash timing, not just orders. Oracle says free cash flow stays negative until late fiscal 2028.",
+          "say": "Ask: how much of our growth plan depends on revenue that is signed but not yet paid?",
+          "deeper": [
+            "Oracle's own release says revenue rose 38%, remaining performance obligations were $638 billion, and the company reaffirmed fiscal 2027 capex of $90 to $95 billion. It raised $20 billion earlier through shares and notes.",
+            "Caveat: the company says spending should ease from here, and free cash flow should turn positive in the second half of fiscal 2028. Reports differ on the after-hours share move, so check the open."
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+              "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+            },
+            {
+              "title": "Oracle Form 8-K: Q2 fiscal 2027 results",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+            },
+            {
+              "title": "Stock Titan: Oracle Q2 fiscal 2027 cloud growth, capex and cash flow",
+              "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "OpenAI will not show its first hardware device this year",
+          "visual": {
+            "type": "stat",
+            "value": "2027",
+            "label": "Year OpenAI now plans to reveal its first consumer AI device"
+          },
+          "what": "Fortune reports OpenAI has pushed the reveal of its first hardware device to 2027. The company gave no reason and declined to comment.",
+          "why": "Its own device would cut reliance on phone makers. A slip shows how hard consumer hardware is, even for AI leaders.",
+          "say": "Ask: which of our AI plans depend on a device or platform we do not control?",
+          "deeper": [
+            "A court filing in February indicated the device would not ship before the end of February 2027, so the delay fits that timeline. The device is reported to be designed with Jony Ive.",
+            "Caveat: the reason for the delay is unknown. Treat claims about features or cause as rumour until OpenAI says more. Watch for supply chain news and any new reveal date."
+          ],
+          "sources": [
+            {
+              "title": "Fortune: OpenAI will not reveal hardware device in 2026 as planned",
+              "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+            },
+            {
+              "title": "PYMNTS: OpenAI delays first consumer device to 2027",
+              "url": "https://www.pymnts.com/artificial-intelligence-2/2026/openai-delays-first-consumer-device-to-2027/"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "India and Canada end trade talks; Canada to cut 98% of tariffs",
+          "visual": {
+            "type": "bars",
+            "title": "Share of tariff lines cut (Business Standard, India Briefing)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Canada",
+                "value": 98
+              },
+              {
+                "label": "India",
+                "value": 84,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Both sides concluded CEPA talks on 12 or 13 December and aim to sign in 2027. They target C$70 billion of trade by 2030.",
+          "why": "Lower duties and 15 years of investment commitments could shift sourcing and market-entry choices for Indian exporters and Canadian investors.",
+          "say": "Ask: which of our products or suppliers gain from duty-free access to Canada?",
+          "deeper": [
+            "Canada would remove duties on nearly 98 per cent of tariff lines. India offers calibrated access, cutting duties on about 84 per cent of lines, with 77 per cent becoming duty-free over five, seven and 10 years. Current trade is above C$30 billion.",
+            "Caveat: sources differ on the exact conclusion date, and the legal text, ratification steps and entry-into-force date are not yet public."
+          ],
+          "sources": [
+            {
+              "title": "Business Standard: India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines",
+              "url": "https://www.business-standard.com/amp/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
+            },
+            {
+              "title": "India Briefing: India-Canada CEPA talks conclude ahead of 2027 signing",
+              "url": "https://www.india-briefing.com/news/india-canada-cepa-negotiations-conclude-48207.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Governance",
+          "title": "Firms believe AI agents pay off; few have governance or scaled returns",
+          "visual": {
+            "type": "bars",
+            "title": "Share of firms, different surveys (Deloitte, ETR, Anthropic)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Believe agents paid off",
+                "value": 80
+              },
+              {
+                "label": "Deploy or test agents",
+                "value": 37
+              },
+              {
+                "label": "Mature governance",
+                "value": 21
+              },
+              {
+                "label": "Scaled, lasting ROI",
+                "value": 13,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Surveys disagree. Eight in ten firms say agents delivered value, yet only 21% have mature governance and 13% report lasting ROI at scale.",
+          "why": "Belief runs ahead of proof. Governance and data readiness decide who turns pilots into returns.",
+          "say": "Ask: what is our evidence of agent ROI, and who owns agent governance?",
+          "deeper": [
+            "Deloitte surveyed 3,235 leaders and found 21% have a mature governance model for agentic AI. An ETR survey of 1,573 found 13% report sustained ROI at scale while 37% have agents deployed or in testing. Salesforce found firms that unified data first reached ROI in 7.3 months against 8.8.",
+            "Caveat: the 80% figure comes from Anthropic's report and is self-reported belief. Salesforce is also a vendor. The surveys differ in sample and definitions, so compare them as signals, not one dataset."
+          ],
+          "sources": [
+            {
+              "title": "Deloitte: AI agents are scaling faster than their guardrails",
+              "url": "https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html"
+            },
+            {
+              "title": "New Claw Times: Only 13% report scaled AI ROI, ETR survey",
+              "url": "https://newclawtimes.com/articles/agentic-ai-adoption-gap-vendors-sprint-enterprises-crawl-gtc-rsac-2026/"
+            },
+            {
+              "title": "Enterprise DNA: Anthropic 2026 State of AI Agents report",
+              "url": "https://enterprisedna.co/resources/news/anthropic-2026-state-of-ai-agents-report-enterprise-roi/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Sun Pharma closes its $11.75 billion Organon deal, months early",
+          "visual": {
+            "type": "stat",
+            "value": "$11.75B",
+            "label": "Enterprise value of Sun Pharma's Organon takeover, closed 11 December"
+          },
+          "what": "Sun paid $14 a share in cash for Organon. It becomes a top-three women's health player and the seventh-largest biosimilars company.",
+          "why": "The problem: grow beyond generics into branded, global products. The cost: Organon carried $8.6 billion of debt against $574 million of cash.",
+          "say": "Ask: what must we integrate in year one to pay down the debt that came with the deal?",
+          "deeper": [
+            "The deal came from an April 2026 agreement and closed ahead of the fourth quarter of fiscal 2027 plan. Sun says it fits its push into innovative medicines. Business Standard reports integration will now focus on bringing debt down.",
+            "Caveat: leverage after closing and the financing mix are not in these sources. Sun's net profit fell 36.2% to Rs 1,989 crore in the September quarter, partly from deal costs and a litigation settlement."
+          ],
+          "sources": [
+            {
+              "title": "Business Standard: Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
+              "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
+            },
+            {
+              "title": "Yahoo Finance: Sun Pharma completes acquisition of Organon",
+              "url": "https://finance.yahoo.com/healthcare/articles/sun-pharma-completes-acquisition-organon-135700849.html"
+            },
+            {
+              "title": "Upstox: Sun Pharma shares jump as firm completes Organon acquisition",
+              "url": "https://upstox.com/news/market-news/stocks/sun-pharma-shares-jump-nearly-4-as-firm-completes-11-75-billion-organon-acquisition/article-204975/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "India now hosts 2,117 global capability centres employing 2.36 million",
+          "visual": {
+            "type": "bars",
+            "title": "New GCC openings per year (GCC Explorer via The Mainstream)",
+            "items": [
+              {
+                "label": "2025",
+                "value": 119
+              },
+              {
+                "label": "2026 so far",
+                "value": 56,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Nasscom-Zinnov counts 2,117 centres in FY26. Staff rose from about 1.9 million in FY24 to 2.36 million. Just 56 new ones are verified this year.",
+          "why": "Scale keeps growing, but new set-ups are slower than 2025's record. Talent depth, not count, is the next test.",
+          "say": "Ask: is our centre moving from cost savings to owning products and decisions?",
+          "deeper": [
+            "Of the 56 verified 2026 openings, 33 are US firms. States are targeting about 1,380 new centres by 2031. The third Global Capability Centers India Summit is on 17 December in Mumbai, a place to watch for new set-up news.",
+            "Caveat: GCC Explorer's 2026 count is still being verified and will rise. Counts differ between sources because some count parent companies and others count individual centres."
+          ],
+          "sources": [
+            {
+              "title": "Flexiple: India GCC statistics 2026",
+              "url": "https://flexiple.com/gcc/statistics"
+            },
+            {
+              "title": "The Mainstream: India sees 56 new global capability centres open in 2026",
+              "url": "https://themainstream.co.in/india-sees-56-new-gcc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Monday, 14 December",
+        "why": "Wall Street gave up an early gain as chipmakers fell on AI financing doubts. Asia rose, with the Nikkei up 1.9%.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,931.50",
+            "change": 0.04
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,602.55",
+            "change": 0.0
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "58,683.56",
+            "change": 1.94
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,332.37",
+            "change": 0.47
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,632.59",
+            "change": 0.1
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,757.71",
+            "change": -0.31
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,358.32",
+            "change": 0.17
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "6,984.58",
+            "change": -1.15
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,308.75",
+            "change": -1.18
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "48,499.55",
+            "change": -1.01
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,673.79",
+            "change": -1.4,
+            "note": "Spot, dollar firmer"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$84.78",
+            "change": 0.0,
+            "note": "Settle, flat"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.19",
+            "change": -0.35,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+          },
+          {
+            "title": "Business Standard: Sensex ends flat, Nifty at 25,932",
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+          },
+          {
+            "title": "Squawk News: Asian markets close, Nikkei +1.9%, Hang Seng +0.5%",
+            "url": "https://squawknews.com/news/1055837-asian-markets-close-nikkei-1-9-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+          },
+          {
+            "title": "Ad-hoc-news: FTSE 100 closes 0.31% lower as miners drag",
+            "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-31-prozent-lower-as-miners-drag-on-monday/70671975"
+          },
+          {
+            "title": "Kitco: Gold and silver slide as US dollar rallies ahead of PPI",
+            "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report"
+          },
+          {
+            "title": "Metro Vaartha (PTI): Rupee rises 32 paise to close at 92.19",
+            "url": "https://english.metrovaartha.com/economy/market/rupee-rises-32-paise-to-close-at-9219-against-us-dollar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Opportunity cost",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Opportunity cost: the real price is the best option you give up",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "The idea",
+                "note": "Cost is the next-best use given up."
+              },
+              {
+                "label": "Spot the choice",
+                "note": "Every yes is a no elsewhere."
+              },
+              {
+                "label": "Compare",
+                "note": "Best alternative, not all of them.",
+                "hot": true
+              },
+              {
+                "label": "Decide",
+                "note": "Pick if return beats that bar."
+              }
+            ]
+          },
+          "what": "Every choice has a price: the value of the best alternative you did not pick. It is not the sum of all alternatives.",
+          "why": "Budgets, capex and staffing look free until you name what else the money or people could do.",
+          "say": "For each big ask, name the next-best use of the same money and time.",
+          "deeper": [
+            "Friedrich von Wieser developed the idea, which he called alternative cost, and most sources credit his 1914 book Theorie der gesellschaftlichen Wirtschaft. He saw cost as the utility given up, not the labour or money spent.",
+            "Caveat: one source dates the doctrine to an 1876 paper, so the origin date is disputed. The best alternative can be hard to value, so state your assumptions openly."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: Friedrich von Wieser",
+              "url": "https://en.wikipedia.org/wiki/Friedrich_von_Wieser"
+            },
+            {
+              "title": "New World Encyclopedia: Friedrich von Wieser",
+              "url": "https://www.newworldencyclopedia.org/entry/Friedrich_von_Wieser"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Oracle spent $31 billion on capex while operations brought in $6.4 billion",
+          "visual": {
+            "type": "bars",
+            "title": "Oracle, November quarter, $ billions (Oracle release, Stock Titan)",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "Operating cash flow",
+                "value": 6.4
+              },
+              {
+                "label": "Capex",
+                "value": 31,
+                "hot": true
+              }
+            ]
+          },
+          "what": "Oracle's quarterly capex was about $31 billion against $6.4 billion of operating cash flow. Free cash flow was negative $24.4 billion.",
+          "why": "Each dollar sunk in data centres is a dollar not spent on debt, buybacks or other bets.",
+          "say": "Before we approve this, what is the next-best use of the same money?",
+          "deeper": [
+            "Oracle reaffirmed fiscal 2027 capex of $90 to $95 billion and raised $20 billion in shares and notes earlier. It says free cash flow turns positive in the second half of fiscal 2028. The payoff depends on customers who have signed up for its $638 billion backlog.",
+            "Caveat: capex is not a loss. It may earn more than the alternatives. The point is to make the trade-off visible. Figures are from company reporting."
+          ],
+          "sources": [
+            {
+              "title": "Stock Titan: Oracle Q2 fiscal 2027 cloud growth, capex and cash flow",
+              "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+            },
+            {
+              "title": "Oracle Form 8-K: Q2 fiscal 2027 results",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Pricing, caching and limits: step 4 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 4 of 5",
+          "title": "Caching cuts the price of repeated context to about a tenth",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Input tokens",
+                "note": "Billed at the base rate."
+              },
+              {
+                "label": "Cache write",
+                "note": "1.25x for 5 minutes, 2x for 1 hour."
+              },
+              {
+                "label": "Cache read",
+                "note": "About 0.1x on most models.",
+                "hot": true
+              },
+              {
+                "label": "Output tokens",
+                "note": "Priced higher than input."
+              }
+            ]
+          },
+          "what": "Reusing the same long prompt costs less. A cache write costs more once, then reads cost about 0.1x the base input price on most models.",
+          "why": "Support bots and document tools resend the same context. Caching can cut that bill sharply.",
+          "say": "Try it: find the longest text your app sends every call and cache it.",
+          "deeper": [
+            "Anthropic's pricing page lists 5-minute cache writes at 1.25x base input and 1-hour writes at 2x. It says a 5-minute cache pays off after one read, and a 1-hour cache after two. Cache rates can stack with other discounts.",
+            "Caveat: this is vendor documentation and rates vary by model, with some newer models listed lower. Check the live page. Output pricing and rate limits also matter. Next, step 5: safety, data and enterprise controls."
+          ],
+          "sources": [
+            {
+              "title": "Claude Platform Docs: Pricing",
+              "url": "https://platform.claude.com/docs/about-claude/pricing"
+            },
+            {
+              "title": "Claude Platform Docs: Prompt caching",
+              "url": "https://platform.claude.com/docs/build-with-claude/prompt-caching"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "OpenAI and Anthropic platforms",
+        "step": 4,
+        "total": 5,
+        "plan": [
+          "Models as an API",
+          "Prompts, context and tokens",
+          "Tools and agents",
+          "Pricing, caching and limits",
+          "Safety, data and enterprise controls"
+        ],
+        "next": "Databricks and Snowflake data platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "IBM, 1993: services over a breakup",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "IBM chose services over a breakup; services rose from 27% to 61%",
+          "visual": {
+            "type": "bars",
+            "title": "Services share of IBM revenue, % (ACM, 1993 vs 2014)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "1993",
+                "value": 27
+              },
+              {
+                "label": "2014",
+                "value": 61,
+                "hot": true
+              }
+            ]
+          },
+          "what": "IBM lost about $8 billion a year in the early 1990s. Gerstner kept it whole and bet on services that join hardware and software.",
+          "why": "Hardware fell from 49% of revenue in 1993 to 11% in 2014, as services rose.",
+          "say": "Keep the company whole when the customer problem needs the whole.",
+          "deeper": [
+            "Gerstner's brief from the board was simple: save the company. His predecessor had cut about 100,000 jobs and planned to split IBM into a dozen firms. Gerstner instead used consulting, integration and outsourcing to tie IBM's products together for large customers.",
+            "Caveat: sources date the record loss to 1992 or 1993 and give $8 billion to nearly $9 billion. Critics note the services reliance is hard to scale and automate."
+          ],
+          "sources": [
+            {
+              "title": "IBM History: e-business",
+              "url": "https://www.ibm.com/history/e-business"
+            },
+            {
+              "title": "ACM: In defense of IBM",
+              "url": "https://cacmb4.acm.org/opinion/articles/192392-in-defense-of-ibm/fulltext"
+            },
+            {
+              "title": "Computerworld: Gerstner credited with turnaround",
+              "url": "https://www.computerworld.com/article/1355909/gerstner-credited-with-turnaround.html"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Rumelt, 2011: Good Strategy Bad Strategy",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 2011",
+          "title": "Good Strategy Bad Strategy gives a three-part test for any plan",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Diagnosis",
+                "note": "What is going on here?"
+              },
+              {
+                "label": "Guiding policy",
+                "note": "The chosen approach.",
+                "hot": true
+              },
+              {
+                "label": "Coherent action",
+                "note": "Steps that fit together."
+              }
+            ]
+          },
+          "what": "Richard Rumelt says a real strategy has a kernel: a diagnosis, a guiding policy and coherent actions. Bad strategy is long on goals.",
+          "why": "It gives leaders a quick test to separate plans from wish lists in reviews and board papers.",
+          "say": "Is this a strategy or a goal? Where is the diagnosis?",
+          "deeper": [
+            "Rumelt's kernel ties the plan to a named challenge and rules out many actions, so effort is focused. He calls unnecessary complexity a sign of weak strategy.",
+            "Caveat: the sources here are summaries, not the book. Read the book for exact wording and his examples."
+          ],
+          "sources": [
+            {
+              "title": "NASA APPEL: Good strategy, bad strategy",
+              "url": "https://appel.nasa.gov/2012/01/23/5-1_good_bad_strategy-html/"
+            },
+            {
+              "title": "Farnam Street: A primer on strategy",
+              "url": "https://fs.blog/2012/04/a-primer-on-strategy/"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Remaining performance obligations",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Remaining performance obligations (RPO)",
+          "visual": {
+            "type": "stat",
+            "value": "$638B",
+            "label": "Oracle's remaining performance obligations at 30 November, up $115 billion in a year"
+          },
+          "what": "RPO is the value of signed contracts for work not yet delivered or recognised as revenue. It is a backlog, not cash.",
+          "why": "AI cloud firms quote RPO to show demand. Oracle's fell from $664 billion in August to $638 billion.",
+          "say": "Our RPO is solid, but how much converts to cash, and when?",
+          "deeper": [
+            "Oracle's release gives the $638 billion figure. Stock Titan notes a peak of $664 billion at 31 August and $42 billion of new cloud contracts this quarter.",
+            "Caveat: a large RPO can hide long timelines and customer concentration, and it is not a promise of payment. Read it with free cash flow."
+          ],
+          "sources": [
+            {
+              "title": "Oracle Form 8-K: Q2 fiscal 2027 results",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+            },
+            {
+              "title": "Stock Titan: Oracle Q2 fiscal 2027 cloud growth, capex and cash flow",
+              "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Oracle's $638 billion backlog comes with negative free cash flow. How much of our growth plan runs on promised revenue?",
+        "context": "Backlog is not cash. The question forces a split between signed demand, delivered revenue and money collected, and shows how exposed the plan is to delays."
+      }
+    }
+  ]
+}
