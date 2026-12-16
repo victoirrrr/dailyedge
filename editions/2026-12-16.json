@@ -1,0 +1,713 @@
+{
+  "v": 4,
+  "date": "2026-12-16",
+  "label": "Wednesday, 16 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Markets",
+          "title": "S&P 500 and Dow post their lowest closes since April",
+          "visual": {
+            "type": "stat",
+            "value": "-1.62%",
+            "label": "Dow Jones fall on Tuesday; the S&P 500 lost 1.30% and the Nasdaq 0.87%"
+          },
+          "what": "All 11 S&P 500 sectors fell. Energy lost 2.4% and Nvidia 3.5%. The Dow and Nasdaq are now slightly down for 2026.",
+          "why": "Oil hit a four-month low and Treasuries rallied. Credit stress is also spreading beyond the weakest junk bonds.",
+          "say": "Ask: which of our plans assume cheap money and a rising market?",
+          "deeper": [
+            "Reuters says weak energy shares and doubts about the US economy wiped out early tech gains. Oil settled at its lowest since early August, and investors bought Treasuries as a haven. Reuters also notes BB-rated bond spreads near 240 basis points, about 100 wider than before the Fed began raising rates in September.",
+            "New York Fed President Williams said some further tightening is likely in 2027. Caveat: index levels differ by a few points between data sources, and the Dow was down only about 0.7% for the year before today's retail sales data."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Trading Day, S&P 500 posts lowest close since April",
+              "url": "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+            },
+            {
+              "title": "investingLive: Americas wrap, Dow and Nasdaq erase their 2026 gains",
+              "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Nvidia pauses China shipments of four AI chips that US rules allow",
+          "visual": {
+            "type": "bars",
+            "title": "Nvidia revenue from China and Hong Kong customers, $B (Nvidia results via Reuters)",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "Year earlier",
+                "value": 2.97,
+                "display": "$2.97B"
+              },
+              {
+                "label": "Oct 2026 quarter",
+                "value": 11.05,
+                "display": "$11.05B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Nvidia told Chinese customers it is suspending several AI chips that US export rules permit, two sources said. It also cancelled the RTX Pro 5500.",
+          "why": "China and Hong Kong brought in $11.05 billion last quarter, so any lasting pause puts a large revenue line at risk.",
+          "say": "Ask: which single customer, country or rule could stall our biggest revenue line?",
+          "deeper": [
+            "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D. The sources did not say why Nvidia paused or for how long, and Nvidia did not respond to Reuters. Commerce Secretary Lutnick is due to testify to the Senate Banking Committee on December 17 about Nvidia and export controls.",
+            "Reuters reported in October that ByteDance, Alibaba and Tencent had ordered over 3 million RTX Pro 5500 cards, with a sticker price above $35 billion. Caveat: this rests on anonymous sources. Nvidia shares fell 3.5% on the day."
+          ],
+          "sources": [
+            {
+              "title": "CNBC (Reuters): Nvidia halts China shipments of several AI chips that meet US export rules",
+              "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+            },
+            {
+              "title": "Reuters via Investing.com: Trading Day, S&P 500 posts lowest close since April",
+              "url": "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "G20 shows deep rifts as Trump rejects global AI regulation",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Side deals"
+              },
+              {
+                "label": "Joint text"
+              },
+              {
+                "label": "No AI deal",
+                "hot": true
+              }
+            ]
+          },
+          "what": "A joint declaration covered energy and farm supplies. On AI, Trump rejected global rules while China and Europe sought safeguards.",
+          "why": "Firms will likely face separate US, EU and China rules, not one standard, which raises compliance cost.",
+          "say": "Ask: are we building AI governance to the strictest regime we serve?",
+          "deeper": [
+            "Reuters columnist Jamie McGeever writes that leaders at the Miami G20 busied themselves with bilateral and trilateral trade deals, while many publicly rebuked Trump over his handling of Russia's Putin. Reuters also reports that the summit was never expected to produce substantive agreement.",
+            "Caveat: this summary rests on Reuters reporting and commentary, not the declaration text. Watch whether the US and EU move on AI rules in 2027."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Trading Day, S&P 500 posts lowest close since April",
+              "url": "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+            },
+            {
+              "title": "NBC News (AP): India and US ink interim trade deal at the G20",
+              "url": "https://www.nbcnews.com/world/india/india-us-ink-interim-trade-deal-bid-repair-ties-strained-trumps-tariff-rcna614674"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI governance",
+          "title": "Bank of Canada warns AI's debt-funded buildout is 'leverage on leverage'",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Debt-funded capex",
+                "note": "AI projects lean on borrowing."
+              },
+              {
+                "label": "Long commitments",
+                "note": "Hard to unwind in a correction."
+              },
+              {
+                "label": "Off balance sheet",
+                "note": "Obligations sit outside headline debt.",
+                "hot": true
+              },
+              {
+                "label": "Spillover",
+                "note": "Losses reach lenders and investors."
+              }
+            ]
+          },
+          "what": "Governor Macklem says AI projects increasingly rely on debt and long-term commitments, many off balance sheet. A tech correction could then spread to lenders.",
+          "why": "The risk sits in how AI is financed, not only in demand. Bank exposure is small but growing fast.",
+          "say": "Ask: which AI commitments sit outside our headline budget?",
+          "deeper": [
+            "Macklem spoke as a financial-stability regulator, not a rate-setter. Per investingLive's summary, he also said AI amplifies cyber risks, has no major inflation effect so far, and has not yet lifted productivity across the economy.",
+            "Caveat: this is a secondary summary of the speech, so check the Bank of Canada text for exact wording. For firms, the practical step is to list every lease, guarantee and take-or-pay contract tied to AI."
+          ],
+          "sources": [
+            {
+              "title": "investingLive: Macklem warns AI's leverage on leverage could turn a tech correction into something bigger",
+              "url": "https://investinglive.com/central-banks/bank-of-canada-s-macklem-warns-ai-s-leverage-on-leverage-could-turn-a-tech-correction-into-something-bigger/"
+            },
+            {
+              "title": "investingLive: Americas wrap, Dow and Nasdaq erase their 2026 gains",
+              "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "AstraZeneca pays $10.1 billion upfront to add rare-obesity drug maker Rhythm",
+          "visual": {
+            "type": "bars",
+            "title": "AstraZeneca offer for Rhythm, $ billions (AstraZeneca release)",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "Cash upfront",
+                "value": 10.1,
+                "display": "$10.1B",
+                "hot": true
+              },
+              {
+                "label": "Contingent payment",
+                "value": 1.1,
+                "display": "$1.1B"
+              }
+            ]
+          },
+          "what": "AstraZeneca pays $128 a share in cash, about $10.1 billion, plus a right to about $1.1 billion more if milestones are met.",
+          "why": "It stretches its Alexion rare-disease unit into rare obesity. The upfront price is a 48% premium to the pre-rumour close.",
+          "say": "Ask: how much of the price is paid only if milestones are hit?",
+          "deeper": [
+            "Rhythm's main product is Imcivree (setmelanotide), a treatment for hunger and severe obesity caused by rare MC4R pathway diseases. AstraZeneca says it will use Alexion's global reach to scale it. Endpoints reports the buyer is chasing an $80 billion 2030 sales goal. Reuters counts up to $11.2 billion including the contingent rights.",
+            "Caveat: the release is the buyer's own account, and closing conditions are not covered here. The 48% premium is measured against the November 3 close, before media reports of talks, per STAT."
+          ],
+          "sources": [
+            {
+              "title": "AstraZeneca: AstraZeneca to acquire Rhythm Pharmaceuticals",
+              "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+            },
+            {
+              "title": "STAT: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+              "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
+            },
+            {
+              "title": "Reuters: AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm",
+              "url": "https://www.reuters.com/legal/litigation/astrazeneca-agrees-acquire-obesity-drugmaker-rhythm-112-billion-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Trade",
+          "title": "India and US sign interim trade deal but publish no tariff rate",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Long talks"
+              },
+              {
+                "label": "Signed at G20",
+                "hot": true
+              },
+              {
+                "label": "Rate undisclosed"
+              }
+            ]
+          },
+          "what": "Commerce Minister Goyal and US trade chief Greer signed the interim deal on Monday. The statement gave few details and no tariff rate.",
+          "why": "Rates decide export margins. Sensex slipped 0.17% anyway, with inflation at 6.17%, above the RBI's 6% ceiling.",
+          "say": "Ask: which of our India export lines gain from this deal, and by how much?",
+          "deeper": [
+            "The joint statement says the two sides reached substantial conclusion on an Interim Bilateral Trade Agreement after nearly two years of talks. The US also signed a trade deal with Vietnam the same day. Earlier media reports cited a 17% US tariff on Indian goods, but neither government has confirmed a rate.",
+            "India's November retail inflation was 6.17%, up from 6.09%, with food at 9.04%. Caveat: details may change once the full text is published."
+          ],
+          "sources": [
+            {
+              "title": "NBC News (AP): India and US ink interim trade deal",
+              "url": "https://www.nbcnews.com/world/india/india-us-ink-interim-trade-deal-bid-repair-ties-strained-trumps-tariff-rcna614674"
+            },
+            {
+              "title": "Business Today: Sensex, Nifty close lower",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15"
+            },
+            {
+              "title": "DD News: India's retail inflation rises to 6.17% in November",
+              "url": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Tuesday, 15 December",
+        "why": "Wall Street posted its lowest closes since April as oil slid and rate worries lingered. Europe and Asia also fell.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,900.60",
+            "change": -0.12
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "84,459.91",
+            "change": -0.17
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "58,198.21",
+            "change": -0.83
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,126.36",
+            "change": -0.92
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,627.56",
+            "change": -0.14
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,604.87",
+            "change": -1.42
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,141.78",
+            "change": -0.85
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "6,893.46",
+            "change": -1.3
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,106.43",
+            "change": -0.87
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "47,713.51",
+            "change": -1.62
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,706.45",
+            "change": 1.13,
+            "note": "Spot, safe-haven bid"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$83.80",
+            "change": null,
+            "note": "Intraday, unverified"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.00",
+            "change": -0.18,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Reuters via Investing.com: Trading Day, S&P 500 posts lowest close since April",
+            "url": "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+          },
+          {
+            "title": "investingLive: Americas wrap, Dow and Nasdaq erase their 2026 gains",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"
+          },
+          {
+            "title": "AP via Click On Detroit: World stocks drop after Wall Street ends lower",
+            "url": "https://www.clickondetroit.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+          },
+          {
+            "title": "Business Today: Sensex, Nifty close lower",
+            "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15"
+          },
+          {
+            "title": "Invezz: Oil price today, Brent hits lowest since early August",
+            "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+          },
+          {
+            "title": "The Sen Times (PTI): Rupee rises 17 paise to settle at 92",
+            "url": "https://thesentimes.com/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Leverage and Modigliani-Miller",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Leverage magnifies gains and losses; on its own it creates no value",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Borrow",
+                "note": "Debt replaces some equity funding."
+              },
+              {
+                "label": "Fixed claims",
+                "note": "Interest is owed in good and bad years."
+              },
+              {
+                "label": "Magnify",
+                "note": "Equity returns swing more both ways.",
+                "hot": true
+              },
+              {
+                "label": "Keep a buffer",
+                "note": "Plan for a bad year."
+              }
+            ]
+          },
+          "what": "Debt splits the same cash flows between lenders and owners. It does not make the business worth more, so owners carry more risk.",
+          "why": "Rising rates and falling asset values hit leveraged firms first. It explains why central banks fear stacked debt.",
+          "say": "Run the downside: revenue a year late, and debt costing more.",
+          "deeper": [
+            "Franco Modigliani and Merton Miller set this out in their 1958 paper on the cost of capital. Their claim: under idealised conditions, a firm's value comes from its assets, not from how it is financed. Both later won the Nobel prize in economics.",
+            "Caveat: the result assumes frictionless markets. Taxes, bankruptcy costs and conflicts between lenders and owners change the picture, which is why real firms care about their debt mix."
+          ],
+          "sources": [
+            {
+              "title": "Yale Journal on Regulation: The Modigliani-Miller Theorem at 60",
+              "url": "https://www.yalejreg.com/bulletin/the-modigliani-miller-theorem-at-60-the-long-overlooked-legal-applications-of-finances-foundational-theorem-2/"
+            },
+            {
+              "title": "Chicago Booth Review: Why Merton Miller remains misunderstood",
+              "url": "https://www.chicagobooth.edu/review/why-merton-miller-remains-misunderstood"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Junk-bond spreads are 100 basis points wider since the Fed began hiking",
+          "visual": {
+            "type": "stat",
+            "value": "+100bp",
+            "label": "Widening in BB-rated US junk bond spreads since before the Fed's September hikes (Reuters)"
+          },
+          "what": "BB spreads are nearing 240 basis points and BB- is above 300, around 100 wider than before the Fed started raising rates.",
+          "why": "Debt gets dearer as rates rise, and the more indebted borrowers pay most. Leverage cuts both ways.",
+          "say": "Test our debt plans at spreads 100 basis points wider than today.",
+          "deeper": [
+            "Reuters notes that spreads on the lowest-rated CCC credits have eased from a peak near 1,415 basis points in late November, while other brackets are widening. The consensus view is that stress is contained in the weakest and shrinking part of the market.",
+            "Caveat: BB spreads are still far from their 2022 wides. The point is direction: if the Fed keeps hiking, the cost of capital bites harder. Figures are from a Reuters column, not a market data feed."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Trading Day, S&P 500 posts lowest close since April",
+              "url": "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+            },
+            {
+              "title": "investingLive: Americas wrap, Dow and Nasdaq erase their 2026 gains",
+              "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Data platforms: step 1 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 1 of 5",
+          "title": "Warehouse, lake, lakehouse: three ways to store company data",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Data warehouse",
+                "note": "Tidy tables and fast SQL reports."
+              },
+              {
+                "label": "Data lake",
+                "note": "Cheap storage of raw files."
+              },
+              {
+                "label": "Lakehouse",
+                "note": "Both on one copy of data.",
+                "hot": true
+              },
+              {
+                "label": "Split compute",
+                "note": "Storage and compute scale apart."
+              }
+            ]
+          },
+          "what": "A warehouse holds tidy tables for reports. A lake holds raw files cheaply. Databricks calls its blend of the two a lakehouse.",
+          "why": "Snowflake separates storage from compute, so each scales alone. Databricks runs Spark on files in your own cloud storage.",
+          "say": "Ask your data team where AI data lives and who pays for compute.",
+          "deeper": [
+            "Flexera describes Snowflake as keeping data in managed cloud storage, with independent virtual warehouses that scale up or down apart from storage. Firebolt says Databricks coined the term lakehouse and uses the Spark framework to process data in a lake on AWS, Google Cloud or Azure.",
+            "Caveat: Databricks' own comparison page is marketing, and the two vendors now overlap a lot. Next, step 2: how Databricks works, from Delta tables to governance."
+          ],
+          "sources": [
+            {
+              "title": "Flexera: Databricks vs Snowflake, 5 key features compared",
+              "url": "https://www.flexera.com/blog/finops/snowflake-vs-databricks/"
+            },
+            {
+              "title": "Firebolt: Databricks vs Snowflake",
+              "url": "https://www.firebolt.io/comparison/databricks-vs-snowflake"
+            },
+            {
+              "title": "Databricks (vendor): Databricks vs. Snowflake",
+              "url": "https://www.databricks.com/databricks-vs-snowflake"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Databricks and Snowflake data platforms",
+        "step": 1,
+        "total": 5,
+        "plan": [
+          "Warehouse, lake, lakehouse",
+          "Databricks: Spark, Delta and governance",
+          "Snowflake: storage, compute, sharing",
+          "AI features and agents on each",
+          "Choosing and controlling cost"
+        ],
+        "next": "Salesforce and ServiceNow agent platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Zynga, 2011: all revenue ran through Facebook",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Zynga listed at $10 in 2011, with revenue tied to Facebook",
+          "visual": {
+            "type": "bars",
+            "title": "Zynga share price, $ (Reuters; case study)",
+            "unit": "$",
+            "items": [
+              {
+                "label": "IPO, Dec 2011",
+                "value": 10,
+                "display": "$10"
+              },
+              {
+                "label": "End Sept 2012",
+                "value": 2.85,
+                "display": "$2.85",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Zynga went public at $10 in December 2011. Its filing said it earned substantially all revenue and players through Facebook.",
+          "why": "By September 2012 shares were near $2.85. It carried the platform risk but did not set the rules.",
+          "say": "Map each revenue line to the one partner or rule that could switch it off.",
+          "deeper": [
+            "Zynga's stock closed its first day at $9.50, below the $10 offer price. Facebook's own filing said Zynga supplied about 12% of Facebook's 2011 revenue, so the dependence ran both ways but was far heavier for Zynga. Zynga's revenue still rose from about $1.14 billion in 2011 to $1.28 billion in 2012, per a university case study.",
+            "Caveat: the share fall reflects more than platform risk, including slowing growth and weaker game hits. The $2.85 figure comes from a case study, so check market data before quoting it."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Zynga falters in debut, sheds doubt on IPO market",
+              "url": "https://www.reuters.com/article/2011/12/16/zynga-idUSL1E7NGPQ20111216/"
+            },
+            {
+              "title": "Business Insider: Zynga gets substantially all its revenue and players from Facebook",
+              "url": "https://www.businessinsider.com/zynga-gets-substantially-all-its-revenue-and-players-from-facebook-2011-7"
+            },
+            {
+              "title": "KIT case study: Zynga, Inc.",
+              "url": "https://etm.entechnon.kit.edu/downloads/Zynga_Inc.pdf"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Reinhart and Rogoff, 2009: This Time Is Different",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 2009",
+          "title": "Reinhart and Rogoff: This Time Is Different",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Boom"
+              },
+              {
+                "label": "New story",
+                "hot": true
+              },
+              {
+                "label": "Debt builds"
+              },
+              {
+                "label": "Crisis"
+              }
+            ]
+          },
+          "what": "Eight centuries of data show financial crises recur with consistent frequency and ferocity, as short memories let each boom claim it is different.",
+          "why": "It answers 'old rules no longer apply' with a long record of defaults, bank panics and inflation spikes.",
+          "say": "Every boom says it is different; the long record says that rarely holds.",
+          "deeper": [
+            "Carmen Reinhart and Kenneth Rogoff, Princeton University Press, 2009. The book covers government defaults, banking panics and inflation spikes, from medieval currency debasement to the subprime crisis.",
+            "Caveat: it is a historical record, so it shows patterns, not timing. Read it beside today's AI financing debate."
+          ],
+          "sources": [
+            {
+              "title": "RePEc: This Time Is Different, Eight Centuries of Financial Folly",
+              "url": "https://ideas.repec.org/b/pup/pbooks/8973.html"
+            },
+            {
+              "title": "JSTOR: This Time Is Different",
+              "url": "https://www.jstor.org/stable/j.ctvcm4gqx"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Contingent value right",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Contingent value right (CVR)",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Deal signed"
+              },
+              {
+                "label": "Milestone set"
+              },
+              {
+                "label": "Milestone met",
+                "hot": true
+              },
+              {
+                "label": "Cash paid"
+              }
+            ]
+          },
+          "what": "A right paid to holders only if a named event happens, such as a drug milestone after a takeover.",
+          "why": "It bridges a price gap between buyer and seller. AstraZeneca's Rhythm offer carries one worth about $1.1 billion.",
+          "say": "We offer cash now, plus a CVR if the product hits its targets.",
+          "deeper": [
+            "The SEC's own wording says a CVR gives the holder the right to receive an amount, fixed or set by a formula, if a specified event occurs. In the Rhythm deal, Reuters says holders could get up to $14 a share on top of $128 in cash.",
+            "Caveat: a CVR can pay nothing if the milestone is missed, and terms vary deal by deal."
+          ],
+          "sources": [
+            {
+              "title": "SEC filing: description of contingent value rights",
+              "url": "https://www.sec.gov/Archives/edgar/data/2041900/000119312524265824/d894302dn2.htm"
+            },
+            {
+              "title": "AstraZeneca: AstraZeneca to acquire Rhythm Pharmaceuticals",
+              "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our AI commitments sit outside the headline budget, and what happens if the revenue they assume arrives a year late?",
+        "context": "Bank of Canada's Macklem warned of 'leverage on leverage' in AI financing. Leases, guarantees and purchase contracts can hide exposure until a correction tests them."
+      }
+    }
+  ]
+}

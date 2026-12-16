@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-15",
+  "latest": "2026-12-16",
   "editions": [
+    {"date": "2026-12-16", "label": "Wednesday, 16 December 2026", "lead": "S&P 500 and Dow post their lowest closes since April"},
     {"date": "2026-12-15", "label": "Tuesday, 15 December 2026", "lead": "Oracle's cloud sales jump 80%, but it burned $24.4 billion of cash"},
     {"date": "2026-12-14", "label": "Monday, 14 December 2026", "lead": "G20 opens in Florida with the US-China trade truce at stake"},
     {"date": "2026-12-13", "label": "Sunday, 13 December 2026", "lead": "Anthropic joins the Nasdaq 100 on December 21, replacing CoreWeave"},
