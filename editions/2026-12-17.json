@@ -1,0 +1,703 @@
+{
+  "v": 4,
+  "date": "2026-12-17",
+  "label": "Thursday, 17 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Business",
+          "title": "Apple commits $8.5 billion to US-made Micron memory chips",
+          "visual": {
+            "type": "stat",
+            "value": "$8.5B",
+            "label": "Apple and Micron commitments for US-made memory chips; period not disclosed"
+          },
+          "what": "Micron will make memory for Apple's in-house 5G modems in Virginia from 2028, and adds over $1 billion of capacity there.",
+          "why": "Big buyers now lock in scarce chips years ahead. It also answers White House pressure to make more in America.",
+          "say": "Ask: which critical input should we lock in with a multi-year supply contract now?",
+          "deeper": [
+            "Reuters says the chips use Micron's 1-alpha process and mark the first US production of LPDDR5X, a low-power memory. The companies did not say what period the $8.5 billion covers. It includes purchases from Micron's plant in Manassas, Virginia, taking Micron's total investment in the state past $3.5 billion.",
+            "Micron's shares have more than doubled this year on AI memory demand, and it reports quarterly results on Thursday. Caveat: the commitment figure is the companies' own, and its timing is undisclosed."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Investing.com: Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+              "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+            },
+            {
+              "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/16/2026",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Trump tells Xi the US will sell more chips, Xinhua says",
+          "visual": {
+            "type": "bars",
+            "title": "US index moves on Wednesday, % (AP)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Nasdaq",
+                "value": 1.48,
+                "display": "+1.48%",
+                "hot": true
+              },
+              {
+                "label": "S&P 500",
+                "value": 1.17,
+                "display": "+1.17%"
+              },
+              {
+                "label": "Dow",
+                "value": 0.43,
+                "display": "+0.43%"
+              }
+            ]
+          },
+          "what": "China's state news agency says Trump offered more chip exports at a Florida dinner. A US official said export policy has not changed.",
+          "why": "Chip stocks drove Wall Street's biggest gain since late November. Commerce Secretary Lutnick faces Senate questions on Nvidia exports today.",
+          "say": "Ask: which of our plans assume today's chip export rules hold through 2027?",
+          "deeper": [
+            "Trump told Reuters that on non-elite chips, 'we would love to do that.' Xinhua did not say which chips or whether rules would change. The US-China tariff truce expires January 10, and Xinhua's account did not mention an extension. A day earlier, Nvidia had paused some China shipments.",
+            "Lutnick testifies to the Senate Banking Committee on December 17 about oversight of Nvidia chip exports. Caveat: the chip pledge rests on China's account, and the White House has not published its own readout."
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+              "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+            },
+            {
+              "title": "CNBC: Lutnick to face Senate hearing Dec. 17 over Nvidia chips",
+              "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+            },
+            {
+              "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/16/2026",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+            }
+          ]
+        },
+        {
+          "tag": "Trade policy",
+          "title": "India and the EU sign their free trade deal after 19 years",
+          "visual": {
+            "type": "stat",
+            "value": "99.5%",
+            "label": "Share of India's exports to the EU gaining preferential access, per New Delhi"
+          },
+          "what": "Signed in Brussels on Wednesday, it cuts Indian tariffs on EU cars from 110% to 10%, within a quota of 250,000 a year.",
+          "why": "It covers trade worth about $192 billion. Labour-heavy Indian exports worth over $33 billion get zero duty.",
+          "say": "Ask: which of our EU costs or sales change when these duties fall, and when?",
+          "deeper": [
+            "Brussels says India will cut or scrap tariffs on over 90% of EU exports, saving EU firms up to 4 billion euros a year. EU duties on Indian leather, footwear and textiles go to zero. India keeps protection for dairy, cereals and poultry; the EU shields beef, sugar and rice.",
+            "The deal still needs European Parliament consent and Indian cabinet approval, and India's commerce secretary says ratification could take four months. Caveat: a separate investment protection pact missed the signing, with tax and arbitration still in dispute."
+          ],
+          "sources": [
+            {
+              "title": "The Wire: India, EU sign free trade deal",
+              "url": "https://thewire.in/trade/india-eu-sign-free-trade-deal"
+            },
+            {
+              "title": "Irish Examiner (Reuters): India and EU fail to reach investment pact alongside trade deal",
+              "url": "https://www.irishexaminer.com/world/arid-41950792.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Operating model",
+          "title": "Bank of America nets 3,000 fewer staff, plans to double AI spend",
+          "visual": {
+            "type": "bars",
+            "title": "Bank of America workforce moves in 2026 (CEO Moynihan via CU Daily)",
+            "items": [
+              {
+                "label": "Hired outside",
+                "value": 13000,
+                "display": "13K"
+              },
+              {
+                "label": "Moved roles",
+                "value": 14000,
+                "display": "14K",
+                "hot": true
+              },
+              {
+                "label": "Net reduction",
+                "value": 3000,
+                "display": "3K"
+              }
+            ]
+          },
+          "what": "CEO Moynihan says headcount ends 2026 down 3,000 through attrition, after 13,000 outside hires and 14,000 staff moved into new roles.",
+          "why": "The model is redeploy, not just cut: AI savings fund relationship managers, branches and cyber defence.",
+          "say": "Ask: for every role AI shrinks, which growth role do we fund, and who retrains people?",
+          "deeper": [
+            "Speaking at a Goldman Sachs conference, Moynihan said the bank runs more than 150 AI programs, including its Erica assistant with 20 million users, and uses AI to prepare credit memos. He expects to double AI investment next year while keeping operating costs flat and growing revenue. The bank is adding 1,000 relationship managers for small and midsize firms.",
+            "Caveat: the figures come from a trade outlet citing the Charlotte Observer, not a bank filing. Watch whether costs stay flat as AI spending doubles."
+          ],
+          "sources": [
+            {
+              "title": "CU Daily: Citing AI, efficiencies, two of the nation's biggest banks say more job cuts are coming",
+              "url": "https://thecudaily.com/citing-ai-efficiencies-two-of-the-nations-biggest-banks-say-more-jobs-cuts-are-coming/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Exit decoded",
+          "title": "L&T sells its Hyderabad Metro stake and sheds a ₹13,500 crore guarantee",
+          "visual": {
+            "type": "bars",
+            "title": "L&T Hyderabad Metro exit, ₹ crore (Kotak Neo)",
+            "items": [
+              {
+                "label": "Sale price",
+                "value": 1461,
+                "display": "₹1,461 cr"
+              },
+              {
+                "label": "Debt guarantee ended",
+                "value": 13500,
+                "display": "₹13,500 cr",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Telangana's Hyderabad Metro Rail Ltd bought L&T's entire stake for ₹1,461 crore, effective December 15, ending L&T's guarantee on the project's debt.",
+          "why": "The project lost ₹6,600 crore from FY18 to FY25. Exiting frees capital and could lift L&T's return on equity.",
+          "say": "Ask: which legacy project ties up our balance sheet, and who would buy it?",
+          "deeper": [
+            "L&T held Phase I of the metro as a public-private partnership. The closing slipped twice, from June to September and then to December. The state plans new lines, and L&T said it could not stay an equity partner in that expansion. Estimates cited by Kotak Neo put the lift to L&T's consolidated return on equity at 60 to 70 basis points.",
+            "Caveat: the unit was already excluded from L&T's accounts from May 2026, so much of the earnings effect was booked earlier. The state now refinances the debt under its own guarantee."
+          ],
+          "sources": [
+            {
+              "title": "Kotak Neo: L&T share price rises after Hyderabad Metro Rail exit removes ₹13,500 crore project debt exposure",
+              "url": "https://www.kotakneo.com/news/stocks/l-and-t-share-price-rises-after-hyderabad-metro-rail-exit-removes-13500-crore-project-debt-exposure/"
+            },
+            {
+              "title": "Deccan Herald: L&T exits Hyderabad Metro, Telangana government takes full control",
+              "url": "https://www.deccanherald.com/india/telangana/lt-exits-hyderabad-metro-telangana-government-takes-full-control-3744626"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Macro",
+          "title": "India's goods trade gap hits a record $49.6 billion in November",
+          "visual": {
+            "type": "bars",
+            "title": "India merchandise trade deficit, $ billion (ICRA via Upstox)",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "Nov 2025",
+                "value": 25.1,
+                "display": "$25.1B"
+              },
+              {
+                "label": "Oct 2026",
+                "value": 39.9,
+                "display": "$39.9B"
+              },
+              {
+                "label": "Nov 2026",
+                "value": 49.6,
+                "display": "$49.6B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Imports jumped 45.6%, led by crude up 90% and gold up 141%. Export growth slowed to 11.2%, a seven-month low.",
+          "why": "ICRA sees the current account deficit above 3% of GDP this quarter, adding pressure on the rupee and RBI.",
+          "say": "Ask: how much of our India cost base is priced in dollars, and is it hedged?",
+          "deeper": [
+            "ICRA says part of the import jump may be inventory rebuilding after the festive season. It raised its full-year current account deficit forecast to about 1.4% of GDP from 1%. Forex reserves stood at $698.6 billion on December 4, about $87 billion below September's record.",
+            "ICRA expects the rupee to trade between 92 and 94 per dollar in the near term unless oil rises sharply or portfolio inflows weaken. Caveat: the new EU deal will not change these flows until it takes effect, likely months away."
+          ],
+          "sources": [
+            {
+              "title": "Upstox: India's trade deficit hits record $49.6 bn in Nov; CAD may cross 3% of GDP in Q3, says ICRA",
+              "url": "https://upstox.com/news/business-news/latest-updates/india-s-trade-deficit-hits-record-49-6-bn-in-nov-cad-may-cross-3-of-gdp-in-q3-icra/article-205115/"
+            },
+            {
+              "title": "The Statesman: India's trade deficit widens to $49.6 billion in November",
+              "url": "https://www.thestatesman.com/business/indias-trade-deficit-widens-to-49-6-billion-in-november-1503674373.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Wednesday, 16 December",
+        "why": "Chip hopes lifted Wall Street. Europe and India fell on rate worries before Thursday's expected ECB and Bank of England hikes.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,666.70",
+            "change": -0.9
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,537.32",
+            "change": -1.09
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "58,033.11",
+            "change": -0.28
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "21,956.81",
+            "change": -0.77
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,622.14",
+            "change": -0.15
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,496.61",
+            "change": -1.02
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "24,823.37",
+            "change": -1.27
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "6,974.08",
+            "change": 1.17
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "23,448.50",
+            "change": 1.48
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "47,916.42",
+            "change": 0.43
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,640.08",
+            "change": -1.7,
+            "note": "Spot, intraday"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$86.18",
+            "change": 3.62,
+            "note": "Settle, Gulf alerts"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.11",
+            "change": 0.12,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/16/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+          },
+          {
+            "title": "Kotak Neo: Closing Bell, 16 December 2026",
+            "url": "https://www.kotakneo.com/news/market-news/closing-bell-16-december-2026-bears-take-control-of-d-street-as-bse-sensex-and-nifty-50-tumble-due-to-several-headwinds/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks, 16-12-26",
+            "url": "https://armenpress.am/en/article/1268506"
+          },
+          {
+            "title": "DPA via Yahoo Finance: Key European markets end lower as weak data, rate concerns hurt stocks",
+            "url": "https://finance.yahoo.com/economy/policy/articles/key-european-markets-end-lower-184831073.html"
+          },
+          {
+            "title": "Global Eye 24: Oil jumps more than 3% with Brent at $86.18",
+            "url": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
+          },
+          {
+            "title": "The Sen Times (PTI): Rupee sheds 12 paise to settle at 92.11 against US dollar",
+            "url": "https://thesentimes.com/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Trade creation and trade diversion",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Trade deals create trade, but can also divert it to costlier suppliers",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Tariffs drop",
+                "note": "Members cut duties for each other only."
+              },
+              {
+                "label": "Creation",
+                "note": "Cheaper partner goods replace dearer home output."
+              },
+              {
+                "label": "Diversion",
+                "note": "Buying shifts from a cheaper outsider to a partner.",
+                "hot": true
+              },
+              {
+                "label": "Net effect",
+                "note": "A gain only if creation outweighs diversion."
+              }
+            ]
+          },
+          "what": "A deal that cuts tariffs only for members creates new, cheaper trade. It can also pull purchases from efficient outsiders to less efficient members.",
+          "why": "Use it when a new trade deal changes your landed costs. A cheaper duty is not always a cheaper supplier.",
+          "say": "Re-run sourcing on full cost, not duty, for every input the India-EU deal touches.",
+          "deeper": [
+            "Economist Jacob Viner set out trade creation and trade diversion in The Customs Union Issue, published in 1950 by the Carnegie Endowment for International Peace. His point: a customs union or free trade deal is not automatically good. It helps when cheaper partner goods replace costly home production, and hurts when buyers switch from the cheapest world supplier to a partner only because of the duty break.",
+            "Caveat: the net effect depends on the size of the two forces, which differs product by product. Use it as a lens, not a verdict."
+          ],
+          "sources": [
+            {
+              "title": "Oxford University Press: Jacob Viner, The Customs Union Issue",
+              "url": "https://academic.oup.com/book/27442"
+            },
+            {
+              "title": "Wikipedia: Trade diversion",
+              "url": "https://en.wikipedia.org/wiki/Trade_diversion"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "India's tariff on EU wine falls from 150% to 20%",
+          "visual": {
+            "type": "bars",
+            "title": "Indian tariff on EU wine, % (European Commission via The Wire)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Before the deal",
+                "value": 150,
+                "display": "150%"
+              },
+              {
+                "label": "After the deal",
+                "value": 20,
+                "display": "20%",
+                "hot": true
+              }
+            ]
+          },
+          "what": "EU wine entering India drops from a 150% duty to 20%, spirits from 150% to 40%, and olive oil from 45% to zero.",
+          "why": "Suppliers without a similar deal keep their old duty, so buyers may switch on duty rather than underlying cost.",
+          "say": "Before we switch suppliers, compare prices before duty: is the saving real or just a tax break?",
+          "deeper": [
+            "The European Commission says the deal saves EU exporters up to 4 billion euros in duties a year. That is trade creation where EU goods replace dearer Indian output, and possible diversion where they displace cheaper goods from elsewhere. The logic runs the other way too: Indian leather and textiles lose EU duties of up to 17% and 12%.",
+            "Caveat: the cuts start only after ratification, and some are phased in. Whether diversion happens depends on each product's prices before duty."
+          ],
+          "sources": [
+            {
+              "title": "The Wire: India, EU sign free trade deal",
+              "url": "https://thewire.in/trade/india-eu-sign-free-trade-deal"
+            },
+            {
+              "title": "European Commission: EU-India trade agreement",
+              "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Data platforms: step 2 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 2 of 5",
+          "title": "Databricks: Spark computes, Delta keeps tables safe, Unity Catalog governs",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Cloud files",
+                "note": "Data sits in your own cloud storage."
+              },
+              {
+                "label": "Spark engine",
+                "note": "Processes large data across many machines."
+              },
+              {
+                "label": "Delta tables",
+                "note": "A log makes each change all-or-nothing.",
+                "hot": true
+              },
+              {
+                "label": "Unity Catalog",
+                "note": "Controls access, audit and lineage."
+              }
+            ]
+          },
+          "what": "Delta Lake writes a log beside your data files, so each change fully succeeds or fails. Old versions stay queryable, called time travel.",
+          "why": "Reliable tables let AI and reports share one copy of data, and auditors can see what changed and when.",
+          "say": "Ask your data team: who can see which tables, and can we roll back a bad load?",
+          "deeper": [
+            "A plain data lake can leave half-written files when a job fails. Delta Lake, described in a 2020 paper by Databricks engineers, adds ACID transactions, meaning each change is all-or-nothing, through a transaction log stored with the data. Unity Catalog sits above it and handles access control, auditing, lineage and discovery for data and AI assets.",
+            "Caveat: the docs used here are Databricks' own, so they describe its strengths. Next, step 3: how Snowflake separates storage, compute and sharing."
+          ],
+          "sources": [
+            {
+              "title": "Databricks docs: What are ACID guarantees on Databricks?",
+              "url": "https://docs.databricks.com/lakehouse/acid.html"
+            },
+            {
+              "title": "Databricks: How do Unity Catalog and Delta Lake work together to govern a lakehouse?",
+              "url": "https://answers.databricks.com/unity-catalog-delta-lake-work-together-govern-lakehouse"
+            },
+            {
+              "title": "Delta Lake paper (VLDB 2020): High-performance ACID table storage over cloud object stores",
+              "url": "https://www.cs.cmu.edu/~15721-f24/papers/Delta_Lake.pdf"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Databricks and Snowflake data platforms",
+        "step": 2,
+        "total": 5,
+        "plan": [
+          "Warehouse, lake, lakehouse",
+          "Databricks: Spark, Delta and governance",
+          "Snowflake: storage, compute, sharing",
+          "AI features and agents on each",
+          "Choosing and controlling cost"
+        ],
+        "next": "Salesforce and ServiceNow agent platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "ZTE, 2018: a US export ban halted it",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "ZTE, 2018: a US export ban led to a $1 billion loss",
+          "visual": {
+            "type": "bars",
+            "title": "ZTE operating revenue, RMB billion (ZTE; Telecompaper)",
+            "items": [
+              {
+                "label": "2017",
+                "value": 108.8,
+                "display": "108.8"
+              },
+              {
+                "label": "2018",
+                "value": 85.51,
+                "display": "85.5",
+                "hot": true
+              }
+            ]
+          },
+          "what": "In April 2018 the US barred exports to ZTE after it broke a sanctions settlement. ZTE suspended major operations for months.",
+          "why": "To lift the ban ZTE paid a $1 billion penalty, put $400 million in escrow and replaced its board.",
+          "say": "Map which suppliers' governments could cut us off, and what we would do on day one.",
+          "deeper": [
+            "The ban followed ZTE's 2017 settlement over shipping US-origin equipment to Iran and North Korea; Commerce found ZTE had rewarded, not disciplined, staff involved. The ban was lifted on July 13, 2018. ZTE reported a 2018 net loss of RMB 6.98 billion, about $1 billion, as revenue fell to RMB 85.51 billion from 108.8 billion.",
+            "Caveat: the loss includes the penalty itself, not only lost sales, and ZTE guided to a profit for early 2019. The Trump-Xi chip talk shows export access still turns on politics."
+          ],
+          "sources": [
+            {
+              "title": "US Commerce Department: Commerce lifts ban after ZTE deposits final tranche of $1.4 billion penalty",
+              "url": "https://2017-2021.commerce.gov/news/press-releases/2018/07/commerce-department-lifts-ban-after-zte-deposits-final-tranche-14.html"
+            },
+            {
+              "title": "ZTE: ZTE ramps up investment in 5G R&D with a forecast of RMB 0.8-1.2 billion in Q1 2019 profit",
+              "url": "https://www.zte.com.cn/global/about/news/20190327e1.html"
+            },
+            {
+              "title": "Telecompaper: ZTE confirms FY loss of CNY 7 billion",
+              "url": "https://www.telecompaper.com/news/zte-confirms-fy-loss-of-cny-7-billion-sees-return-to-profit-in-q1--1286393"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Rodrik, 2011: The Globalization Paradox",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 2011",
+          "title": "Rodrik: The Globalization Paradox",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Democracy"
+              },
+              {
+                "label": "National sovereignty"
+              },
+              {
+                "label": "Deep integration",
+                "hot": true
+              }
+            ]
+          },
+          "what": "A country cannot fully have deep global economic integration, national sovereignty and democracy at once. It must pick two of the three.",
+          "why": "It explains why trade deals take decades and carve out farms and arbitration. Politics sets the limit.",
+          "say": "Every trade deal swaps some sovereignty for access; the question is which part we give up.",
+          "deeper": [
+            "Dani Rodrik, Harvard economist, 2011. He argues for smart globalization rather than maximum globalization. The India-EU deal fits the pattern: both sides shielded farm goods, and the investment pact stalled over tax and arbitration.",
+            "Caveat: a later NBER test across 139 countries found the trade-off looked clearer for developing countries than for rich ones."
+          ],
+          "sources": [
+            {
+              "title": "Harvard Kennedy School: The Globalization Paradox",
+              "url": "https://www.hks.harvard.edu/publications/globalization-paradox"
+            },
+            {
+              "title": "NBER: The Political-Economy Trilemma",
+              "url": "https://www.nber.org/papers/w26905"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Tariff-rate quota",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Tariff-rate quota",
+          "visual": {
+            "type": "stat",
+            "value": "250,000",
+            "label": "EU cars a year India will let in at a tariff falling to 10%"
+          },
+          "what": "A set volume of a good enters at a low or zero tariff. Imports above that volume pay the higher, normal rate.",
+          "why": "It lets a country open a sensitive market a little. India used one for EU cars in Wednesday's deal.",
+          "say": "The 10% car tariff is a tariff-rate quota, so imports above 250,000 still pay more.",
+          "deeper": [
+            "The WTO glossary defines a tariff quota as a set amount of a good allowed in at a reduced or zero tariff. The higher rate beyond it is called the out-of-quota tariff. Under the India-EU deal, tariffs on European cars fall gradually from 110% to 10% within an annual quota of 250,000 vehicles.",
+            "Caveat: how quota slots are shared out, first come or by licence, decides who benefits."
+          ],
+          "sources": [
+            {
+              "title": "WTO glossary: Tariff quota",
+              "url": "https://tao.wto.org/site/glossary/en/TARIFF_QUOTA.htm"
+            },
+            {
+              "title": "The Wire: India, EU sign free trade deal",
+              "url": "https://thewire.in/trade/india-eu-sign-free-trade-deal"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which EU purchases or sales does the India-EU deal change for us, and are we sourcing on real cost or just duty?",
+        "context": "India and the EU signed their trade deal on Wednesday, cutting many tariffs to zero. Lower duties can shift buying to partners that are not the cheapest suppliers."
+      }
+    }
+  ]
+}
