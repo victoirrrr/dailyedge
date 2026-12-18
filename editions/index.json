@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "editions": [
+    {"date": "2026-12-18", "label": "Friday, 18 December 2026", "lead": "Lutnick faces Senate anger over Nvidia chip smuggling; Nvidia stock jumps 12%"},
     {"date": "2026-12-17", "label": "Thursday, 17 December 2026", "lead": "Apple commits $8.5 billion to US-made Micron memory chips"},
     {"date": "2026-12-16", "label": "Wednesday, 16 December 2026", "lead": "S&P 500 and Dow post their lowest closes since April"},
     {"date": "2026-12-15", "label": "Tuesday, 15 December 2026", "lead": "Oracle's cloud sales jump 80%, but it burned $24.4 billion of cash"},

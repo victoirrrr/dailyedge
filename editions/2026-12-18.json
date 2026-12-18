@@ -1,0 +1,702 @@
+{
+  "v": 4,
+  "date": "2026-12-18",
+  "label": "Friday, 18 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Technology",
+          "title": "Lutnick faces Senate anger over Nvidia chip smuggling; Nvidia stock jumps 12%",
+          "visual": {
+            "type": "stat",
+            "value": "+12%",
+            "label": "Nvidia share gain on Thursday as Commerce chief defended US export controls"
+          },
+          "what": "Senators grilled Commerce Secretary Howard Lutnick on why a Nvidia customer, Megaspeed, stayed off the export blacklist for months. Nvidia shares ended about 12% higher.",
+          "why": "Chip export rules now carry political and legal risk. Lutnick says a chip-tracking requirement is in the works.",
+          "say": "If chips need tracking, ask: which of our suppliers or cloud partners would a new rule touch?",
+          "deeper": [
+            "Megaspeed, a Singapore-based firm, bought billions of dollars of advanced Nvidia AI chips. Reuters reports US officials had been investigating it for diverting chips to China as early as 2024, yet Commerce added it to the barred list only last month. Lutnick told the Senate Banking Committee that Treasury Secretary Scott Bessent leads China export policy, while Bessent has blamed Lutnick for the delay.",
+            "Lutnick said a Chinese executive tied to Megaspeed could be indicted soon, but Attorney General Todd Blanche said he had not authorized that. Megaspeed says its business is lawful, and Beijing denies the executive has intelligence links. Watch for a tracking rule and for Senate requests to hear from Nvidia's board."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+              "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/"
+            },
+            {
+              "title": "Reuters: Lutnick says chip-tracking requirement in the works",
+              "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "tag": "Banks",
+          "title": "US bank stocks suffer their worst rout in decades",
+          "visual": {
+            "type": "stat",
+            "value": ">20%",
+            "label": "Fall from record highs for big US banks such as JPMorgan and Goldman"
+          },
+          "what": "Big US banks are down over 20% from highs after their longest losing streak in decades. Profit growth may slow from 17.7% to 7.5%.",
+          "why": "A flatter yield curve squeezes margins, and an AI-led slowdown in dealmaking would hit fee income.",
+          "say": "Ask our banks: how exposed are you to slowing AI-linked deals, and how will you price our credit?",
+          "deeper": [
+            "Reuters reports two big bank funds, KRE and KBE, fell 12 sessions in a row through Tuesday, a first since they launched. The gap between 2-year and 10-year Treasury yields is the flattest in two years, which can squeeze lending margins. LSEG expects earnings of S&P 500 financial companies to rise 7.5% in 2027, down from 17.7% in 2026. Global M&A fell 41% in the third quarter from the second, and Jefferies cut the US financial sector to market weight.",
+            "Caveat: US unemployment is low and growth steady, so for now this is a margin and sentiment story."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: US bank stocks endure worst rout in decades as pitfalls multiply",
+              "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "tag": "Geopolitics",
+          "title": "Iran tanker attacks push Brent up 4% to $89.66",
+          "visual": {
+            "type": "stat",
+            "value": "$89.66",
+            "label": "Brent settle on Thursday, up 4.04% after tanker attacks"
+          },
+          "what": "Iran hit at least eight oil tankers in one day, sources told Reuters. Brent settled up 4.04% at $89.66, WTI at $81.51.",
+          "why": "Higher oil feeds the inflation behind rate hikes in the US, Europe and Japan, and raises India's import bill.",
+          "say": "Ask finance: what does Brent at $90 for a quarter do to our freight, fuel and rupee costs?",
+          "deeper": [
+            "Oil had fallen roughly a quarter since the end of October as Gulf exports recovered and banks warned of a glut. Brent rose on Thursday after the attacks and signs the selloff was overdone. Bloomberg counted five reports of tanker attacks in the Middle East on Thursday, the most since the Iran war began at the end of February.",
+            "The Bank of Japan is set to lift rates to 1.5%, a 31-year high, and Reuters lists energy costs from the Iran war among its inflation worries. Watch Brent against $90 and any move that restores shipping confidence."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+            },
+            {
+              "title": "Reuters: Iran hits at least eight oil tankers in a day, sources say",
+              "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+            },
+            {
+              "title": "Reuters: Bank of Japan to raise rates to 31-year high, signal more hikes",
+              "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Enterprise AI",
+          "title": "Copilot added 5 million subscribers last quarter, down from 13 million",
+          "visual": {
+            "type": "bars",
+            "title": "Net new Microsoft 365 Copilot subscribers, millions (The Information via Reuters)",
+            "unit": "M",
+            "items": [
+              {
+                "label": "June quarter",
+                "value": 13,
+                "display": "13M"
+              },
+              {
+                "label": "September quarter",
+                "value": 5,
+                "display": "5M",
+                "hot": true
+              }
+            ]
+          },
+          "what": "About 38 million subscribers by September, up 15% on June, The Information reports. Microsoft skipped the figure in its October results.",
+          "why": "Big discounts, reportedly $1 a user against $30 list, can hide weak demand. Seats bought are not seats used.",
+          "say": "Ask your AI vendor for active use per seat, not seats sold, before you renew.",
+          "deeper": [
+            "The Information, citing two people with knowledge of the figures, says Microsoft added about 5 million Microsoft 365 Copilot subscribers in the September quarter, against about 13 million in the June quarter, taking the base to about 38 million from 33 million. It says CFO Amy Hood privately blamed the sales organization, and that large customers were offered Copilot at about $1 per user per month versus the usual $30.",
+            "Microsoft did not immediately respond to Reuters. Caveat: this is a secondhand report of unpublished numbers, so treat it as a signal, not a fact. The buyer's lesson is to track usage and value, not licences."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+              "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Armani sells 12% to L'Oreal and EssilorLuxottica to lock in licences",
+          "visual": {
+            "type": "stat",
+            "value": "€5.3B",
+            "label": "Reported valuation of Armani, low end of a €5B to €7B range"
+          },
+          "what": "The Armani foundation sold 10% to L'Oreal and 2% to EssilorLuxottica; heirs take 3%. Sources put the 15% price near €800 million.",
+          "why": "Licences are the most profitable part, an analyst says. L'Oreal's runs to 2050 and made over €1.3 billion of sales in 2025.",
+          "say": "Which partners hold our most profitable rights, and would a small equity stake lock them in?",
+          "deeper": [
+            "Giorgio Armani died in September 2025. His will set an initial 15% stake sale, naming L'Oreal and EssilorLuxottica as preferred bidders alongside LVMH, which dropped out. The foundation gave no price; three sources told Reuters the buyers will pay about €800 million for the 15%, valuing the group near €5.3 billion. L'Oreal gets one board seat, and EssilorLuxottica said the two groups extended their partnership to the end of 2042 from 2037.",
+            "Caveat: the price comes from unnamed sources, and the luxury downturn weighed on it. Watch whether other founder-led brands trade stakes for licence security."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Fulfilling founder's wishes, Armani agrees to sell stakes to L'Oreal and EssilorLuxottica",
+              "url": "https://www.reuters.com/business/retail-consumer/giorgio-armani-sells-10-stake-loreal-2-essilorluxottica-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "IT stocks slide on H-1B and Fed fears; GCCs keep growing",
+          "visual": {
+            "type": "stat",
+            "value": "-2.10%",
+            "label": "Nifty IT index fall on Thursday, 17 December"
+          },
+          "what": "Nifty IT fell 2.10% on Fed-hike and H-1B wage-rule fears. Everest Group sees 800 new GCCs and 1 million jobs by 2030.",
+          "why": "Higher US onsite wages favour offshore work. Whether that work goes to captives or outsourcers decides who wins.",
+          "say": "Should our offshore plan shift more work to our own centre, or to partners, given US wage rules?",
+          "deeper": [
+            "Indian IT shares have fallen as the US Federal Reserve raised rates to 4% to 4.25% and projected two more hikes in 2027, which could slow US technology budgets. Revised H-1B prevailing-wage rules lift minimum pay benchmarks at all four skill levels, raising the cost of staff placed onsite in the US.",
+            "Separately, Everest Group says India will add about 800 global capability centres and about 1 million jobs by 2030. Caveat: consultant forecasts vary, and the share-price moves also reflect valuations after a rally."
+          ],
+          "sources": [
+            {
+              "title": "Kotak Neo: Closing Bell, 17 December 2026",
+              "url": "https://www.kotakneo.com/news/market-news/closing-bell-17-december-2026-benchmarks-pare-early-losses-significantly-finish-the-session-mixed/"
+            },
+            {
+              "title": "Kotak Neo: Why IT stocks are falling today",
+              "url": "https://www.kotakneo.com/news/stocks/why-it-stocks-are-falling-today/"
+            },
+            {
+              "title": "Reuters: India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
+              "url": "https://www.reuters.com/world/india/india-add-800-tech-centres-1-million-jobs-by-2030-everest-group-says-2026-12-02/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Thursday, 17 December",
+        "why": "Chip stocks lifted Wall Street to its second-best day of the year. Oil jumped 4% on Iran tanker attacks.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,660.25",
+            "change": -0.03
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,586.55",
+            "change": 0.06
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "59,765.96",
+            "change": 2.99
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "21,872.67",
+            "change": -0.38
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,616.04",
+            "change": -0.17
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,584.16",
+            "change": 0.83
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,172.39",
+            "change": 1.41
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,196.60",
+            "change": 3.19
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,420.18",
+            "change": 4.14
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "48,973.79",
+            "change": 2.21
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,693.84",
+            "change": 1.02,
+            "note": "Spot, daily close"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$89.66",
+            "change": 4.04,
+            "note": "Settle, tanker attacks"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.29",
+            "change": 0.2,
+            "note": "Rupee weaker"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via KARE 11: How major US stock indexes fared Thursday 12/17/2026",
+            "url": "https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-thursday-12172026/616-6d313a50-9fd3-44b6-a984-fae005abe3c9"
+          },
+          {
+            "title": "Kotak Neo: Closing Bell, 17 December 2026",
+            "url": "https://www.kotakneo.com/news/market-news/closing-bell-17-december-2026-benchmarks-pare-early-losses-significantly-finish-the-session-mixed/"
+          },
+          {
+            "title": "Kalkine: Asian shares, Nikkei rises 3% and Taiex gains 3.8%",
+            "url": "https://kalkine.com.au/news/general-news/how-are-asian-shares-bouncing-back-as-japans-nikkei-rises-3-and-taiwans-taiex-gains-38"
+          },
+          {
+            "title": "MLQ: European stocks close up 1.2% as chipmakers rally and the ECB hikes",
+            "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+          },
+          {
+            "title": "Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+            "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+          },
+          {
+            "title": "Economic Times: Rupee edges down, volatility expectations dampen",
+            "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Crossing the chasm",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Crossing the chasm: early adopters are not the mainstream market",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Early adopters",
+                "note": "Visionaries buy on promise."
+              },
+              {
+                "label": "The chasm",
+                "note": "Pragmatists wait for proof and references.",
+                "hot": true
+              },
+              {
+                "label": "Early majority",
+                "note": "Buys a complete, proven solution."
+              },
+              {
+                "label": "Mainstream",
+                "note": "Scale follows word of mouth."
+              }
+            ]
+          },
+          "what": "New tech wins visionaries first. Mainstream buyers want proven, whole solutions, so growth often stalls in the gap between the two groups.",
+          "why": "Use it when pilots go well but rollout stalls. The fix is one sharp use case, not more features.",
+          "say": "Name the one use case where a pragmatist team would adopt this without us pushing.",
+          "deeper": [
+            "Geoffrey Moore set out the idea in Crossing the Chasm (1991, revised 1999 and 2014), adapting Everett Rogers' diffusion of innovations theory. Moore argues visionaries and pragmatists want different things, so what won early adopters will not win the mainstream. He says crossing needs a compelling use case, a whole product that nails it, and a word-of-mouth community.",
+            "Caveat: it is a marketing model drawn from high-tech cases, not a measured law, so test it against your own adoption data."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: Crossing the Chasm",
+              "url": "https://en.wikipedia.org/wiki/Crossing_the_Chasm"
+            },
+            {
+              "title": "Wikipedia: Diffusion of innovations",
+              "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Only about 16% of adopters are innovators or early adopters",
+          "visual": {
+            "type": "bars",
+            "title": "Rogers adopter groups, % of adopters (laggards, 16%, not shown)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Innovators",
+                "value": 2.5,
+                "display": "2.5%"
+              },
+              {
+                "label": "Early adopters",
+                "value": 13.5,
+                "display": "13.5%"
+              },
+              {
+                "label": "Early majority",
+                "value": 34,
+                "display": "34%",
+                "hot": true
+              },
+              {
+                "label": "Late majority",
+                "value": 34,
+                "display": "34%"
+              }
+            ]
+          },
+          "what": "In Rogers' model, innovators are 2.5% and early adopters 13.5%. The early majority, 34%, is the prize beyond the chasm.",
+          "why": "One reading of Copilot's slowdown: enthusiasts bought, and pragmatists now want proof of value.",
+          "say": "Is our AI pilot a hit with enthusiasts only? Show me use among the sceptical middle.",
+          "deeper": [
+            "Everett Rogers described five adopter groups in Diffusion of Innovations, first published in 1962: innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34% and laggards 16%. Moore's chasm sits between early adopters and the early majority.",
+            "Today's news fits as a hypothesis, not proof: The Information reports Microsoft 365 Copilot added about 5 million subscribers in the September quarter against 13 million in June. The report rests on unnamed sources and Microsoft has not commented."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: Diffusion of innovations",
+              "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations"
+            },
+            {
+              "title": "Reuters: Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+              "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Data platforms: step 3 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 3 of 5",
+          "title": "Snowflake separates storage from compute and shares data live",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Cloud storage",
+                "note": "One central copy of the data."
+              },
+              {
+                "label": "Virtual warehouses",
+                "note": "Independent compute clusters, no contention.",
+                "hot": true
+              },
+              {
+                "label": "Cloud services",
+                "note": "Security, metadata and query planning."
+              },
+              {
+                "label": "Secure sharing",
+                "note": "Other accounts query shared data."
+              }
+            ]
+          },
+          "what": "Data sits in one central store. Separate virtual warehouses run queries, so one team's heavy job does not slow another's.",
+          "why": "Teams can size compute per workload, and share governed data with partners without keeping copies in sync.",
+          "say": "Ask: which workloads need their own warehouse, and who may share data outside the company?",
+          "deeper": [
+            "Snowflake's documentation describes a hybrid of shared-disk and shared-nothing designs. A central data repository serves all compute nodes, while queries run on massively parallel clusters called virtual warehouses. A cloud services layer handles security, metadata and query planning. Secure Data Sharing lets an account share selected objects with other Snowflake accounts, and Cortex AI functions run large language models on stored data.",
+            "Caveat: these are the vendor's own descriptions, and cost depends on how warehouses are sized and left running. Next step covers AI features and agents on each platform."
+          ],
+          "sources": [
+            {
+              "title": "Snowflake Documentation: Key concepts and architecture",
+              "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Databricks and Snowflake data platforms",
+        "step": 3,
+        "total": 5,
+        "plan": [
+          "Warehouse, lake, lakehouse",
+          "Databricks: Spark, Delta and governance",
+          "Snowflake: storage, compute, sharing",
+          "AI features and agents on each",
+          "Choosing and controlling cost"
+        ],
+        "next": "Salesforce and ServiceNow agent platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Nvidia, 2025: H20 export licence hit sales",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Nvidia took a $4.5 billion hit when H20 exports needed licences",
+          "visual": {
+            "type": "bars",
+            "title": "Nvidia H20, $ billion (Nvidia first-quarter fiscal 2026 release)",
+            "unit": "$B",
+            "items": [
+              {
+                "label": "Q1 H20 sales",
+                "value": 4.6,
+                "display": "$4.6B"
+              },
+              {
+                "label": "Q1 charge",
+                "value": 4.5,
+                "display": "$4.5B"
+              },
+              {
+                "label": "Next-quarter loss",
+                "value": 8.0,
+                "display": "$8.0B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "On 9 April 2025 the US required licences for H20 chip exports to China. Nvidia booked a $4.5 billion charge on stock and orders.",
+          "why": "H20 sales were $4.6 billion that quarter. Nvidia guided to about $8 billion less H20 revenue in the next.",
+          "say": "One government notice can erase a product line. Map which of our revenue lines depend on a licence.",
+          "deeper": [
+            "Nvidia disclosed the licence requirement in its first-quarter fiscal 2026 results. Gross margin was 60.5% on a GAAP basis, or 71.3% excluding the charge. Its outlook of $45.0 billion in revenue, plus or minus 2%, already assumed about $8.0 billion of lost H20 revenue.",
+            "This ties to today's Senate hearing: export rules are a board-level revenue risk, and tracking requirements may add compliance cost. Caveat: this is Nvidia's own report, and later licensing changes are not covered here."
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA Newsroom: NVIDIA Announces Financial Results for First Quarter Fiscal 2026",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Diamond and Dybvig, 1983: Bank Runs and Liquidity",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 1983",
+          "title": "Healthy banks can fail when depositors expect a run",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Long loans"
+              },
+              {
+                "label": "Daily deposits"
+              },
+              {
+                "label": "Run fear",
+                "hot": true
+              },
+              {
+                "label": "Bank fails"
+              }
+            ]
+          },
+          "what": "Banks turn daily deposits into long loans. If depositors expect others to withdraw, each rushes first, and the run becomes self-fulfilling.",
+          "why": "It explains why deposit insurance works, and why confidence, not just balance sheets, decides bank stability.",
+          "say": "A bank can be sound and still fall if everyone expects everyone else to leave.",
+          "deeper": [
+            "Douglas Diamond and Philip Dybvig published the paper in the Journal of Political Economy in 1983. It shows that an institution with long-maturity assets and short-maturity liabilities can be unstable, and argues deposit insurance can prevent runs. Diamond and Dybvig shared the 2022 Nobel Prize in Economics with Ben Bernanke.",
+            "Link to today: US bank shares are falling on margin and deal worries, a different risk from a run. Caveat: insurance can encourage looser lending, known as moral hazard."
+          ],
+          "sources": [
+            {
+              "title": "JSTOR: Diamond and Dybvig, Bank Runs, Deposit Insurance, and Liquidity",
+              "url": "https://www.jstor.org/stable/1837095"
+            },
+            {
+              "title": "Wikipedia: Diamond-Dybvig model",
+              "url": "https://en.wikipedia.org/wiki/Diamond%E2%80%93Dybvig_model"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Take-or-pay contract",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Take-or-pay contract",
+          "visual": {
+            "type": "stat",
+            "value": "$68B",
+            "label": "Micron's forecast quarterly revenue, with multi-year take-or-pay deals now common"
+          },
+          "what": "A buyer agrees to pay for a set volume whether or not it uses it. The seller gets steady revenue.",
+          "why": "Memory buyers now lock in supply this way, some with minimum prices, which an analyst says could steady Micron's earnings.",
+          "say": "Our supply deal is take-or-pay, so we owe the volume even if demand falls.",
+          "deeper": [
+            "In a take-or-pay contract the buyer pays for a minimum quantity whether or not it takes delivery. For the seller it fixes revenue; for the buyer it secures supply but moves demand risk onto the buyer. Reuters reports Micron is sold out of high-bandwidth memory for 2027 with pricing and volumes finalized, and customers are paying deposits upfront.",
+            "Caveat: analysts expect the gap between memory supply and demand to narrow by 2028, after past memory booms ended in oversupply, and a take-or-pay buyer carries that risk."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: Micron flags pressure on chip demand from export controls, China weakness",
+              "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "builder",
+      "group": "Build",
+      "title": "Builder edition",
+      "sub": "Fridays only. What sells, distribution, gaps",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Builder: market gap",
+          "title": "AI apps earn more per payer but churn faster: build for habit",
+          "visual": {
+            "type": "bars",
+            "title": "Annual plans still active after one year, % (RevenueCat, 3,519 AI apps)",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Low retention",
+                "value": 8.2,
+                "display": "8.2%"
+              },
+              {
+                "label": "Mid retention",
+                "value": 16.5,
+                "display": "16.5%"
+              },
+              {
+                "label": "High retention",
+                "value": 30.7,
+                "display": "30.7%",
+                "hot": true
+              }
+            ]
+          },
+          "what": "AI apps earn 41% more per payer in year one ($30.16 vs $21.37), but churn about 30% faster. Habit use cases keep subscribers.",
+          "why": "Utilities and Education AI apps lean toward high retention; Photo, Video and Entertainment lean low. Habit beats novelty.",
+          "say": "Pick one daily-habit use case, add a 7-day trial and an annual plan, and track first renewal.",
+          "deeper": [
+            "RevenueCat studied 3,519 AI-powered subscription apps. High-retention apps keep 13.9% of paid subscriptions after a year at the median, against 5.3% for mid and 1.4% for low. The gap builds at the first renewal: on monthly plans 57.9% renew at high-retention apps against 30.2% at low. Apps launched in 2024 or later are more common in the low group, while 7-day trials and freemium are more common among high retainers.",
+            "Caveat: RevenueCat calls these patterns, not proof of cause, and it sells subscription tooling. Sensor Tower separately estimates Meta's Muse agent reached 35.2 million downloads but only $3.1 million of net in-app revenue."
+          ],
+          "sources": [
+            {
+              "title": "RevenueCat: We studied 3,500+ AI-powered apps to see why some retain users better",
+              "url": "https://www.revenuecat.com/blog/growth/ai-app-retention-study"
+            },
+            {
+              "title": "PPC Land: Meta's Muse leans on paid ads for 64% of downloads as growth slows",
+              "url": "https://ppc.land/metas-muse-leans-on-paid-ads-for-64-of-downloads-as-growth-slows/"
+            }
+          ],
+          "whatLabel": "What the data says",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it this week"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our AI tools do we use mainly because they were discounted, and which would we still pay full price for?",
+        "context": "The Information reports Microsoft offered Copilot at about $1 a user a month against $30 list, and growth slowed. Discounts can hide weak demand."
+      }
+    }
+  ]
+}
