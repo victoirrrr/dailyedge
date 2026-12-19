@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-18",
+  "latest": "2026-12-19",
   "editions": [
+    {"date": "2026-12-19", "label": "Saturday, 19 December 2026", "lead": "S&P 500 has its best three days since April 2025"},
     {"date": "2026-12-18", "label": "Friday, 18 December 2026", "lead": "Lutnick faces Senate anger over Nvidia chip smuggling; Nvidia stock jumps 12%"},
     {"date": "2026-12-17", "label": "Thursday, 17 December 2026", "lead": "Apple commits $8.5 billion to US-made Micron memory chips"},
     {"date": "2026-12-16", "label": "Wednesday, 16 December 2026", "lead": "S&P 500 and Dow post their lowest closes since April"},

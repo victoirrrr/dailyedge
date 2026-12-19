@@ -1,0 +1,649 @@
+{
+  "v": 4,
+  "date": "2026-12-19",
+  "label": "Saturday, 19 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Markets",
+          "title": "S&P 500 has its best three days since April 2025",
+          "visual": {
+            "type": "stat",
+            "value": "3.3%",
+            "label": "S&P 500 gain for the week to Friday 18 December"
+          },
+          "what": "The S&P 500 rose 1.5% to 7,301.33 on Friday. It is still 6.6% below its record, after falling nearly 12% below it earlier this week.",
+          "why": "A sharp rebound after a near 12% slide shows how fast sentiment on AI spending can flip.",
+          "say": "Ask: is our plan sound if AI-linked share prices swing 10% in a week?",
+          "deeper": [
+            "AP reports the Dow rose 1.2% to 49,574.63 and the Nasdaq rose 1.9% to 24,888.18. For the week the Nasdaq gained 5.5% and the S&P 500 3.3%. The S&P 500 is up 6.7% for 2026.",
+            "Caveat: the rally was not uniform. Micron and Nike fell on results, and one analyst quoted by Alliance News said there is a lot of uncertainty going into the Christmas break. One strong week is not a trend."
+          ],
+          "sources": [
+            {
+              "title": "AP via Yahoo Finance: How major US stock indexes fared Friday 12/18/2026",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+            },
+            {
+              "title": "Alliance News via Morningstar: London market close, FTSE 100 joins global stocks in end of week rally",
+              "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797613697167747400/london-market-close-ftse-100-joins-global-stocks-in-end-of-week-rally"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "Micron slides about 9% as guidance trails the boldest hopes",
+          "visual": {
+            "type": "stat",
+            "value": "-8.7%",
+            "label": "Micron share move at the London close on Friday 18 December"
+          },
+          "what": "Micron's quarter was solid, but its revenue guidance missed the most bullish hopes. Shares were down 8.7% by the London close.",
+          "why": "Memory chips are a key input to AI servers, so chip guidance shapes AI build costs and timing.",
+          "say": "Ask: how exposed is our AI roadmap to memory and chip price swings?",
+          "deeper": [
+            "AFP quotes Deutsche Bank's Jim Reid saying US futures were subdued after another solid quarter, with guidance short of the most bullish expectations. Micron's move came even as reports of new AI investment by Samsung, Anthropic, Nvidia and Apple soothed fears that the boom was over.",
+            "Caveat: the 8.7% figure is an intraday level from Alliance News at the London close, not the final US close. Long-running worries about returns on AI spending remain."
+          ],
+          "sources": [
+            {
+              "title": "AFP: Stocks rise after AI rally fires up Wall Street",
+              "url": "https://www.afp.com/en/stocks-rise-after-ai-rally-fires-wall-street"
+            },
+            {
+              "title": "Alliance News via Morningstar: London market close, FTSE 100 joins global stocks in end of week rally",
+              "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797613697167747400/london-market-close-ftse-100-joins-global-stocks-in-end-of-week-rally"
+            }
+          ]
+        },
+        {
+          "tag": "Policy",
+          "title": "Bank of Japan lifts rates to 1.5%, a 31-year high",
+          "visual": {
+            "type": "stat",
+            "value": "1.5%",
+            "label": "Bank of Japan policy rate after a 25 basis point rise on 18 December"
+          },
+          "what": "The BOJ raised its rate 25 basis points to 1.5% in a 7-2 vote. It acted to stop inflation overshooting its 2% target.",
+          "why": "Japan's cheap money is getting dearer. Yet the yen weakened on the day, to about 161.6 per dollar.",
+          "say": "Ask: which of our costs or cash flows depend on cheap yen borrowing?",
+          "deeper": [
+            "Reuters says board members Toichiro Asada and Ayano Sato dissented and wanted rates held. Alliance News reports it is the third hike of 2026, after rises in June and September. Tokyo's Nikkei 225 still closed up 1.2% at 60,482.35, per AFP.",
+            "Caveat: a Citigroup analyst quoted by Alliance expects further hikes in March and July and a 2% peak. That is one bank's view, not policy."
+          ],
+          "sources": [
+            {
+              "title": "Reuters: BOJ raises interest rates to 31-year high",
+              "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+            },
+            {
+              "title": "Alliance News via Morningstar: London market close, FTSE 100 joins global stocks in end of week rally",
+              "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797613697167747400/london-market-close-ftse-100-joins-global-stocks-in-end-of-week-rally"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI economics",
+          "title": "Anthropic seeks about $17 billion in loans to buy Nvidia chips",
+          "visual": {
+            "type": "stat",
+            "value": "$17B",
+            "label": "Chip financing Anthropic is reportedly seeking from Goldman Sachs, Apollo and Blackstone"
+          },
+          "what": "Goldman Sachs, Apollo and Blackstone are reportedly in talks to lend about $17 billion, under Nvidia's $500 billion platform. A deal is likely next year.",
+          "why": "AI capacity is being bought on credit. Value depends on usage covering the loan, a governance question for any buyer.",
+          "say": "Ask: which AI commitments do we carry, and what covers them if usage lags?",
+          "deeper": [
+            "Quartz, citing Reuters, says the money would flow through a financing platform Nvidia designed to bring in more than $500 billion of outside funding for AI infrastructure on its hardware. Another report says Nvidia bought about $10 billion of Anthropic shares last month. Terms are not final.",
+            "Disclosure: this digest is drafted with an AI assistant made by Anthropic, so read the story with that in mind. Caveat: these are reported talks, and Anthropic has not confirmed them."
+          ],
+          "sources": [
+            {
+              "title": "Quartz: Anthropic is in talks to raise $17 billion for Nvidia chips, according to Reuters",
+              "url": "https://qz.com/anthropic-talks-raise-17-billion-nvidia-chips-121726"
+            },
+            {
+              "title": "Reuters: Goldman, Apollo in talks on Anthropic's $17 billion chip financing, Bloomberg News reports",
+              "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+            },
+            {
+              "title": "AFP: Stocks rise after AI rally fires up Wall Street",
+              "url": "https://www.afp.com/en/stocks-rise-after-ai-rally-fires-wall-street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "MTU weighs a rival bid for Melrose, already courted at £8.8 billion",
+          "visual": {
+            "type": "stat",
+            "value": "£8.8B",
+            "label": "Advent and Bain Capital possible offer for Melrose, owner of GKN Aerospace"
+          },
+          "what": "Advent and Bain Capital proposed about £8.8 billion for Melrose. MTU Aero Engines now says it is weighing a rival offer.",
+          "why": "The board must choose between private equity cash and a strategic buyer's price and fit.",
+          "say": "Ask: would we prefer a cash buyer, or one that brings synergies and more risk?",
+          "deeper": [
+            "FlightGlobal says Melrose's board said on 9 December it was minded to recommend an Advent and Bain offer. Alliance News reports MTU has until 15 January to make a firm bid. On Friday Melrose rose 2.1% in London and MTU fell 8.2% in Frankfurt.",
+            "Caveat: Melrose said it had received no specific proposal from MTU, and the Advent and Bain approach is still only a possible offer. Neither deal is agreed."
+          ],
+          "sources": [
+            {
+              "title": "Bloomberg: MTU Weighs Rival Offer for UK Aerospace Group Melrose",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-18/mtu-weighs-rival-offer-for-uk-aerospace-group-melrose"
+            },
+            {
+              "title": "FlightGlobal: MTU weighs up bid for GKN Aerospace parent Melrose",
+              "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/"
+            },
+            {
+              "title": "Alliance News via Morningstar: London market close, FTSE 100 joins global stocks in end of week rally",
+              "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797613697167747400/london-market-close-ftse-100-joins-global-stocks-in-end-of-week-rally"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Macro watch",
+          "title": "India's reserves rise $3.45 billion; rupee slips a third day",
+          "visual": {
+            "type": "stat",
+            "value": "$702B",
+            "label": "India's foreign exchange reserves in the week ended 11 December, up $3.45 billion"
+          },
+          "what": "Reserves rose $3.45 billion to $702.04 billion, ending a four-week fall. The rupee still fell for a third day, to about 92.35.",
+          "why": "Reserves give the RBI room to smooth rupee swings, which touch import bills and India cost plans.",
+          "say": "Ask: what rupee level does our India cost plan assume, and how is it hedged?",
+          "deeper": [
+            "On Friday the Nifty 50 closed at 25,728.55, up 0.27%, and the Sensex at 83,654.40, up 0.08%, per Moneycontrol. For the week the Nifty fell 0.75%. Brent crude settled near $90 a barrel.",
+            "Caveat: the 92.35 rupee close reported by The Hindu was provisional, and other outlets quote slightly different levels. The reserves data comes from the RBI via the Economic Times."
+          ],
+          "sources": [
+            {
+              "title": "Economic Times: India's forex reserves rise by $3.45 billion to $702.04 billion",
+              "url": "https://m.economictimes.com/news/economy/finance/india-forex-reserves-rise-3-45-billion-to-702-billion-december-11/articleshow/136850878.cms"
+            },
+            {
+              "title": "Moneycontrol: Closing Bell, Nifty above 25,700, Sensex flat",
+              "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-18-12-2026-liveblog-alpha-liveblog-14106582.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Friday, 18 December",
+        "why": "Wall Street rallied a third day despite Micron's slide. The Bank of Japan hiked to 1.5%. Brent settled near $90.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,728.55",
+            "change": 0.27
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "83,654.40",
+            "change": 0.08
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "60,482.35",
+            "change": 1.2
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,006.64",
+            "change": 0.61
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,619.74",
+            "change": 0.1
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,684.84",
+            "change": 0.84
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "25,479",
+            "change": 1.21
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,301.33",
+            "change": 1.46
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "24,888.18",
+            "change": 1.92
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "49,574.63",
+            "change": 1.23
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,647.93",
+            "change": -0.76,
+            "note": "Spot, late Friday"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$90.02",
+            "change": 0.4,
+            "note": "Settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.35",
+            "change": 0.09,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via Yahoo Finance: How major US stock indexes fared Friday 12/18/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+          },
+          {
+            "title": "AFP: Stocks rise after AI rally fires up Wall Street",
+            "url": "https://www.afp.com/en/stocks-rise-after-ai-rally-fires-wall-street"
+          },
+          {
+            "title": "Alliance News via Morningstar: London market close, FTSE 100 joins global stocks in end of week rally",
+            "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797613697167747400/london-market-close-ftse-100-joins-global-stocks-in-end-of-week-rally"
+          },
+          {
+            "title": "Moneycontrol: Closing Bell, Nifty above 25,700, Sensex flat",
+            "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-18-12-2026-liveblog-alpha-liveblog-14106582.html"
+          },
+          {
+            "title": "Reuters: Oil set for weekly gain on Middle East tanker attacks",
+            "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Jevons paradox",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Jevons paradox: cheaper efficiency can raise total use",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Efficiency gain",
+                "note": "Each task needs less of the resource."
+              },
+              {
+                "label": "Lower cost",
+                "note": "Using it becomes cheaper per task."
+              },
+              {
+                "label": "More demand",
+                "note": "New uses appear, volume grows.",
+                "hot": true
+              },
+              {
+                "label": "Total use",
+                "note": "Can rise instead of fall."
+              }
+            ]
+          },
+          "what": "When a resource is used more efficiently, it gets cheaper to use. Demand can grow so much that total consumption rises.",
+          "why": "Use it when a cost saving is expected to cut spend. Check whether volume will grow.",
+          "say": "Before we bank an AI saving, ask: will cheaper use simply mean we use far more?",
+          "deeper": [
+            "William Stanley Jevons set out the idea in The Coal Question (1865). He argued that better coal efficiency, from Watt's steam engine onward, tended to increase coal use, not cut it.",
+            "Modern economists call the demand response a rebound effect. The paradox applies only when that rebound is above 100% of the efficiency gain. Caveat: it is an observed pattern, not a law, and many efficiency gains do cut total use."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: Jevons paradox",
+              "url": "https://en.wikipedia.org/wiki/Jevons_paradox"
+            },
+            {
+              "title": "Wikipedia: The Coal Question",
+              "url": "https://en.wikipedia.org/wiki/The_Coal_Question"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "UK coal use grew eight-fold in sixty years as engines got better",
+          "visual": {
+            "type": "bars",
+            "title": "Growth in coal use, per The Coal Question (Wikipedia summary)",
+            "unit": "x",
+            "items": [
+              {
+                "label": "Before",
+                "value": 1,
+                "display": "1x"
+              },
+              {
+                "label": "Jevons, after 60 years",
+                "value": 8,
+                "display": "8x",
+                "hot": true
+              },
+              {
+                "label": "World, 1865 to 1970",
+                "value": 36,
+                "display": "36x"
+              }
+            ]
+          },
+          "what": "Jevons noted British coal use rose eight-fold in sixty years. Later, world coal use grew 36 times over 105 years, about 3.4% a year.",
+          "why": "Efficiency widened where steam engines paid off. Cheaper power created new demand, as cheaper AI use may.",
+          "say": "Say: if cost per AI query falls, our total AI bill may still rise. Plan for volume.",
+          "deeper": [
+            "Jevons wrote in 1865 that consumption had risen eight-fold in the last sixty years. The Wikipedia summary of his book notes that world coal use later grew by a factor of 36 over 105 years, roughly 3.4% a year.",
+            "Link to today's news: cheaper AI compute may expand demand, as the Anthropic chip-financing talks hint. That is a hypothesis, not proof. Caveat: coal and AI are very different markets."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: The Coal Question",
+              "url": "https://en.wikipedia.org/wiki/The_Coal_Question"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Data platforms: step 4 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 4 of 5",
+          "title": "AI on data platforms: agents that use governed data and tools",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Governed data",
+                "note": "Tables, files, permissions in one catalog."
+              },
+              {
+                "label": "Semantic layer",
+                "note": "Business terms mapped to tables.",
+                "hot": true
+              },
+              {
+                "label": "Agent and tools",
+                "note": "LLM plans, then calls SQL, search, code."
+              },
+              {
+                "label": "Trace and review",
+                "note": "Each step is logged for audit."
+              }
+            ]
+          },
+          "what": "Snowflake Cortex Agents and Databricks Agent Bricks build agents on governed data. Agents plan, call SQL, search or code tools, then reflect.",
+          "why": "Agents inherit the data platform's permissions, so governance is built in. Cost and quality still need checks.",
+          "say": "Ask: which questions should an agent answer from our governed data, and who reviews answers?",
+          "deeper": [
+            "Snowflake's documentation says Cortex Agents use Cortex Analyst to write SQL over structured data and Cortex Search for unstructured sources, then reason over the results. Databricks says Agent Bricks agents are governed by Unity Catalog and traced with MLflow, and Genie Agents answer questions over tables without code.",
+            "Caveat: these are vendor descriptions, and both products change often. Next step covers choosing a platform and controlling its cost."
+          ],
+          "sources": [
+            {
+              "title": "Snowflake Documentation: Cortex Agents",
+              "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents"
+            },
+            {
+              "title": "Databricks Documentation: What is Agent Bricks?",
+              "url": "https://docs.databricks.com/aws/en/agents/concepts/"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Databricks and Snowflake data platforms",
+        "step": 4,
+        "total": 5,
+        "plan": [
+          "Warehouse, lake, lakehouse",
+          "Databricks: Spark, Delta and governance",
+          "Snowflake: storage, compute, sharing",
+          "AI features and agents on each",
+          "Choosing and controlling cost"
+        ],
+        "next": "Salesforce and ServiceNow agent platforms"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "Netflix, 2011: split the service, then reversed",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "Netflix, 2011: Qwikster plan was dropped within 21 days",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Jul: two plans"
+              },
+              {
+                "label": "19 Sep: Qwikster"
+              },
+              {
+                "label": "10 Oct: reversed",
+                "hot": true
+              }
+            ]
+          },
+          "what": "In July 2011 Netflix split streaming and DVD into two plans. On 19 September it unveiled Qwikster for DVDs. It dropped it on 10 October.",
+          "why": "Customers saw a harder, dearer service. A big change with weak testing can be reversed fast.",
+          "say": "Ask: what is the smallest test that would show how customers react before we split a product?",
+          "deeper": [
+            "Per Wikipedia, Netflix announced in July 2011 it would separate its plans, with streaming at $7.99 a month and DVD rental starting at the same price. In September it said it would rebrand DVD rental as a separate unit called Qwikster, then backtracked on 10 October 2011 and kept both under one site. CNBC covered the reversal that day.",
+            "Caveat: widely quoted subscriber and share price losses come from secondary posts, so they are not shown here. Netflix later kept DVDs under a separate site for a time."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: Netflix, history section",
+              "url": "https://en.wikipedia.org/wiki/Netflix"
+            },
+            {
+              "title": "CNBC: What Netflix's Reversal Really Means",
+              "url": "https://www.cnbc.com/2011/10/10/what-netflixs-reversal-really-means.html"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Christensen, 1997: The Innovator's Dilemma",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Book, 1997",
+          "title": "The Innovator's Dilemma: good management can still lose",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Serve best customers"
+              },
+              {
+                "label": "Ignore cheap entrant"
+              },
+              {
+                "label": "Entrant improves",
+                "hot": true
+              },
+              {
+                "label": "Leader displaced"
+              }
+            ]
+          },
+          "what": "Clayton Christensen shows that well-run firms can do everything right and still lose to new, cheaper rivals that start at the low end.",
+          "why": "It names the trap behind many AI, cloud and platform debates: serving today's best customers can hide tomorrow's threat.",
+          "say": "Say: which cheaper, simpler rival is our best customers ignoring today?",
+          "deeper": [
+            "The book was first published in 1997. It builds on the term disruptive technologies, which Christensen coined in a 1995 article, and he later preferred the term disruptive innovation. He drew on the disk drive and excavator industries.",
+            "Caveat: critics argue the theory is applied too loosely. Many so-called disruptors are not low-end entrants."
+          ],
+          "sources": [
+            {
+              "title": "Wikipedia: The Innovator's Dilemma",
+              "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma"
+            },
+            {
+              "title": "Wikipedia: Disruptive innovation",
+              "url": "https://en.wikipedia.org/wiki/Disruptive_innovation"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Carry trade",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Carry trade",
+          "visual": {
+            "type": "steps",
+            "items": [
+              {
+                "label": "Borrow cheap"
+              },
+              {
+                "label": "Switch currency"
+              },
+              {
+                "label": "Invest higher yield"
+              },
+              {
+                "label": "Repay loan",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Borrow in a currency with low interest, such as the yen, and invest in higher-return assets elsewhere. You keep the gap.",
+          "why": "Japan raised rates to 1.5% on Friday. Dearer yen loans can force these trades to unwind.",
+          "say": "Say: a rising Bank of Japan rate raises the cost of the yen carry trade.",
+          "deeper": [
+            "A carry trade profits from the difference in interest rates, but it is exposed to currency moves. If the borrowed currency rises or loan costs climb, investors may sell assets to repay.",
+            "Caveat: the yen weakened on Friday despite the hike, so no sign of a rush to unwind was seen in that move. Sources here are explainers, not data."
+          ],
+          "sources": [
+            {
+              "title": "Fisher Investments: A Deeper Look at Japan and the Yen",
+              "url": "https://www.fisherinvestments.com/en-us/insights/market-commentary/a-deeper-look-at-japan-and-the-yen"
+            },
+            {
+              "title": "Reuters: BOJ raises interest rates to 31-year high",
+              "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "Which of our AI commitments are financed on credit, and what covers them if usage falls short of plan?",
+        "context": "Reported talks have lenders funding about $17 billion of Nvidia chips for Anthropic. Capacity bought on credit only pays if demand shows up."
+      }
+    }
+  ]
+}
