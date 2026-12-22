@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-19",
+  "latest": "2026-12-22",
   "editions": [
+    {"date": "2026-12-22", "label": "Tuesday, 22 December 2026", "lead": "Congress sends AI chip export curbs to Trump on a 331-0 vote"},
     {"date": "2026-12-19", "label": "Saturday, 19 December 2026", "lead": "S&P 500 has its best three days since April 2025"},
     {"date": "2026-12-18", "label": "Friday, 18 December 2026", "lead": "Lutnick faces Senate anger over Nvidia chip smuggling; Nvidia stock jumps 12%"},
     {"date": "2026-12-17", "label": "Thursday, 17 December 2026", "lead": "Apple commits $8.5 billion to US-made Micron memory chips"},
