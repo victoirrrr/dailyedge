@@ -1,0 +1,688 @@
+{
+  "v": 4,
+  "date": "2026-12-24",
+  "label": "Thursday, 24 December 2026",
+  "blocks": [
+    {
+      "id": "top3",
+      "group": "News scan",
+      "title": "Top 3 that matter",
+      "sub": "Business, technology, policy",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Policy",
+          "title": "US and China extend their trade truce to July 10, 2027",
+          "visual": {
+            "type": "stat",
+            "value": "6 mo",
+            "label": "Extra time on the trade truce, which was due to expire on January 10"
+          },
+          "what": "Washington said on Wednesday the truce will run to July 10. It caps tariffs and keeps Chinese critical minerals flowing to the US.",
+          "why": "Supply chains get six more months of known rules. Chips are outside the deal, so the biggest risk stays open.",
+          "say": "Ask: what would we lock in before July 10 if we thought this truce might not be renewed?",
+          "deeper": [
+            "The truce was agreed in Busan, South Korea, in October 2025 and had already been extended once. The new extension came about a week after Trump and Xi met at the G20 summit in Florida. A senior US official told Reuters that the deal is narrow and does not cover export controls.",
+            "Caveat: Reuters also reports that Beijing is weighing wide new controls on rare earth exports, including an outright ban, if Trump signs the chip export bill that Congress passed this week. Trump has not said whether he will sign. US officials also say American firms still struggle to get enough critical minerals. Watch the bill first, then the July date."
+          ],
+          "sources": [
+            {
+              "title": "AP via ABC News: US and China have agreed to extend their trade truce for 6 months",
+              "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+            },
+            {
+              "title": "Reuters via New Straits Times: US, China to extend trade truce for six months despite chip tensions",
+              "url": "https://www.nst.com.my/business/economy/2026/12/1605212/us-china-extend-trade-truce-six-months-despite-chip-tensions"
+            }
+          ]
+        },
+        {
+          "tag": "Technology",
+          "title": "India's antitrust watchdog examines WhatsApp's block on rival AI agents",
+          "visual": {
+            "type": "stat",
+            "value": "500M+",
+            "label": "WhatsApp users in India, Meta's biggest market, now closed to rival AI agents"
+          },
+          "what": "The regulator will examine claims that Meta abuses its dominance. Rival agents lost access on December 14. Meta's own agent, Muse, launched two days later.",
+          "why": "Whoever controls the chat window may decide which AI agent customers can use. That is a distribution risk for every firm.",
+          "say": "Ask: which of our customer channels depend on one platform's rules, and what is our second route?",
+          "deeper": [
+            "Reuters reported the case from documents. It follows a December 19 filing by a non-profit, Together We Fight Society, which wants an interim order lifting the ban during the review. India's IT minister has also said the government will call Meta to discuss the policy. Britain's regulator has already ordered Meta to let rival agents stay on WhatsApp while it investigates.",
+            "Caveat: this is an early review, not a finding. Meta did not respond to Reuters on the Indian case. In other markets it has argued that people have many AI options and can reach them through devices, websites and other routes. Watch for an interim order."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via Deccan Herald: WhatsApp hit with antitrust scrutiny over its blocking of rival AI agents",
+              "url": "https://www.deccanherald.com/business/companies/whatsapp-hit-with-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-4263554"
+            },
+            {
+              "title": "MediaNama: Meta faces antitrust scrutiny in India over WhatsApp's ban on rival AI agents",
+              "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/"
+            }
+          ]
+        },
+        {
+          "tag": "Business",
+          "title": "US core inflation hits 3.4%, the fastest pace since November 2023",
+          "visual": {
+            "type": "bars",
+            "title": "US core PCE inflation, year on year, Fox Business",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Fed goal",
+                "value": 2.0,
+                "display": "2.0%"
+              },
+              {
+                "label": "October",
+                "value": 3.3,
+                "display": "3.3%"
+              },
+              {
+                "label": "November",
+                "value": 3.4,
+                "display": "3.4%",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Prices excluding food and energy rose 3.4% in the year to November. Overall inflation eased slightly to 3.8% from 3.9%.",
+          "why": "Markets see an 85% chance of another Fed rate rise in January. Borrowing costs may stay high well into 2027.",
+          "say": "Ask: does our 2027 budget still work if US rates rise again in January?",
+          "deeper": [
+            "The figures are for the PCE index, the Fed's preferred inflation measure. The Fed's 2% goal is set on the overall index, but officials treat the core figure as a better guide to where inflation is going. The Fed meets on January 26 and 27, and a quarter-point rise would take its rate to between 4.25% and 4.5%.",
+            "Caveat: the core figure matched forecasts, and one economist quoted by Fox Business expects core inflation to have peaked in November. Consumer spending still grew 0.3% after inflation, while the savings rate slipped to 4.2%. Watch the next jobs and inflation reports."
+          ],
+          "sources": [
+            {
+              "title": "Fox Business: Fed's favored inflation gauge remained elevated in November",
+              "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+            },
+            {
+              "title": "Eye On Housing (NAHB): Core PCE Inflation Accelerates to Three-Year High",
+              "url": "https://eyeonhousing.org/2026/12/core-pce-inflation-accelerates-to-three-year-high/"
+            },
+            {
+              "title": "Federal Reserve: Economy at a Glance, Inflation (PCE)",
+              "url": "https://www.federalreserve.gov/economy-at-a-glance-inflation-pce.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "News scan",
+      "title": "AI in the enterprise",
+      "sub": "Value, operating model, governance",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "AI value",
+          "title": "McKinsey: AI agents could cut bank costs but shrink industry profits",
+          "visual": {
+            "type": "bars",
+            "title": "McKinsey scenario for banks, upper estimates, ANI",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Cost cut",
+                "value": 25,
+                "display": "20-25%"
+              },
+              {
+                "label": "Profit pool loss",
+                "value": 10,
+                "display": "9-10%",
+                "hot": true
+              }
+            ]
+          },
+          "what": "In McKinsey's scenario, agents cut bank costs by 20% to 25%. Competition then passes much of the saving to customers.",
+          "why": "A saving every rival also gets becomes a lower price, not a higher margin. Early movers keep more of it.",
+          "say": "Ask: if every competitor gets the same AI saving, what part of ours do we keep?",
+          "deeper": [
+            "The report, from December 2026, models banks running 20 to 30 AI agents per employee. Savings could add $250 million to $500 million of profit for every $100 billion of assets, before rivals compete it away. McKinsey then expects the average bank's return on equity to fall by one to two points.",
+            "Caveat: this is a scenario, not a forecast, and McKinsey sells AI advice, so treat it as a vendor view. The logic still travels beyond banking. Any business case that counts AI savings in full should also state how much will go to customers through price. Watch whether banks report lower costs or only faster tasks."
+          ],
+          "sources": [
+            {
+              "title": "ANI: AI adoption could shrink bank profit pools by 9-10%, McKinsey",
+              "url": "https://www.aninews.in/news/business/ai-adoption-could-shrink-bank-profit-pools-by-9-10-cut-average-roe-by-1-2-mckinsey20261216112035/"
+            },
+            {
+              "title": "Peepals: McKinsey, AI agents could cut bank costs 25%, shrink profit pools 10%",
+              "url": "https://peepalsglobal.com/business/article/mckinsey-global-banking-review-2026-ai-agents-bank-costs-profit-pools-2026-12-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "group": "News scan",
+      "title": "Strategy move decoded",
+      "sub": "One deal or restructuring",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Deal decoded",
+          "title": "Shell sells its US solar stake to Apollo for $1.46 billion",
+          "visual": {
+            "type": "bars",
+            "title": "Shell renewable sales this week, $ billion, Alliance News",
+            "items": [
+              {
+                "label": "India: Sprng",
+                "value": 1.6,
+                "display": "$1.6B"
+              },
+              {
+                "label": "US: Silicon Ranch",
+                "value": 1.46,
+                "display": "$1.46B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Shell is selling its minority stake in developer Silicon Ranch. The same day it closed the sale of India's Sprng Energy for $1.6 billion.",
+          "why": "Shell wants capital in areas where it has an edge, such as power trading. A minority stake offers little control.",
+          "say": "Ask: which minority stakes do we hold out of habit, and who would value them more?",
+          "deeper": [
+            "Shell bought about 44% of Silicon Ranch in 2018. It expects about $1.28 billion after closing adjustments, with completion in the first half of 2027. Earlier in December it also completed the sale of its European onshore renewables to TotalEnergies, and it has just taken full ownership of Tri Star Energy, a US fuel and convenience store operator.",
+            "The problem being solved is focus. Shell is not leaving power, but it prefers trading, flexible generation and customers over owning solar farms. Caveat: the deal still needs regulatory approval, and the sources do not give Shell's total gain. Selling growth assets can look wise or early depending on future power demand."
+          ],
+          "sources": [
+            {
+              "title": "Alliance News via Morningstar: Shell sells Silicon Ranch stake for USD1.46 billion, seals India sale",
+              "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797953034935957500/shell-sells-silicon-ranch-stake-for-usd146-billion-seals-india-sale"
+            },
+            {
+              "title": "TaiyangNews: Shell To Exit Silicon Ranch Stake In $1.46 Billion Deal",
+              "url": "https://taiyangnews.info/business/shell-exit-silicon-ranch-stake-146-billion-deal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "group": "News scan",
+      "title": "India and GCC lens",
+      "sub": "Set-ups, talent, regulation",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "GCC Watch",
+          "title": "Gujarat doubles its GCC investment target after a weak first try",
+          "visual": {
+            "type": "bars",
+            "title": "Gujarat GCC investment target, Rs crore, Analytics India Magazine",
+            "items": [
+              {
+                "label": "2025 policy",
+                "value": 10000,
+                "display": "10,000"
+              },
+              {
+                "label": "2026 policy",
+                "value": 20000,
+                "display": "20,000",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Gujarat replaced its capability centre policy after less than 22 months. The new one targets Rs 20,000 crore and offers three incentive models.",
+          "why": "States now compete on flexible terms, not just capital subsidy. Partner-run centres also qualify, so smaller firms can start light.",
+          "say": "Ask: would an asset-light or partner-run centre in a new state beat adding seats in our current city?",
+          "deeper": [
+            "The policy was approved on December 17 and runs to March 2031. It keeps the goals of 250 new centres and 50,000 jobs. Capital support can reach 25% of eligible investment, capped at Rs 400 crore. A plug-and-play option pays up to half the rent for two years, and new centres need at least 50 employees to qualify.",
+            "Caveat: the first policy drew limited industry response, so higher incentives alone may not be enough. Talent depth still matters most when choosing a city. Watch which companies actually sign up in 2027, and how quickly incentives are paid out."
+          ],
+          "sources": [
+            {
+              "title": "Analytics India Magazine: Gujarat Launches New GCC Policy With Higher Incentives, Investment Target",
+              "url": "https://analyticsindiamag.com/ai-news/gujarats-gcc-policy-20-comes-with-higher-incentives-and-double-the-investment-target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "group": "News scan",
+      "title": "Markets in 60 seconds",
+      "sub": "Indexes, gold, crude, rupee",
+      "minutes": 1,
+      "markets": {
+        "asof": "Closes of Wednesday, 23 December",
+        "why": "US chip stocks rebounded and oil fell 3.5% after Trump said there was no immediate plan to attack Iran.",
+        "indexes": [
+          {
+            "name": "Nifty 50",
+            "region": "India",
+            "close": "25,526.00",
+            "change": 0.24
+          },
+          {
+            "name": "Sensex",
+            "region": "India",
+            "close": "82,965.33",
+            "change": 0.16
+          },
+          {
+            "name": "Nikkei 225",
+            "region": "Asia",
+            "close": "60,196.63",
+            "change": -1.34
+          },
+          {
+            "name": "Hang Seng",
+            "region": "Asia",
+            "close": "22,593.49",
+            "change": 1.63
+          },
+          {
+            "name": "Shanghai",
+            "region": "Asia",
+            "close": "3,578.63",
+            "change": -0.68
+          },
+          {
+            "name": "FTSE 100",
+            "region": "Europe",
+            "close": "10,907.42",
+            "change": 0.97
+          },
+          {
+            "name": "DAX",
+            "region": "Europe",
+            "close": "26,305.62",
+            "change": 1.41
+          },
+          {
+            "name": "S&P 500",
+            "region": "US",
+            "close": "7,378.44",
+            "change": 0.82
+          },
+          {
+            "name": "Nasdaq",
+            "region": "US",
+            "close": "25,028.96",
+            "change": 1.14
+          },
+          {
+            "name": "Dow Jones",
+            "region": "US",
+            "close": "50,106.46",
+            "change": 0.65
+          }
+        ],
+        "extras": [
+          {
+            "name": "Gold",
+            "value": "$3,622.40",
+            "change": 0.4,
+            "note": "February futures"
+          },
+          {
+            "name": "Brent crude",
+            "value": "$90.65",
+            "change": -3.46,
+            "note": "Settle"
+          },
+          {
+            "name": "USD/INR",
+            "value": "92.83",
+            "change": 0.01,
+            "note": "Provisional close"
+          }
+        ],
+        "sources": [
+          {
+            "title": "AP via ABC News: How major US stock indexes fared Wednesday 12/23/2026",
+            "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+          },
+          {
+            "title": "The Edge: Europe Market Wrap 23 December",
+            "url": "https://edgeconsultancykw.com/europe-market-wrap-23-december-2026/"
+          },
+          {
+            "title": "Armenpress: Asian Stocks, 23 December 2026",
+            "url": "https://armenpress.am/en/article/1269076"
+          },
+          {
+            "title": "Business Standard: Sensex ends 134 pts up, Nifty at 25,526",
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+          },
+          {
+            "title": "The Nation: Oil falls over 3% on Dec 23 as fears of strikes on Iran ease",
+            "url": "https://www.nationthailand.com/news/world/40075000"
+          },
+          {
+            "title": "DT Next: Rupee ends 1 paisa lower at 92.83 against US dollar",
+            "url": "https://www.dtnext.in/news/business/rupee-ends-1-paisa-lower-at-9283-against-us-dollar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "concept",
+      "group": "Learn",
+      "title": "Concept of the day",
+      "sub": "Platform envelopment",
+      "minutes": 3,
+      "cards": [
+        {
+          "tag": "Concept",
+          "title": "Platform envelopment: enter a rival's market by bundling it into yours",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Own users",
+                "note": "A platform already has a large user base."
+              },
+              {
+                "label": "Add the feature",
+                "note": "It builds the rival's function into its own product."
+              },
+              {
+                "label": "Bundle it",
+                "note": "Users get it with what they already use.",
+                "hot": true
+              },
+              {
+                "label": "Rival cut off",
+                "note": "The rival loses its route to users."
+              }
+            ]
+          },
+          "what": "A platform can enter a neighbouring market without a better product. It bundles the new function and uses the customers it already has.",
+          "why": "Use it when a large platform sits next to your product, or when you own the platform.",
+          "say": "List the platforms that already reach your customers. Mark which could add your main feature within a year.",
+          "deeper": [
+            "Thomas Eisenmann, Geoffrey Parker and Marshall Van Alstyne set out the idea in the Strategic Management Journal in 2011. They argued that challengers usually need breakthrough features to win a platform market, but that bundling across shared users offers a second way in. Their examples include Microsoft adding a media player to Windows, which hurt RealNetworks.",
+            "Caveat: bundling is not always harmful or illegal. Customers may gain from a simpler product, and many bundles fail. The risk rises when the platform also blocks the rival's access, which is the claim now facing WhatsApp in India."
+          ],
+          "sources": [
+            {
+              "title": "Strategic Management Journal: Platform envelopment, Eisenmann, Parker and Van Alstyne, 2011",
+              "url": "https://doi.org/10.1002/smj.935"
+            },
+            {
+              "title": "Harvard Business School: Platform Envelopment, working paper",
+              "url": "https://www.hbs.edu/ris/Publication%20Files/07-104.pdf"
+            }
+          ],
+          "whatLabel": "The idea",
+          "whyLabel": "When to use it",
+          "sayLabel": "Use it this week"
+        },
+        {
+          "tag": "Worked example",
+          "title": "Microsoft Teams, bundled with Office, passed Slack in daily users",
+          "visual": {
+            "type": "bars",
+            "title": "Daily active users, spring 2020, millions, TechCrunch",
+            "items": [
+              {
+                "label": "Slack, March",
+                "value": 12.5,
+                "display": "12.5M"
+              },
+              {
+                "label": "Teams, March",
+                "value": 44,
+                "display": "44M"
+              },
+              {
+                "label": "Teams, April",
+                "value": 75,
+                "display": "75M",
+                "hot": true
+              }
+            ]
+          },
+          "what": "Teams came with Office, which firms already paid for. By April 2020 it had 75 million daily users. Slack had last reported 12.5 million.",
+          "why": "A strong product can still lose to one already on the desk. Distribution can beat features.",
+          "say": "Say: our real rival may be a free feature inside a tool our customers already own.",
+          "deeper": [
+            "Slack complained to the European Union in July 2020, saying Microsoft had tied Teams to Office and hidden its true cost. The case took five years. In September 2025 the European Commission accepted binding promises from Microsoft to offer its office suites without Teams at a lower price.",
+            "Caveat: the pandemic lifted both products, and the two firms may count daily users differently, so the gap is not all due to bundling. Slack was still growing 50% a year at the time. The wider lesson is about timing: by the time regulators act, the market may already have settled."
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: Slack has filed an antitrust complaint over Microsoft Teams in the EU",
+              "url": "https://techcrunch.com/2020/07/22/slack-has-filed-an-antitrust-complaint-against-microsoft-teams-in-the-eu/"
+            },
+            {
+              "title": "TechCrunch: Microsoft slips unscathed through EU competition probe after promising to unbundle Teams",
+              "url": "https://techcrunch.com/2025/09/12/microsoft-slips-unscathed-through-eu-competition-probe-after-promising-to-unbundle-teams"
+            }
+          ],
+          "whatLabel": "Example",
+          "whyLabel": "The lesson",
+          "sayLabel": "Say it in the room"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "group": "Learn",
+      "title": "Tech to learn",
+      "sub": "Agent platforms: step 2 of 5",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Step 2 of 5",
+          "title": "Salesforce Agentforce: the agent plans, then acts through approved tools",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Understand",
+                "note": "It reads the request and the customer's data."
+              },
+              {
+                "label": "Plan",
+                "note": "The Atlas engine breaks the job into steps.",
+                "hot": true
+              },
+              {
+                "label": "Act",
+                "note": "It runs workflows and code you already have."
+              },
+              {
+                "label": "Check",
+                "note": "Guardrails filter output and log each action."
+              }
+            ]
+          },
+          "what": "You give an agent a job, instructions and a list of allowed actions. Its reasoning engine, Atlas, picks the steps and runs them.",
+          "why": "Existing workflows can become agent actions. So clean processes matter more than clever prompts.",
+          "say": "Try it: write one agent's job, five allowed actions and three things it must never do.",
+          "deeper": [
+            "Salesforce says older chatbots follow fixed conversation trees, while its agents make sense of a request, build a plan and choose from the tools they have. Teams can turn existing workflows, prompt templates and code into actions. A layer called the Einstein Trust Layer adds data protection, harmful content checks and an audit trail.",
+            "Caveat: all of this comes from Salesforce, the vendor, so test it on your own cases. An agent that plans can also plan badly. Start with low-risk actions, keep a person approving anything that moves money or changes records, and read the logs weekly. Next step: how ServiceNow does it."
+          ],
+          "sources": [
+            {
+              "title": "Salesforce: How Agentforce Works (vendor)",
+              "url": "https://www.salesforce.com/in/agentforce/how-it-works/"
+            },
+            {
+              "title": "Salesforce: How the Atlas Reasoning Engine Powers Agentforce (vendor)",
+              "url": "https://www.salesforce.com/agentforce/what-is-a-reasoning-engine/atlas/"
+            }
+          ],
+          "whatLabel": "How it works",
+          "whyLabel": "Why it matters",
+          "sayLabel": "Try it"
+        }
+      ],
+      "track": {
+        "topic": "Salesforce and ServiceNow agent platforms",
+        "step": 2,
+        "total": 5,
+        "plan": [
+          "Why vendors build agents on their data",
+          "Salesforce: Agentforce and Atlas",
+          "ServiceNow: AI agents and data fabric",
+          "Pricing: who pays when agents act",
+          "Governance, control and choosing"
+        ],
+        "next": "AI governance and evaluation"
+      }
+    },
+    {
+      "id": "case",
+      "group": "Learn",
+      "title": "Case file",
+      "sub": "GE, 2015: bought Alstom's power business",
+      "minutes": 2,
+      "cards": [
+        {
+          "tag": "Case file",
+          "title": "GE paid $10.1 billion for Alstom assets, then wrote off $22 billion",
+          "visual": {
+            "type": "bars",
+            "title": "GE and Alstom power, $ billion, CFO.com",
+            "items": [
+              {
+                "label": "Price paid, 2015",
+                "value": 10.1,
+                "display": "$10.1B"
+              },
+              {
+                "label": "Write-down, 2018",
+                "value": 22,
+                "display": "$22B",
+                "hot": true
+              }
+            ]
+          },
+          "what": "In November 2015 GE bought the power and grid business of France's Alstom, a large bet on power equipment.",
+          "why": "Three years later GE took a $22 billion goodwill charge on its power unit and cut its quarterly dividend to one cent.",
+          "say": "Lesson: a deal's price is not its full cost. Count the liabilities and the demand you are assuming.",
+          "deeper": [
+            "How can a write-down exceed the price? The Alstom businesses came with $21.3 billion of assets and $23.2 billion of liabilities, so GE took on more than it bought. Goodwill is the gap between the price and the fair value of what was bought. The charge also covered goodwill across GE's wider power unit.",
+            "Caveat: CFO.com says the charge related primarily to Alstom, not entirely, and it was an accounting loss, not cash leaving the firm. The dividend cut was real, though, and saved about $3.9 billion a year. Compare Shell today, which is selling energy assets where it sees no edge."
+          ],
+          "sources": [
+            {
+              "title": "CFO.com: GE's Big Goodwill Impairment Draws Scrutiny",
+              "url": "https://www.cfo.com/news/ges-big-goodwill-impairment-draws-scrutiny/658365/"
+            },
+            {
+              "title": "GE: Third Quarter 2018 Results",
+              "url": "https://www.ge.com/news/press-releases/ge-announces-third-quarter-2018-results"
+            }
+          ],
+          "whatLabel": "Situation and move",
+          "whyLabel": "Result",
+          "sayLabel": "The lesson"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "group": "Learn",
+      "title": "Reference shelf",
+      "sub": "Rochet and Tirole, 2003: Two-Sided Markets",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Paper, 2003",
+          "title": "Rochet and Tirole: platforms must win two groups of customers at once",
+          "visual": {
+            "type": "flow",
+            "items": [
+              {
+                "label": "Side one",
+                "note": "Users who want choice and low prices."
+              },
+              {
+                "label": "Platform",
+                "note": "Sets who pays, and how much.",
+                "hot": true
+              },
+              {
+                "label": "Side two",
+                "note": "Sellers or developers who want reach."
+              }
+            ]
+          },
+          "what": "Many markets, such as payments, software and media, serve two groups. A platform must attract both, and decide how to charge each.",
+          "why": "It explains why one side often pays little or nothing. How the price is split matters as much as its level.",
+          "say": "Say: before we set the price, let us decide which side we need most.",
+          "deeper": [
+            "Jean-Charles Rochet and Jean Tirole published Platform Competition in Two-Sided Markets in the Journal of the European Economic Association in 2003. It models how competing platforms split prices between their two sides, and compares profit-making platforms with non-profit ones.",
+            "Link to today: WhatsApp has users on one side and businesses and AI agents on the other. Choosing who may join one side is a pricing and power decision. Caveat: the paper is a theory model, so use it to frame questions, not to set prices."
+          ],
+          "sources": [
+            {
+              "title": "EconPapers: Platform Competition in Two-Sided Markets, Rochet and Tirole, 2003",
+              "url": "https://econpapers.repec.org/RePEc:tpr:jeurec:v:1:y:2003:i:4:p:990-1029"
+            }
+          ],
+          "whatLabel": "Core idea",
+          "whyLabel": "Why leaders cite it",
+          "sayLabel": "Line to use"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "group": "Learn",
+      "title": "Term of the day",
+      "sub": "Core PCE",
+      "minutes": 1,
+      "cards": [
+        {
+          "tag": "Term",
+          "title": "Core PCE",
+          "visual": {
+            "type": "stat",
+            "value": "3.4%",
+            "label": "US core PCE inflation in the year to November 2026"
+          },
+          "what": "A US inflation measure based on what people spend. PCE means personal consumption expenditures. Core leaves out food and energy prices, which swing a lot.",
+          "why": "It rose to 3.4% in November, a three-year high, which strengthens the case for a January Fed rate rise.",
+          "say": "Core PCE is still rising, so let us not plan on cheaper dollar debt in 2027.",
+          "deeper": [
+            "The Fed sets its 2% goal on the overall PCE index, not the better-known consumer price index. It says PCE adapts faster when people change what they buy, for example when they switch to cheaper goods.",
+            "Officials watch core because it shows the underlying trend. In November the overall figure fell to 3.8% as core rose to 3.4%. Caveat: households still pay for food and fuel, so core can understate the pain people feel."
+          ],
+          "sources": [
+            {
+              "title": "Federal Reserve: Economy at a Glance, Inflation (PCE)",
+              "url": "https://www.federalreserve.gov/economy-at-a-glance-inflation-pce.htm"
+            },
+            {
+              "title": "Fox Business: Fed's favored inflation gauge remained elevated in November",
+              "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+            }
+          ],
+          "whatLabel": "Meaning",
+          "whyLabel": "Why it is used now",
+          "sayLabel": "Use it in a sentence"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "group": "Close",
+      "title": "Question of the day",
+      "sub": "One line to raise with a leader",
+      "minutes": 1,
+      "question": {
+        "text": "If the platform that carries our customers launched its own version of our product tomorrow, how would customers still reach us?",
+        "context": "WhatsApp cut off rival AI agents in India two days before Meta's own agent launched. Regulators are looking, but access can disappear faster than any ruling."
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-23",
+  "latest": "2026-12-24",
   "editions": [
+    {"date": "2026-12-24", "label": "Thursday, 24 December 2026", "lead": "US and China extend their trade truce to July 10, 2027"},
     {"date": "2026-12-23", "label": "Wednesday, 23 December 2026", "lead": "S&P cuts Nvidia's credit rating to AA- and keeps a negative outlook"},
     {"date": "2026-12-22", "label": "Tuesday, 22 December 2026", "lead": "Congress sends AI chip export curbs to Trump on a 331-0 vote"},
     {"date": "2026-12-19", "label": "Saturday, 19 December 2026", "lead": "S&P 500 has its best three days since April 2025"},
